@@ -1,0 +1,79 @@
+/* Sistema visual EME — compartido por todas las plantillas */
+:root{
+  --azul:#0F2740;
+  --niebla:#F4F5F7;
+  --ambar:#E0A03C;
+  --salvia:#3F7D6B;
+  --teja:#C0503F;
+  --tinta:#101418;
+  --hueso:#FAFAF8;
+  --fuente:'Inter','Helvetica Neue',Arial,system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{
+  font-family:var(--fuente);
+  -webkit-font-smoothing:antialiased;
+  overflow:hidden;
+}
+/* Lienzos con medida fija: el PNG sale exacto, sin franjas en blanco. */
+.placa{
+  width:1080px;height:1350px;
+  display:flex;flex-direction:column;
+  padding:86px 86px 130px;      /* zona segura inferior de Instagram */
+  position:relative;
+}
+.placa.oscura{background:var(--azul);color:var(--hueso)}
+.placa.clara{background:var(--niebla);color:var(--tinta)}
+.placa.story{width:1080px;height:1920px;padding:260px 80px 330px}
+.placa.linkedin{width:1200px;height:1500px;padding:96px 96px 96px}
+
+.kicker{
+  font-size:26px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  opacity:.65;margin-bottom:28px;
+}
+.titular{
+  font-size:96px;line-height:1.03;font-weight:800;letter-spacing:-.03em;
+}
+.titular.chico{font-size:72px}
+em{font-style:normal}
+.titular em{color:var(--ambar)}
+.bajada{
+  font-size:38px;line-height:1.35;font-weight:400;margin-top:36px;opacity:.9;
+  max-width:22ch;
+}
+.numero{
+  font-size:150px;font-weight:800;color:var(--ambar);line-height:.9;
+  letter-spacing:-.05em;
+}
+.dato{font-size:170px;font-weight:800;letter-spacing:-.05em;color:var(--ambar);line-height:.9}
+.dato-label{font-size:34px;font-weight:500;opacity:.8;margin-top:24px;max-width:20ch}
+
+ul.lista{list-style:none;margin-top:48px;display:flex;flex-direction:column;gap:34px}
+ul.lista li{font-size:40px;line-height:1.3;padding-left:56px;position:relative}
+ul.lista li::before{
+  content:'';position:absolute;left:0;top:16px;
+  width:22px;height:22px;background:var(--ambar);border-radius:4px;
+}
+
+.spacer{flex:1}
+
+.cta{
+  font-size:46px;font-weight:700;line-height:1.25;color:var(--ambar);
+}
+.pie{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:48px;font-size:26px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;opacity:.75;
+}
+.marca{display:flex;align-items:center;gap:16px}
+.marca .iso{
+  height:52px;padding:0 14px;border-radius:12px;background:var(--ambar);
+  color:var(--azul);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:24px;letter-spacing:.02em;
+}
+.paginador{font-variant-numeric:tabular-nums}
+
+.cinta{position:absolute;left:0;top:0;width:14px;height:100%;background:var(--ambar)}
+.alerta .cinta{background:var(--teja)}
+.ok .cinta{background:var(--salvia)}

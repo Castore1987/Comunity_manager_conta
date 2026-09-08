@@ -1,0 +1,17 @@
+# Exportaciones pesadas y material en bruto
+*.mp4
+*.mov
+*.psd
+*.ai
+**/render/
+
+# Sistema
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Datos sensibles: las autorizaciones firmadas llevan datos personales
+datos/autorizaciones/*.pdf
+datos/autorizaciones/*.jpg
+datos/autorizaciones/*.png
+datos/clientes/
