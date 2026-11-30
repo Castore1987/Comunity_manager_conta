@@ -15,6 +15,38 @@ y el problema real con un consumidor.
 > "Dermocosmética" es un término comercial, no una categoría regulatoria propia.
 > Usarlo no habilita a hacer claims terapéuticos.
 
+## 🔴 REGLA ABSOLUTA: no se inventan envases ni productos
+
+**Ninguna imagen de producto puede ser generada por IA.** Ni un frasco, ni un
+pote, ni una caja, ni un kit, ni una etiqueta, ni un envoltorio.
+
+Esto no es una preferencia estética. Es que **mostrar un envase que no existe
+es representar falsamente el producto que se está vendiendo**, y queda
+alcanzado por las reglas de publicidad engañosa. Alguien puede comprar
+esperando recibir lo que vio en la foto.
+
+Las herramientas de diseño con IA inventan packaging plausible sin avisar: una
+caja de regalo con el logo encima, un frasco con una forma que no es la real.
+Hay que mirar cada pieza con esa sospecha.
+
+**Las únicas imágenes de producto admitidas:**
+1. Fotos reales provistas por la marca.
+2. Fotos del sitio oficial o del catálogo de la marca.
+3. Ninguna otra.
+
+**Qué sí se puede generar sin riesgo:**
+- Campos y formas de color abstractas
+- Texturas de crema, gel o agua, sin envase a la vista
+- Fondos, degradados, elementos gráficos
+- Fotografía de contexto sin producto identificable (manos, piel, luz)
+
+> La placa de Q10 que funcionó usaba una **textura de crema**, no un frasco.
+> Ese es el camino: cuando no hay foto real del producto, se resuelve con
+> color y textura, nunca inventando el envase.
+
+**Antes de aprobar cualquier pieza:** ¿aparece un envase? ¿Es una foto real?
+Si no estás seguro, no se publica.
+
 ## Regla madre
 
 **El rótulo aprobado y la lista de ingredientes (INCI) son la única fuente de

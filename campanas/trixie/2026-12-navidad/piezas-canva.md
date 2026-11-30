@@ -1,43 +1,85 @@
-# Piezas producidas en Canva — Navidad TRIXIE 2026
+# Piezas en Canva — Navidad TRIXIE 2026
 
-Todas generadas con el Brand Kit de TRIXIE y tomando como referencia visual
-material de 2025. Están en la cuenta de Canva, editables.
+## 🔴 Dirección de arte definitiva
 
-| # | Pieza | Formato | Fase | Link |
-|---|---|---|---|---|
-| 1 | Anuncio 20% OFF | Post 1080×1440 | 1 Instalar | https://canva.link/1no8vvisbi6aso6 |
-| 2 | "Un frasco suelto no se regala" | Post 1080×1440 | 1 Instalar | https://canva.link/1n6nbzxrl3tzvd0 |
-| 3 | Fecha límite de envío | Historia 1080×1920 | 3 Fecha límite | https://canva.link/uoozi5oek6q3oau |
+**Referencia del rebranding: la campaña de la iMac G3 de finales de los 90.**
+Las computadoras translúcidas de colores caramelo, un color por unidad.
 
-## Pendientes de cada pieza
+Eso explica el sistema que ya existe en el packaging —un color por línea— y
+define cómo se ven las piezas:
 
-**Pieza 1 — Anuncio 20%**
-- [ ] Confirmar condiciones del 20% y sumarlas al copy
+- Fondo **blanco** puro
+- Un campo de **color saturado y translúcido**, con brillo de gel o acrílico
+- El color es el protagonista; hace todo el trabajo
+- Tipografía **sans limpia y liviana**, poco texto, mucho aire
+- Composición simplísima
 
-**Pieza 2 — Kits como regalo**
-- [ ] Confirmar stock de los siete kits antes de publicar
+**Lo que NO es:** ni serif de lujo, ni nudes y beiges, ni dorados, ni brillos,
+ni moños, ni íconos navideños. Tampoco el registro de descuento masivo con el
+número gigante.
 
-**Pieza 3 — Fecha límite**
-- [ ] 🔴 **Reemplazar `[DÍA]` por la fecha real**, confirmada con el correo.
-      La pieza quedó con el marcador a propósito.
+> La placa de Q10 fue la que acertó el registro: campo de color sobre blanco,
+> textura, y nada más.
+
+## 🔴 Regla dura: no se inventan envases
+
+**Ninguna imagen de producto puede ser generada por IA.** Ver
+`marcas/trixie/compliance.md`. Cuando no hay foto real, la pieza se resuelve
+con color y textura.
 
 ---
 
-# Pruebas de contenido habitual (no son de campaña)
+## Aprobadas
 
-| Pieza | Línea | Link |
+| Pieza | Formato | Fase | Link |
+|---|---|---|---|
+| "Veinte por ciento" | Post 1080×1440 | 1 Instalar | https://canva.link/c179k8qewm998d3 |
+
+Forma translúcida roja sobre blanco. Sin producto, sin envases inventados.
+
+## Sin verificar
+
+| Pieza | Link | Estado |
 |---|---|---|
-| "Dos dedos. Esa es la cantidad." | Solar (rojo) | https://canva.link/ajzsgzb1o44qz6z |
-| "La Coenzima Q10, sin vueltas" | Anti-age (violeta) | https://canva.link/n9nm3ti0tytfe66 |
-| "40 años detrás del mostrador" | Marca | https://canva.link/twmdataob1peekk |
-| "¿En cuánto tiempo se nota?" | Historia | https://canva.link/x985tpmkp89o1ge |
+| "Un color para cada rutina" | https://canva.link/zildzjkx032mpua | ⚠️ No se pudo ver el render. **Revisar que no haya envases inventados antes de usarla.** |
 
-## Lo que confirmaron estas pruebas
+## 🔴 Para borrar de la cuenta
 
-- El sistema de color por línea funciona: la pieza anti-age salió violeta sola.
-- El rojo real del Brand Kit es **`#ff4851`**, no el `#D8232A` que había
-  estimado a ojo. Corregido en `graficas/temas/trixie.css`.
-- Canva resuelve bien la imagen cuando el brief describe la escena: en la pieza
-  de los dos dedos encontró una foto de dos dedos con protector.
-- **Hay que revisar el texto siempre:** en la primera pieza Canva escribió
-  "menes" en lugar de "menos". Se corrigió.
+Estas quedaron en Canva y **no se deben usar**. Las dos primeras tienen
+packaging inventado por IA; el resto tiene el registro equivocado.
+
+| Pieza | Link | Por qué |
+|---|---|---|
+| "Un frasco suelto no se regala" | https://canva.link/1n6nbzxrl3tzvd0 | **Caja de regalo inventada con el logo** |
+| Kits en nude/serif | https://canva.link/sx4bsh8ldnlrwi1 | **Pedí fotos de producto: tiene envases inventados** |
+| Fecha límite nude/serif | https://canva.link/t2e1yegnpboc4l2 | Registro equivocado, posible producto inventado |
+| "20% OFF" rojo con brillos | https://canva.link/1no8vvisbi6aso6 | Registro de liquidación |
+| "Veinte por ciento" nude/serif | https://canva.link/3krnjfipu2i36pf | Registro equivocado |
+| Fecha límite rojo | https://canva.link/uoozi5oek6q3oau | Registro equivocado |
+
+## Pendiente de producir
+
+- Historia de fecha límite, con la dirección iMac
+- Carrusel guía de regalos, fase 2
+- Piezas de fase 4
+
+---
+
+## Pruebas de contenido habitual
+
+| Pieza | Link | Veredicto |
+|---|---|---|
+| "La Coenzima Q10, sin vueltas" | https://canva.link/n9nm3ti0tytfe66 | ✅ **El registro correcto** |
+| "Dos dedos. Esa es la cantidad." | https://canva.link/ajzsgzb1o44qz6z | Descartada |
+| "40 años detrás del mostrador" | https://canva.link/twmdataob1peekk | Descartada |
+| "¿En cuánto tiempo se nota?" | https://canva.link/x985tpmkp89o1ge | Descartada |
+
+## Aprendizajes del proceso
+
+1. **Canva inventa packaging sin avisar.** Si el brief pide "fotografía de
+   producto", genera un envase plausible que no existe. Hay que prohibirlo
+   explícitamente en cada brief y mirar cada pieza con esa sospecha.
+2. **Canva mete errores de tipeo.** Escribió "menes" por "menos". Leer siempre.
+3. **El brief manda sobre el resultado.** Pedir "que se lea desde lejos" produce
+   un cartel de liquidación. Pedir contención produce una marca.
+4. El rojo real del Brand Kit es **`#FF4851`**.

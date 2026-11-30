@@ -80,6 +80,38 @@ sitio puede ser anterior al rebranding.
 Mientras tanto las plantillas del repo usan Inter, que es neutra y no choca.
 **Pedir la tipografía del Brand Kit.**
 
+## 🔴 Nunca se genera un envase con IA
+
+Ver `marcas/trixie/compliance.md`. Resumen: las imágenes de producto son fotos
+reales o no van. La IA inventa packaging plausible sin avisar.
+
+Cuando no hay foto real disponible, la pieza se resuelve con **color y
+textura**, que además es la dirección del rebranding.
+
+## 🔴 Códigos de marca premium
+
+TRIXIE es dermocosmética de alta gama. La dirección de arte tiene que leerse
+como una página de revista de una casa de cosmética de lujo, no como un banner
+de descuento.
+
+**Lo que define el registro premium:**
+
+| | Sí | No |
+|---|---|---|
+| Fondo | Nude, crema, blanco roto | Color plano y saturado |
+| Tipografía | Serif elegante, liviana, con aire entre letras | Condensada, pesada, en mayúsculas |
+| Descuento | Mencionado, en palabras, misma jerarquía | Número gigante |
+| Espacio | Mucho aire, composición minimalista | Todo lleno |
+| Imagen | Producto con luz natural suave, sombras largas | Stock con moños y cajas de regalo |
+| Decoración | Ninguna, o una línea fina | Brillos, confeti, estrellas, degradés |
+
+**Prohibido en piezas de campaña:** destellos dorados, confeti, moños, cintas
+de regalo, íconos navideños obvios, relojes o cuentas regresivas visuales,
+rojo plano de alarma.
+
+> El rojo de marca `#FF4851` es un acento, no un fondo. Usado como fondo
+> completo en cuerpo grande, la marca se lee barata.
+
 ## Reglas de composición
 
 1. **Fondo blanco por defecto.** `.placa clara`. El negro solo para la placa

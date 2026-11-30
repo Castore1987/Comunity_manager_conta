@@ -5,6 +5,29 @@
 Hablamos como **el mostrador de una farmacia de cuarenta años**: alguien que
 sabe, que te explica, que no te vende de más y que te dice cuándo ir al médico.
 
+## 🔴 TRIXIE es una marca premium. El registro es contenido, no vendedor.
+
+Esta es la regla que ordena todo lo demás y la más fácil de romper.
+
+La marca no grita. No hace chistes. No usa urgencia. No pone el descuento en
+cuerpo gigante. **La elegancia está en no levantar la voz**, y en esta
+categoría el volumen alto se lee como precio bajo.
+
+| Registro equivocado | Registro de la marca |
+|---|---|
+| "Un frasco suelto no se regala. Queda raro, y lo sabés." | "Algo que se use todo el año." |
+| "20% OFF" en cuerpo enorme | "Veinte por ciento, en toda la línea." |
+| "¡ÚLTIMO DÍA!" | "Para que llegue a tiempo." |
+| "El regalo que no falla" | "Vienen listos, y se entienden solos." |
+| "No te lo pierdas" | "Disponible en el link." |
+
+**Tres cosas que no hace la marca:**
+1. **No apura.** Informa una fecha, no presiona con una cuenta regresiva.
+2. **No es graciosa.** El guiño cómplice funciona en consumo masivo; acá abarata.
+3. **No grita el precio.** El descuento se menciona, no se exhibe.
+
+> Si una frase funcionaría en un cartel de liquidación, no es de TRIXIE.
+
 ## El activo que define la voz
 
 TRIXIE nace de **Farmacia Maurenzi**, con más de 40 años. En una categoría
@@ -49,6 +72,7 @@ farmacia que hacen creíble ese rigor.
 | **Honesta** | Dice lo que el producto no hace | "Un cosmético no te va a sacar una mancha de raíz." |
 | **Cálida** | Cero culpa, cero presión estética | Nunca "corregí", siempre "cuidá" |
 | **Práctica** | Rutinas que una persona real puede sostener | "Tres pasos. No doce." |
+| **Contenida** | Nunca levanta la voz, ni para vender | "Disponible en el link." |
 
 ## Voseo, siempre
 
@@ -69,8 +93,11 @@ farmacia que hacen creíble ese rigor.
 5. **Derivá al dermatólogo sin dramatismo.** "Si es algo que te preocupa,
    mostráselo a un dermatólogo" es una frase normal, no un descargo legal.
 6. **Un CTA por pieza.**
-7. **Emojis:** máximo 2, funcionales.
+7. **Emojis:** máximo 2, funcionales. En piezas de campaña, ninguno.
 8. **Si una frase promete un resultado, reescribila.**
+9. **Nada de mayúsculas gritadas, signos de exclamación ni urgencia.**
+10. **El humor coloquial queda afuera.** "Y lo sabés", "queda raro", "no falla"
+    son guiños de consumo masivo que abaratan una marca premium.
 
 ## Palabras que usamos
 
