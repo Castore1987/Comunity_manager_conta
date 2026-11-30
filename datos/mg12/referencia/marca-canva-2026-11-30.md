@@ -2,7 +2,11 @@
 
 Fuente: Brand Kit "MG 12" y diseños de la cuenta de Canva.
 
-## Identidad real ✅
+> ⚠️ **Identidad pendiente de reconfirmar.** El usuario avisó que hubo
+> rebranding. Lo de abajo sale de piezas de 2023–2026 y **puede estar vencido**.
+> No producir en volumen hasta confirmar.
+
+## Identidad (a reconfirmar)
 
 | Elemento | Valor |
 |---|---|
@@ -16,20 +20,17 @@ Fuente: Brand Kit "MG 12" y diseños de la cuenta de Canva.
 > El rojo aproximado es `#D4111E`, leído de las piezas. **Pedir el HEX exacto
 > del Brand Kit** para fijarlo.
 
-## Productos ✅
+## Productos
 
-| Producto | Presentación | Precio en la pieza | Aspecto |
-|---|---|---|---|
-| Magnesio líquido | 60 ml | $2.250 | Pomo blanco con etiqueta negra y roja |
-| Magnesio líquido | 150 ml | $3.300 | Botella blanca con etiqueta negra y roja |
-| **Super Grip** | 150 ml | $2.650 | Spray con líquido ámbar/dorado |
+➡️ **Ver `datos/mg12/referencia/precios-2025-11.md`.**
 
-> ⚠️ **Los precios son de julio de 2023.** No sirven para nada hoy más que para
-> conocer la estructura de la línea. Hace falta la lista actualizada.
+La lista de productos y precios de este archivo salía de una placa de **julio de
+2023** y fue descartada. La vigente es la de noviembre de 2025: cuatro SKU
+(magnesio 60 y 150 ml, Super Grip 60 y 125 ml) con cuatro niveles de precio.
 
 **Super Grip es un producto distinto del magnesio líquido** (el líquido es
-ámbar, no blanco). Probablemente sea un grip de agarre adherente. Hay que
-confirmar qué es, para qué deporte y en qué se diferencia.
+ámbar, no blanco). Hay que confirmar qué es, para qué deporte y en qué se
+diferencia.
 
 ## Lo que falta
 

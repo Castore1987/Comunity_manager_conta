@@ -5,6 +5,27 @@ description: Genera las piezas gráficas de cualquiera de las marcas del repo (p
 
 # Generar piezas gráficas
 
+> ## Dónde se producen las piezas
+>
+> **Canva es el destino natural** cuando hay una plantilla de marca vigente:
+> tiene los logos, las tipografías y los colores reales, y el equipo puede
+> editar a mano lo que vos dejes armado.
+>
+> **Pero hoy no se puede usar:** todas las plantillas de marca de la cuenta son
+> de 2022–2023, anteriores al rebranding. Hasta que haya plantillas nuevas, el
+> motor HTML de `graficas/` es el que se usa, y sirve además para bocetar
+> rápido y para que las piezas queden versionadas en git.
+>
+> **Limitaciones del flujo de Canva, ya probadas:**
+> - Ninguna plantilla tiene campos de autocompletado, así que `autofill-design`
+>   no sirve: hay que crear desde la plantilla y editar texto a mano.
+> - El texto nuevo entra en 16 px con la tipografía por defecto. Hay que
+>   formatear cada elemento (tamaño, color, posición) en una segunda pasada.
+> - Conviene cargarle campos de datos a las plantillas nuevas cuando existan:
+>   es una configuración de una sola vez y habilita el autocompletado.
+> - Nunca guardes un diseño sin aprobación: los cambios quedan en borrador
+>   hasta que se confirman.
+
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de

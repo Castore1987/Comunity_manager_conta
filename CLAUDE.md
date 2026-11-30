@@ -52,6 +52,28 @@ la métrica de éxito y el criterio para invertir en publicidad.
 
 Detalle en `comun/kpis.md`.
 
+## 🔴 Regla de vigencia del material
+
+**Solo se usa material de 2024 en adelante como referencia.** Nada anterior:
+ni placas, ni listas de precios, ni plantillas de marca.
+
+El motivo es concreto: hubo rebranding. Una placa de 2022 o 2023 puede tener
+el logo viejo, la paleta vieja y precios que no existen más. Usarla como
+referencia propaga el error a todo lo que se produzca después.
+
+Antes de tomar cualquier diseño de Canva como referencia, **mirá su fecha de
+creación**. Si es anterior a 2024, descartalo y buscá el equivalente más nuevo.
+
+> ⚠️ **Las plantillas de marca de Canva son todas de 2022–2023**, o sea
+> anteriores al rebranding. Por ahora **no sirven como base**. Hace falta que
+> la marca publique plantillas nuevas antes de poder usar ese flujo.
+
+## Marcas que NO están en este repo
+
+La cuenta de Canva tiene Brand Kits de **BE FITNESS** ("BF"), **BMU** y
+**FAMACIA**. No son parte de este trabajo. Si algún pedido las menciona,
+preguntá antes de producir.
+
 ## Reglas de trabajo (las tres marcas)
 
 - **Todo entregable se guarda como archivo**, nunca solo en el chat.
