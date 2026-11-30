@@ -1,24 +1,34 @@
-/* Tema — TRIXIE Ciencia y Belleza (dermocosmética, Córdoba).
-   Colores y tipografía tomados del sitio real (trixiecyb.com.ar):
-   el coral #EF6777 es el color de marca y Onest es la tipografía del sitio.
-   Marca de fondo CLARO: usá .placa.clara por defecto y .placa.oscura
-   solo para la placa de cierre. */
-@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap');
-/* Nota: si al exportar el PNG la tipografía sale como Inter, es porque el
-   entorno no tiene acceso a fonts.googleapis.com. En una máquina con internet
-   carga Onest sin problema. Para asegurarla siempre, descargá los .woff2 a
-   graficas/fuentes/ y reemplazá este @import por una regla @font-face local. */
+/* Tema — TRIXIE Ciencia y Belleza
+   Tomado del packaging y del catálogo SESON 2025-2026 (septiembre 2025),
+   posterior al rebranding. Material anterior a 2025 NO se usa como referencia.
+
+   El sistema real de la marca es:
+     fondo blanco + logotipo negro + UN COLOR POR LÍNEA DE PRODUCTO.
+   Por eso el acento no es fijo: se elige con una clase de línea en el <body>.
+
+   Uso:
+     <body class="linea-solar">     → rojo
+     <body class="linea-antiage">   → violeta
+     <body class="linea-vitc">      → naranja
+     <body class="linea-postsolar"> → turquesa
+     <body class="linea-temporada"> → rosa (campañas de sale y fechas) */
 :root{
-  --fondo-claro:#FFFFFF;    /* blanco, como el sitio */
-  --fondo-oscuro:#2A2326;   /* casi negro cálido, para la placa de cierre */
-  --acento:#EF6777;         /* coral TRIXIE — color de marca del sitio */
-  --apoyo:#F2C1B7;          /* nude, secundario del sitio */
-  --alerta:#C0392B;         /* advertencias y leyendas */
-  --texto-oscuro:#231E20;
-  --texto-claro:#FFFBFA;
-  --fuente:'Onest','Inter',system-ui,sans-serif;
-  --tracking-titular:-.015em;  /* más abierto: se lee editorial */
-  --margen:104px;              /* más aire que las otras marcas */
+  --fondo-claro:#FFFFFF;
+  --fondo-oscuro:#1A1A1A;   /* negro del logotipo */
+  --acento:#D8232A;         /* por defecto: rojo (la línea más amplia) */
+  --apoyo:#F2A0C0;          /* rosa de temporada */
+  --alerta:#B3261E;
+  --texto-oscuro:#1A1A1A;
+  --texto-claro:#FFFFFF;
+  --tracking-titular:-.015em;
+  --margen:104px;
 }
-/* Sobre blanco, el pie con opacidad baja se pierde: lo levantamos. */
+/* Un color por línea de producto, como en el packaging */
+body.linea-solar      { --acento:#D8232A; }  /* Pantalla Solar, Bronceador, Nutri-Repair */
+body.linea-antiage    { --acento:#8B7BC4; }  /* Q10 Anti-Age, Sérum Anti-Age */
+body.linea-vitc       { --acento:#F28C28; }  /* Sérum de Vitamina C */
+body.linea-postsolar  { --acento:#3FB8AF; }  /* Gel Post Solar */
+body.linea-temporada  { --acento:#EF6777; }  /* sales y fechas especiales */
+
+/* Sobre blanco el pie con opacidad baja se pierde. */
 .placa.clara .pie{opacity:.9}

@@ -1,84 +1,108 @@
-# Identidad visual — Dermocosmética
+# Identidad visual — TRIXIE Ciencia y Belleza
 
-> Sistema provisorio. Si existe manual de marca, reemplaza a este archivo.
+> **Fuente: material de 2025 en adelante, posterior al rebranding.**
+> Catálogo "SESON 2025-2026" (septiembre 2025), "¡Nuevo Serum Trixie!"
+> (noviembre 2025) y "NUEVOS KITS" (diciembre 2025).
+>
+> **Nada anterior a 2025 se usa como referencia.** Eso incluye las siete
+> plantillas de marca de Canva, que son todas de 2022–2023 y quedaron
+> desactualizadas por el rebranding.
 
-## Paleta
+## El sistema: un color por línea de producto
 
-| Rol | Nombre | HEX | Uso |
+Este es el hallazgo que ordena todo. TRIXIE **no tiene un color de marca único**.
+Tiene una estructura:
+
+```
+fondo blanco  +  logotipo negro  +  un color por línea
+```
+
+Cada producto lleva una banda de color en la etiqueta que identifica su línea.
+Es un sistema bueno y ya existe en el packaging — solo hay que respetarlo en
+el contenido.
+
+| Línea | Color | HEX | Productos |
 |---|---|---|---|
-| Base clara | Nude | `#F3EAE4` | Fondo principal (esta marca es clara, no oscura) |
-| Base oscura | Cacao | `#3A2E2A` | Fondos de contraste, placas de cierre |
-| Acento | Terracota rosada | `#C98B7A` | Datos clave, CTA |
-| Apoyo | Salvia | `#8FA396` | Estados positivos, ingredientes |
-| Alerta | Óxido | `#A85A42` | Advertencias, leyendas |
-| Texto oscuro | Tinta cálida | `#2A211E` | Texto sobre claro |
-| Texto claro | Marfil | `#FAF6F2` | Texto sobre oscuro |
+| **Solar** | Rojo | `#D8232A` | Pantalla Solar, Bronceador, Nutri-Repair |
+| **Anti-Age** | Violeta | `#8B7BC4` | Q10 Anti-Age, Sérum Anti-Age |
+| **Vitamina C** | Naranja | `#F28C28` | Sérum de Vitamina C |
+| **Post solar** | Turquesa | `#3FB8AF` | Gel Post Solar |
+| **Temporada** | Rosa | `#EF6777` | Sales, Navidad, fechas especiales |
 
-**Diferencia clave con las otras dos marcas:** EME y MG12 son marcas de fondo
-oscuro. Esta es de **fondo claro**. El skincare se lee limpio, aireado y con
-mucho espacio en blanco — un feed oscuro en esta categoría se ve pesado.
+> `[VERIFICAR]` Los HEX están leídos de las piezas, no de un manual. Pedir los
+> exactos del Brand Kit antes de producir en volumen.
+
+**Cómo se usa en el repo:** el tema `graficas/temas/trixie.css` define una clase
+por línea. Se pone en el `<body>`:
+
+```html
+<body class="linea-solar">      <!-- rojo -->
+<body class="linea-antiage">    <!-- violeta -->
+<body class="linea-vitc">       <!-- naranja -->
+<body class="linea-postsolar">  <!-- turquesa -->
+<body class="linea-temporada">  <!-- rosa -->
+```
+
+Una pieza sobre protector solar sale roja; una sobre Q10, violeta. Sin tocar
+nada más.
+
+## Packaging actual ✅
+
+- **Envases blancos.** Potes para las cremas, botellas con dispensador para
+  solares y corporales, goteros de vidrio ámbar para los sérums.
+- **Logotipo TRIXIE en negro**, con el símbolo ®.
+- **Banda de color horizontal** en la etiqueta, según la línea.
+- El dato técnico (F.P.S., tipo de piel) va en la etiqueta, visible.
+
+Se ve limpio y ordenado. **El producto es el mejor activo visual que tiene la
+marca: mostrarlo grande y bien iluminado rinde más que cualquier decoración.**
+
+## Comunicación de temporada
+
+Las piezas de sale del catálogo 2025-2026 usan degradés y tipografía display:
+rosa y lila para primavera-verano, celeste con textura de agua para "Summer
+Vibes", rosa con rojo y dorado para Navidad.
+
+Es un registro distinto del packaging, y está bien: **son banners de promoción,
+no la marca base**. La regla práctica: contenido educativo y de producto con el
+sistema blanco + color de línea; campañas de descuento pueden usar el registro
+de temporada.
+
+Lo que no conviene es que el contenido de todos los días se vea como un banner
+de sale permanente.
 
 ## Tipografía
 
-**Inter** 700/800 titulares, 400/500 cuerpo. Tracking un poco más abierto que
-en las otras marcas: `-0.01em` en titulares en vez de `-0.03em`. Se lee más
-editorial, menos corporativo.
+`[VERIFICAR]` No la pude leer de las piezas. El sitio usa **Onest**, pero el
+sitio puede ser anterior al rebranding.
+
+Mientras tanto las plantillas del repo usan Inter, que es neutra y no choca.
+**Pedir la tipografía del Brand Kit.**
 
 ## Reglas de composición
 
-1. **Mucho aire.** Márgenes más generosos (10% del lado corto, no 8%).
-2. **La textura manda.** El contenido que más convierte en skincare es el
-   producto aplicándose: textura en la mano, en la piel, el envase abierto.
-3. **Luz natural, siempre.** Nada de luz dura ni de flash.
-4. **Sin retoque de piel.** Ninguno. Es regla de compliance, no estética.
-5. **Nada de iconografía médica.** Ni cruces, ni guardapolvos, ni gráficos
-   clínicos.
-6. **Un solo elemento en terracota por placa.**
+1. **Fondo blanco por defecto.** `.placa clara`. El negro solo para la placa
+   de cierre.
+2. **Un solo elemento en el color de línea por placa.**
+3. **Mucho aire.** Margen de 104 px, más que las otras marcas.
+4. **El envase es el protagonista.** Foto de producto grande, luz natural,
+   fondo limpio.
+5. **Sin retoque de piel.** Ninguno. Es regla de compliance.
+6. **Nada de iconografía médica.**
 
 ## Qué no hacer
 
+- Mezclar colores de línea en una misma pieza.
+- Usar el registro de sale para contenido educativo.
 - Fotos de piel retocada o filtrada.
-- Imágenes clínicas o de afecciones.
-- "Antes y después" que no cumplan las seis reglas de `compliance.md`.
-- Mujeres tocándose la cara con gesto de preocupación. Es el cliché de la
-  categoría y además construye la inseguridad que esta marca no usa.
-- Degradados rosas con brillos. Se lee barato.
-
-## El packaging real ✅
-
-Visto en las piezas de Canva: envases **blancos, limpios y minimalistas**, con
-el logotipo TRIXIE en negro y una etiqueta de color que identifica la línea
-(naranja en el Q10 Plus, magenta en los sérums, celeste en la Emulsión
-Tri-Dermic). Se ve premium y ordenado.
-
-## 🔴 La desconexión que hay que resolver
-
-El packaging y el sitio van por un lado; **las piezas de Instagram van por otro**.
-
-| | Packaging y sitio | Piezas de Instagram |
-|---|---|---|
-| Fondo | Blanco limpio | Degradé azul a verde |
-| Color | Coral `#EF6777` | Rosa fucsia neón |
-| Tipografía | Onest | Tipografía de plantilla con contorno |
-| Decoración | Ninguna | Flechas dibujadas a mano |
-| Sensación | Farmacia, cuidado, premium | Plantilla genérica de Canva |
-
-Un producto que se ve premium comunicado con una plantilla neón se devalúa.
-Y el degradé azul-verde no aparece en ningún otro lado de la marca.
-
-**La recomendación es alinear el contenido con el producto, no al revés:**
-fondo blanco, coral como único acento, Onest, y que el envase sea el
-protagonista. El producto ya se ve bien — hay que dejarlo verse.
-
-> Es una observación sobre criterio visual, no sobre normativa. La decisión es
-> de la marca.
+- Mujeres tocándose la cara con gesto de preocupación: es el cliché de la
+  categoría y construye la inseguridad que esta marca no usa.
 
 ## Activos que faltan
 
-- [x] **Hay Brand Kit en Canva** ("Trixie") ✅
-- [ ] **Logo en SVG y PNG** → `graficas/marca/trixie/` (el isotipo actual de
-      las plantillas es una "T" provisoria)
-- [ ] Los `.woff2` de Onest → `graficas/fuentes/`
+- [ ] **HEX exactos del Brand Kit** para los cinco colores de línea
+- [ ] **Tipografía oficial** post-rebranding
+- [ ] **Logo en SVG y PNG** → `graficas/marca/trixie/` (el isotipo "T" de las
+      plantillas es provisorio)
 - [ ] Fotos de producto en alta: envase solo, abierto, textura en la mano
-- [ ] Fotos de rótulos legibles de cada producto
-- [ ] Kits armados fotografiados
+- [ ] **Plantillas de marca nuevas en Canva**, posteriores al rebranding
