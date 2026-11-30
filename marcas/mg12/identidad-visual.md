@@ -1,28 +1,43 @@
 # Identidad visual — MG12
 
-> Sistema provisorio. Si hay manual de marca, reemplaza a este archivo.
+> **Paleta y elementos tomados de la marca real** (Brand Kit y piezas de Canva,
+> 2026-11-30). Detalle en `datos/mg12/referencia/marca-canva-2026-11-30.md`.
 
-## Paleta
+## Paleta ✅
 
 | Rol | Nombre | HEX | Uso |
 |---|---|---|---|
-| Base | Grafito | `#15181C` | Fondos principales |
-| Base clara | Tiza | `#ECEBE4` | Fondos claros, fichas técnicas |
-| Acento | Volt | `#C6F03C` | Datos clave, CTA |
-| Apoyo | Azul señal | `#3D8BF0` | Comparativas, información |
-| Alerta | Rojo | `#FF5436` | Advertencias de seguridad |
-| Texto oscuro | Negro | `#101214` | Texto sobre claro |
-| Texto claro | Blanco tiza | `#F7F7F2` | Texto sobre oscuro |
+| Base | Negro | `#0B0B0D` | Fondo principal |
+| Base clara | Blanco hueso | `#F2F2F0` | Fichas técnicas, comparativas |
+| **Acento** | **Rojo MG12** | **`#D4111E`** | **El color de marca.** Datos clave, CTA |
+| Apoyo | Gris | `#8A8A8F` | Secundario |
+| Alerta | Naranja | `#FF8A00` | Advertencias de seguridad — tiene que diferenciarse del rojo de marca |
+| Texto oscuro | Negro | `#0B0B0D` | Texto sobre claro |
+| Texto claro | Blanco | `#FFFFFF` | Texto sobre oscuro |
 
-**La lógica:** negro y blanco tiza son los colores literales del producto. El
-volt es lo que te despega de una categoría donde todos usan negro, blanco y
-rojo. Alto contraste, legible en un celular a media luz en un gimnasio.
+> `[VERIFICAR]` El rojo está leído de las piezas, no del Brand Kit.
+> **Pedir el HEX exacto** antes de producir en volumen.
+
+**Nota:** en un primer momento propuse una paleta verde-volt para despegarse de
+la categoría. Estaba mal: la marca ya tiene identidad propia y es negro, rojo y
+blanco. Se respeta la que existe.
+
+## Elementos de marca ✅
+
+- **Logotipo:** "MG12" en bastardilla pesada, blanco con contorno
+- **Isotipo:** estrella / flecha roja sobre el logotipo
+- **Tagline:** **"BREAK YOUR LIMITS"**
+- **Bajada:** **"CREADO POR ATLETAS PARA ATLETAS"** ← argumento de venta fuerte,
+  usalo en contenido, no solo en el envase
+- **Nombre del producto en el envase:** "LIQUID GRIP"
 
 ## Tipografía
 
-**Inter** 800 para titulares (más peso que las otras marcas), 500 para cuerpo.
-Titulares en caja alta cuando son cortos: funciona con el registro deportivo y
-con la tipografía condensada que domina la categoría.
+El envase y las piezas usan una **bastardilla condensada pesada** en caja alta.
+`[VERIFICAR]` cuál es exactamente, en el Brand Kit.
+
+Mientras tanto las plantillas del repo usan Inter 800, que no es la de la marca.
+Si la tipografía real está en el Brand Kit, pedila y se reemplaza.
 
 ## Reglas propias de esta marca
 

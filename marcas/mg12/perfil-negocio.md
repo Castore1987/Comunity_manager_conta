@@ -18,19 +18,28 @@ manos.
 - [ ] **¿Qué relación tenés con MG12?**
       <<marca propia / fabricante / distribuidor / revendedor / cliente>>
 - [ ] **¿La fabrican ustedes o la compran hecha?** <<COMPLETAR>>
-- [ ] **¿Hay manual de marca?** <<sí/no>>
+- [x] **Hay Brand Kit en Canva** ("MG 12") ✅ — falta el HEX exacto del rojo y
+      la tipografía oficial
+- [ ] ¿Hay manual de marca escrito además del Brand Kit? `<<sí/no>>`
 - [ ] **¿Quién responde por lo que se publica?** <<COMPLETAR>>
 
-## 2. Línea de productos
+## 2. Línea de productos ✅ (parcial)
 
-| # | Producto | Para qué deporte | Presentación | Precio | Costo | Margen | ¿Empujar? |
-|---|---|---|---|---|---|---|---|
-| 1 | Magnesio líquido | | <<ml>> | | | | |
-| 2 | <<ej: magnesio en polvo>> | | | | | | |
-| 3 | <<ej: bloque / pelota de tiza>> | | | | | | |
-| 4 | <<ej: chalk bag / bolsita>> | | | | | | |
-| 5 | <<ej: grips de gimnasia / calistenia>> | | | | | | |
-| 6 | <<ej: straps, muñequeras, tape>> | | | | | | |
+Relevado de las piezas de Canva. **Los precios son de julio de 2023 y no sirven
+hoy**: hace falta la lista actualizada.
+
+| # | Producto | Presentación | Precio 2023 | Precio hoy | Costo | Margen |
+|---|---|---|---|---|---|---|
+| 1 | Magnesio líquido ("Liquid Grip") | 60 ml | $2.250 | `<<COMPLETAR>>` | | |
+| 2 | Magnesio líquido ("Liquid Grip") | 150 ml | $3.300 | `<<COMPLETAR>>` | | |
+| 3 | **Super Grip** (spray, líquido ámbar) | 150 ml | $2.650 | `<<COMPLETAR>>` | | |
+| 4 | `<<¿hay más productos de la línea GRIP?>>` | | | | | |
+
+- [ ] **¿Qué es Super Grip exactamente?** El líquido es ámbar, no blanco, así
+      que no es tiza líquida. ¿Es un grip adherente? ¿Para qué deporte?
+      ¿En qué se diferencia del magnesio? Es una pieza de contenido por sí sola.
+- [ ] **Lista de precios actualizada**
+- [ ] ¿Hay accesorios además de los líquidos (bolsitas, grips, straps)?
 
 - **Producto estrella:** <<COMPLETAR>>
 - **Producto puerta de entrada:** <<COMPLETAR>>
@@ -105,11 +114,14 @@ Esto es lo que más preguntan y lo que más vende cuando está bien comunicado.
 
 ## 7. Diferencial real
 
-Tres razones verificables. "Calidad" no es un diferencial: lo dice toda la categoría.
+La marca ya declara uno en el envase y está desaprovechado:
 
-1. <<COMPLETAR>>
-2. <<COMPLETAR>>
-3. <<COMPLETAR>>
+1. ✅ **"CREADO POR ATLETAS PARA ATLETAS"** — es un argumento de origen fuerte
+   y hoy solo figura en la etiqueta, no en el contenido.
+   - [ ] ¿Quiénes son esos atletas? ¿Se pueden nombrar o mostrar?
+     Eso convierte un claim de etiqueta en contenido real.
+2. `<<COMPLETAR>>`
+3. `<<COMPLETAR>>`
 
 ## 8. Prueba social
 

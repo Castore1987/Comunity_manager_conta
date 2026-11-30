@@ -44,8 +44,38 @@ editorial, menos corporativo.
   categoría y además construye la inseguridad que esta marca no usa.
 - Degradados rosas con brillos. Se lee barato.
 
+## El packaging real ✅
+
+Visto en las piezas de Canva: envases **blancos, limpios y minimalistas**, con
+el logotipo TRIXIE en negro y una etiqueta de color que identifica la línea
+(naranja en el Q10 Plus, magenta en los sérums, celeste en la Emulsión
+Tri-Dermic). Se ve premium y ordenado.
+
+## 🔴 La desconexión que hay que resolver
+
+El packaging y el sitio van por un lado; **las piezas de Instagram van por otro**.
+
+| | Packaging y sitio | Piezas de Instagram |
+|---|---|---|
+| Fondo | Blanco limpio | Degradé azul a verde |
+| Color | Coral `#EF6777` | Rosa fucsia neón |
+| Tipografía | Onest | Tipografía de plantilla con contorno |
+| Decoración | Ninguna | Flechas dibujadas a mano |
+| Sensación | Farmacia, cuidado, premium | Plantilla genérica de Canva |
+
+Un producto que se ve premium comunicado con una plantilla neón se devalúa.
+Y el degradé azul-verde no aparece en ningún otro lado de la marca.
+
+**La recomendación es alinear el contenido con el producto, no al revés:**
+fondo blanco, coral como único acento, Onest, y que el envase sea el
+protagonista. El producto ya se ve bien — hay que dejarlo verse.
+
+> Es una observación sobre criterio visual, no sobre normativa. La decisión es
+> de la marca.
+
 ## Activos que faltan
 
+- [x] **Hay Brand Kit en Canva** ("Trixie") ✅
 - [ ] **Logo en SVG y PNG** → `graficas/marca/trixie/` (el isotipo actual de
       las plantillas es una "T" provisoria)
 - [ ] Los `.woff2` de Onest → `graficas/fuentes/`

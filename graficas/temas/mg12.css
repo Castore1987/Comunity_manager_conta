@@ -1,14 +1,15 @@
-/* Tema — MG12. Negro y tiza (los colores del producto) + volt para despegarse
-   de una categoría donde todos usan negro, blanco y rojo. Alto contraste:
-   se mira en movimiento, en un celular, en un gimnasio. */
+/* Tema — MG12. Colores tomados de la marca real (envase y piezas de Canva):
+   negro, rojo y blanco. El isotipo es una estrella/flecha roja sobre el
+   logotipo en bastardilla. Alto contraste: se mira en movimiento, en un
+   celular, en un gimnasio. */
 :root{
-  --fondo-oscuro:#15181C;   /* grafito */
-  --fondo-claro:#ECEBE4;    /* tiza */
-  --acento:#C6F03C;         /* volt */
-  --apoyo:#3D8BF0;          /* azul señal */
-  --alerta:#FF5436;         /* advertencias de seguridad */
-  --texto-oscuro:#101214;
-  --texto-claro:#F7F7F2;
+  --fondo-oscuro:#0B0B0D;   /* negro */
+  --fondo-claro:#F2F2F0;    /* blanco hueso */
+  --acento:#D4111E;         /* rojo MG12 */
+  --apoyo:#8A8A8F;          /* gris */
+  --alerta:#FF8A00;         /* naranja — advertencias de seguridad */
+  --texto-oscuro:#0B0B0D;
+  --texto-claro:#FFFFFF;
 }
-/* El isotipo volt necesita texto oscuro encima. */
-.marca .iso{color:#15181C}
+/* El rojo de marca necesita texto blanco encima, no negro. */
+.marca .iso{color:#FFFFFF}

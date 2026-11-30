@@ -39,8 +39,13 @@ Rioplatense. "Vos", "tenés", "probá", "fijate", "se te va".
    credibilidad con el público que más te importa.
 3. **No garantices nada.** Ni agarre perfecto, ni más repeticiones, ni récords.
    Ver `compliance.md`.
-4. **Cero motivación de plantilla.** Nada de "sin dolor no hay gloria", "no
-   excuses", "beast mode". Es el ruido del que queremos diferenciarnos.
+4. **El tagline de la marca sí; el relleno motivacional no.**
+   **"BREAK YOUR LIMITS"** es el tagline del envase: es la firma de la marca y
+   se usa. **"CREADO POR ATLETAS PARA ATLETAS"** también, y es un argumento de
+   venta fuerte que hoy solo está en la etiqueta.
+   Lo que no va es rellenar los copys con motivación de plantilla: "sin dolor
+   no hay gloria", "sin excusas", "beast mode", "rompé tus límites" repetido en
+   cada pieza. Una cosa es la firma de la marca, otra es el ruido.
 5. **Frases cortas.** Como el deporte.
 6. **Un CTA por pieza.**
 7. **Emojis:** máximo 2, funcionales. **Nunca** 💪🔥😤.
@@ -54,9 +59,12 @@ rinde · se te va · aguanta · probá · entrenás
 
 ## Palabras que NO usamos
 
-beast mode · sin excusas · no pain no gain · rompé tus límites · el mejor ·
-revolucionario · garantizado · nunca más se te resbala · insuperable ·
-recuperación · energía · bienestar
+beast mode · sin excusas · no pain no gain · el mejor · revolucionario ·
+garantizado · nunca más se te resbala · insuperable · recuperación · energía ·
+bienestar
+
+*(«Break your limits» queda fuera de esta lista: es el tagline de la marca.
+Se usa como firma, no como relleno en cada copy.)*
 
 ## Cómo suena bien vs. mal
 
