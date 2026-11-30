@@ -1,0 +1,23 @@
+fecha,hora,plataforma,formato,fase,gancho,cta,estado,pieza
+2026-12-01,09:00,Instagram,Post,1 Instalar,"20% OFF en toda la línea, todo diciembre","Comprá en el link",listo,graficas/01-anuncio-20.md
+2026-12-01,13:00,Instagram,Historias,1 Instalar,"Arrancó el 20%","Link",a producir,
+2026-12-03,09:00,Instagram,Post,1 Instalar,"Un frasco suelto no se regala","Mirá los kits",listo,graficas/02-kits-regalo.md
+2026-12-04,13:00,Instagram,Historias,1 Instalar,"Kit por kit: qué trae cada uno","Link",a producir,
+2026-12-06,19:30,Instagram,Reel,1 Instalar,"Siete kits. Te digo cuál es cuál","Link en bio",a producir,
+2026-12-09,09:00,Instagram,Carrusel,2 Elegir,"¿Para quién es el regalo?","Link en bio",a producir,
+2026-12-10,13:00,Instagram,Historias,2 Elegir,"Encuesta: ¿para quién comprás?","Respondé",a producir,
+2026-12-11,19:30,Instagram,Reel,2 Elegir,"El regalo que no falla","Link en bio",a producir,
+2026-12-13,09:00,Instagram,Post,2 Elegir,"Qué trae el Tri-Action Ritual","Link en bio",a producir,
+2026-12-15,13:00,Instagram,Historias,2 Elegir,"Últimos días para elegir tranquilo","Link",a producir,
+2026-12-16,09:00,Instagram,Historias,3 Fecha límite,"Último día para que llegue","Link en bio",listo,graficas/03-fecha-limite.md
+2026-12-17,09:00,Instagram,Historias,3 Fecha límite,"Quedan 5 días","Link",a producir,
+2026-12-18,09:00,Instagram,Post,3 Fecha límite,"Comprá hasta el [DÍA] y llega antes del 24","Link en bio",a producir,
+2026-12-19,09:00,Instagram,Historias,3 Fecha límite,"Quedan 3 días","Link",a producir,
+2026-12-20,09:00,Instagram,Historias,3 Fecha límite,"Quedan 2 días","Link",a producir,
+2026-12-21,09:00,Instagram,Historias,3 Fecha límite,"Mañana es el último día","Link",a producir,
+2026-12-22,09:00,Instagram,Historias,3 Fecha límite,"Hoy es el último día para que llegue","Link",a producir,
+2026-12-23,13:00,Instagram,Historias,4 Autorregalo,"¿Y vos qué te vas a regalar?","Link",a producir,
+2026-12-26,09:00,Instagram,Post,4 Autorregalo,"Ahora sí, algo para vos","Link en bio",a producir,
+2026-12-27,19:30,Instagram,Reel,4 Autorregalo,"Empezá el verano con la piel cuidada","Link en bio",a producir,
+2026-12-29,13:00,Instagram,Historias,4 Autorregalo,"Quedan 3 días de 20%","Link",a producir,
+2026-12-31,10:00,Instagram,Historias,4 Autorregalo,"Último día del 20%","Link",a producir,

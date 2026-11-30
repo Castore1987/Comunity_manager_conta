@@ -23,14 +23,15 @@ el contenido.
 
 | Línea | Color | HEX | Productos |
 |---|---|---|---|
-| **Solar** | Rojo | `#D8232A` | Pantalla Solar, Bronceador, Nutri-Repair |
+| **Solar** | Rojo | **`#FF4851`** ✅ | Pantalla Solar, Bronceador, Nutri-Repair |
 | **Anti-Age** | Violeta | `#8B7BC4` | Q10 Anti-Age, Sérum Anti-Age |
 | **Vitamina C** | Naranja | `#F28C28` | Sérum de Vitamina C |
 | **Post solar** | Turquesa | `#3FB8AF` | Gel Post Solar |
 | **Temporada** | Rosa | `#EF6777` | Sales, Navidad, fechas especiales |
 
-> `[VERIFICAR]` Los HEX están leídos de las piezas, no de un manual. Pedir los
-> exactos del Brand Kit antes de producir en volumen.
+> El rojo `#FF4851` está **confirmado**: lo aplicó el propio Brand Kit de Canva
+> al generar piezas. Los otros cuatro siguen leídos de las piezas a ojo —
+> `[VERIFICAR]` contra el Brand Kit antes de producir en volumen.
 
 **Cómo se usa en el repo:** el tema `graficas/temas/trixie.css` define una clase
 por línea. Se pone en el `<body>`:
