@@ -1,0 +1,12 @@
+/* Tema — MG12. Natural y serio, se despega del azul farmacia de la categoría. */
+:root{
+  --fondo-oscuro:#10332E;   /* verde profundo */
+  --fondo-claro:#F4F1E9;    /* crema */
+  --acento:#86D9BE;         /* menta */
+  --apoyo:#C9B99A;          /* arena */
+  --alerta:#C96A4C;         /* terracota — leyendas legales */
+  --texto-oscuro:#12201C;
+  --texto-claro:#FBFAF6;
+}
+/* El isotipo menta sobre verde necesita texto oscuro para contrastar. */
+.marca .iso{color:#10332E}

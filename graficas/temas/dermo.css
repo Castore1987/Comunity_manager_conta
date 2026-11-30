@@ -1,0 +1,13 @@
+/* Tema — Dermocosmética. Editorial y aireado. Marca de fondo CLARO:
+   usá .placa.clara por defecto y .placa.oscura solo para la placa de cierre. */
+:root{
+  --fondo-oscuro:#3A2E2A;   /* cacao */
+  --fondo-claro:#F3EAE4;    /* nude */
+  --acento:#C98B7A;         /* terracota rosada */
+  --apoyo:#8FA396;          /* salvia */
+  --alerta:#A85A42;         /* óxido */
+  --texto-oscuro:#2A211E;
+  --texto-claro:#FAF6F2;
+  --tracking-titular:-.01em;  /* más abierto: se lee editorial */
+  --margen:108px;             /* más aire que las otras marcas */
+}

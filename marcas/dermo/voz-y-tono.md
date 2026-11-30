@@ -1,0 +1,103 @@
+# Voz y tono — Dermocosmética
+
+## La idea en una línea
+
+Hablamos como **la amiga que estudió del tema**: sabe de ingredientes, no te
+vende milagros y te dice cuándo ir al dermatólogo.
+
+## Por qué este tono
+
+El skincare en redes se mueve entre la influencer que te promete piel de
+porcelana en dos semanas y la cuenta hiperclínica que habla en INCI y no se
+entiende. Las dos pierden gente.
+
+El lugar que funciona es el del **rigor accesible**: explicar qué hace un
+ingrediente, para qué piel sirve, y ser honesta con lo que un cosmético puede
+y no puede hacer. Esa honestidad es, hoy, el argumento de venta más fuerte de
+la categoría — el público está saturado de promesas.
+
+## Los cuatro atributos
+
+| Atributo | Qué significa | Cómo suena |
+|---|---|---|
+| **Informada** | Habla de ingredientes y de piel con precisión | "La niacinamida es esto y sirve para esto." |
+| **Honesta** | Dice lo que el producto no hace | "Un cosmético no te va a sacar una mancha de raíz." |
+| **Cálida** | Cero culpa, cero presión estética | Nunca "corregí", siempre "cuidá" |
+| **Práctica** | Rutinas que una persona real puede sostener | "Tres pasos. No doce." |
+
+## Voseo, siempre
+
+"Vos", "tenés", "probá", "fijate".
+
+## Reglas de escritura
+
+1. **Nunca generes inseguridad.** Es la línea que divide esta marca del resto
+   de la categoría. Prohibido todo lo que haga sentir mal a alguien por su piel.
+   - ❌ "¿Te da vergüenza salir sin base?"
+   - ✅ "Rutina de tres pasos para empezar."
+2. **Traducí el ingrediente.** Si decís "ácido hialurónico", la línea siguiente
+   explica qué es en criollo.
+3. **Decí lo que el producto NO hace.** Suena contraintuitivo y es lo que más
+   confianza genera. También te mantiene del lado correcto de la normativa.
+4. **Rutinas cortas.** Tres o cuatro pasos. Las rutinas de diez pasos no las
+   sostiene nadie y hacen sentir que es imposible.
+5. **Derivá al dermatólogo sin dramatismo.** "Si es algo que te preocupa,
+   mostráselo a un dermatólogo" es una frase normal, no un descargo legal.
+6. **Un CTA por pieza.**
+7. **Emojis:** máximo 2, funcionales.
+8. **Si una frase promete un resultado, reescribila.**
+
+## Palabras que usamos
+
+cuidar · rutina · constancia · tipo de piel · textura · hidratación · tolerancia ·
+sensibilidad · de a poco · sostenible · apariencia · aspecto
+
+## Palabras que NO usamos
+
+milagro · secreto · corregir · defecto · imperfección · combatir · eliminar ·
+borrar · tratar · curar · revolucionario · el mejor · piel perfecta ·
+"lo que nadie te dice" · antiedad (como promesa) · garantizado
+
+## Cómo suena bien vs. mal
+
+**Mal — inseguridad + claim + promesa de plazo**
+> ¿Cansada de esconder tus manchas? 😔
+> Nuestro sérum las elimina en solo 14 días. ¡Resultados garantizados!
+
+**Bien**
+> Las manchas son de las cosas que más nos preguntan.
+>
+> Lo honesto: un cosmético puede ayudar a que el tono se vea más parejo con
+> uso sostenido. No va a hacer desaparecer una mancha de raíz — eso es
+> territorio del dermatólogo.
+>
+> Si querés sumar algo a tu rutina, este sérum tiene [activo del rótulo] y
+> está formulado para [tipo de piel]. `[VERIFICAR contra rótulo]`
+>
+> Y si la mancha cambió de color o de tamaño, andá al dermatólogo. En serio.
+
+**Mal**
+> Rutina de 10 pasos para una piel perfecta ✨
+
+**Bien**
+> Rutina de tres pasos para empezar. Si sostenés estos tres, ya estás mejor que
+> con diez que abandonás en una semana.
+
+## Tono por plataforma
+
+| Plataforma | Tono | Largo |
+|---|---|---|
+| **Instagram feed** | Informativo, cálido | 80–140 palabras |
+| **Reels / TikTok** | Didáctico, rápido, visual | 20–40 s |
+| **Historias** | Conversacional, rutina en vivo | 1 idea por placa |
+| **Pinterest** | Puramente visual + texto descriptivo | — |
+| **DM** | Cercano, sin diagnosticar jamás | 2–4 líneas |
+
+## La regla de oro de las consultas
+
+Llegan fotos de piel con "¿qué me recomendás?". **No se diagnostica, no se
+recomienda para una condición, no se opina sobre la foto.**
+
+> "No te puedo recomendar nada sobre una foto, no sería serio. Lo que sí te
+> puedo contar es qué es cada producto y para qué tipo de piel está formulado.
+> Y si eso te preocupa, un dermatólogo lo mira en dos minutos."

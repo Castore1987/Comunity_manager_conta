@@ -1,13 +1,28 @@
 ---
 name: analisis-metricas
-description: Analiza las métricas exportadas de Instagram, TikTok, LinkedIn, Meta Ads o Google Business del Estudio EME y produce un diagnóstico con decisiones concretas y un reporte mensual. Usar cuando pidan analizar métricas, un reporte, resultados, estadísticas, o cuando digan /metricas o /reporte.
+description: Analiza las métricas exportadas de Instagram, TikTok, LinkedIn, Meta Ads, Mercado Libre o Google Business de una marca del repo y produce un diagnóstico con decisiones concretas y un reporte mensual. Usar cuando pidan analizar métricas, un reporte, resultados, estadísticas, ventas, o cuando digan /metricas o /reporte.
 ---
 
 # Analizar métricas y armar el reporte
 
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
+
 ## Regla número uno
 
-**No se inventan números.** Si no hay archivo de export en `datos/metricas/`,
+**No se inventan números.** Si no hay archivo de export en `datos/<marca>/metricas/`,
 pedilo y explicá cómo obtenerlo. No estimes, no completes con promedios del
 sector, no uses "aproximadamente". Un reporte con un número inventado es peor
 que no tener reporte.
@@ -25,7 +40,7 @@ misma línea.
 | LinkedIn | Página → Analytics → Export |
 | Google Business | Perfil → Rendimiento → Descargar |
 
-Guardar como `datos/metricas/AAAA-MM-plataforma.csv`.
+Guardar como `datos/<marca>/metricas/AAAA-MM-plataforma.csv`.
 
 ## Proceso de análisis
 
@@ -71,7 +86,7 @@ alguien pueda hacer el lunes a la mañana. Formato:
 
 ## Reporte mensual
 
-Usá `plantillas/reporte-mensual.md`. Guardalo en `datos/reportes/AAAA-MM.md`.
+Usá `comun/plantillas/reporte-mensual.md`. Guardalo en `datos/<marca>/reportes/AAAA-MM.md`.
 
 Orden obligatorio:
 1. Resultado de negocio (consultas, clientes, CAC)
@@ -92,3 +107,54 @@ Nunca al revés. El anexo va último porque es lo menos importante.
 | Retención < 30% | El gancho no cumple lo que promete | Reescribir ganchos, acortar |
 | Guardados altos, consultas bajas | Contenido demasiado completo | Dejar un paso que requiera contactarte |
 | CPL sube mes a mes | Público saturado o creatividad cansada | Renovar creatividades, ampliar público |
+
+---
+
+# Métricas en marcas de producto (mg12 y dermo)
+
+El proceso es el mismo. Lo que cambia es **qué métricas van arriba del reporte**.
+
+## Las métricas de negocio, por modelo
+
+| | eme (captación) | mg12 / dermo (producto) |
+|---|---|---|
+| Norte | Clientes nuevos | Facturación del mes |
+| Principal | Consultas calificadas, CAC, CPL | Unidades, ticket promedio, ROAS, CPA |
+| La que casi nadie mide | Tasa de cierre | **% de recompra** |
+| Intermedias | Visitas al perfil, clics | Clics al producto, agregados al carrito |
+| Diagnóstico | Alcance, retención, guardados | Alcance, retención, **guardados** |
+
+## El dato que ninguna plataforma te da
+
+**El % de recompra.** Ni Instagram, ni Meta Ads, ni Mercado Libre lo saben.
+Lo tiene que llevar el negocio, cruzando la lista de compradores mes a mes.
+
+Sin ese número no se puede calcular cuánto se puede pagar por un cliente, y
+todas las decisiones de inversión quedan a ojo. Si no existe, la primera
+recomendación del reporte es **empezar a llevarlo**.
+
+## Qué mirar en dermo específicamente
+
+**La tasa de guardado es el mejor predictor de ventas del mes siguiente.**
+El ciclo de decisión en skincare es largo: la gente guarda, lo piensa, y compra
+semanas después. Un mes con guardados altos y ventas bajas no es un mal mes:
+puede ser el mes anterior a uno bueno. Miralo con esa ventana.
+
+## Qué mirar en mg12 específicamente
+
+**El contenido de producto (rótulo, precio por día, cuánto rinde) suele
+convertir mejor que el de situación**, aunque el de situación tenga más
+alcance. Son dos funciones distintas: no compares sus métricas entre sí, compará
+cada uno contra sí mismo.
+
+## Archivos
+
+Los exports van en `datos/<marca>/metricas/` con el nombre
+`AAAA-MM-plataforma.csv`. En producto se suma un archivo que no viene de redes:
+
+```
+datos/<marca>/metricas/2026-11-ventas.csv
+```
+
+Con, como mínimo: fecha, producto, cantidad, monto, canal, y si el comprador
+es nuevo o repite. **Ese archivo es el más importante de todos.**

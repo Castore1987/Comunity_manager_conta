@@ -1,9 +1,24 @@
 ---
 name: guion-reels
-description: Escribe guiones de Reels, TikToks y Shorts para el Estudio EME, con gancho, desarrollo, CTA, texto en pantalla, indicaciones de toma y copy de publicación. Usar cuando pidan un reel, un video, un guion, un tiktok, un short, o cuando digan /reel.
+description: Escribe guiones de Reels, TikToks y Shorts para cualquiera de las marcas del repo, con gancho, desarrollo, CTA, texto en pantalla, indicaciones de toma y copy de publicación. Usar cuando pidan un reel, un video, un guion, un tiktok, un short, o cuando digan /reel.
 ---
 
 # Escribir un guion de Reel
+
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
 
 ## Estructura obligatoria
 
@@ -99,7 +114,7 @@ Uno solo. Nunca dos.
 ## Antes de dar por terminado
 
 - [ ] El gancho está en los primeros 2 segundos
-- [ ] Le habla a una sola persona de `marca/buyer-personas.md`
+- [ ] Le habla a una sola persona de `marcas/<marca>/buyer-personas.md`
 - [ ] Hay un solo CTA
 - [ ] Todo dato normativo está marcado `[VERIFICAR]`
 - [ ] Se entiende sin audio

@@ -1,0 +1,146 @@
+# Compliance — Dermocosmética
+
+> Tiene prioridad sobre cualquier idea creativa.
+
+## La distinción que ordena todo
+
+**Un cosmético cuida, protege, hidrata, limpia y mejora el aspecto.
+Un medicamento trata enfermedades. Esta marca vende cosméticos.**
+
+El momento en que una pieza empieza a hablar de tratar, curar o eliminar una
+afección de la piel, dejó de comunicar un cosmético y pasó a comunicar un
+producto que no es. Ahí aparecen el riesgo regulatorio, el rechazo publicitario
+y el problema real con un consumidor.
+
+> "Dermocosmética" es un término comercial, no una categoría regulatoria propia.
+> Usarlo no habilita a hacer claims terapéuticos.
+
+## Regla madre
+
+**El rótulo aprobado y la lista de ingredientes (INCI) son la única fuente de
+verdad.** No se afirma nada sobre un activo que no esté declarado en el
+producto, ni en una concentración que no esté confirmada por el fabricante.
+
+Toda afirmación sobre efectos, activos o resultados sale marcada `[VERIFICAR]`.
+
+## Lo que NO se puede decir
+
+**Verbos prohibidos:** cura · trata · elimina · borra · combate · corrige ·
+revierte · desaparece · previene (una enfermedad)
+
+| No se puede decir | Por qué | Alternativa |
+|---|---|---|
+| "Elimina el acné" | El acné es una afección; tratarla es terapéutico | "Formulado para pieles con tendencia grasa" |
+| "Borra las manchas" | Promete un resultado terapéutico | "Ayuda a unificar el tono" `[VERIFICAR]` |
+| "Trata la rosácea" | Condición médica | No mencionar la condición |
+| "Elimina las arrugas" | Imposible y engañoso | "Mejora la apariencia de las líneas finas" |
+| "Reemplaza al dermatólogo" | Peligroso | Nunca |
+| "Apto para todas las pieles" | No se puede garantizar | "Testeado en piel sensible" si hay respaldo |
+| "Sin efectos adversos" | No se puede afirmar | Nada |
+| "Resultados en 7 días garantizados" | Publicidad engañosa | "Uso continuo según indicación" |
+| "Mejor que [marca]" | Comparativa denigrante | Nunca |
+| "Dermatológicamente probado" sin respaldo | Requiere estudio que lo avale | Solo si existe el estudio |
+
+**Tampoco:**
+- Usar la palabra "tratamiento" para referirse a una afección médica.
+- Mencionar enfermedades de la piel (acné, rosácea, dermatitis, psoriasis,
+  melasma, vitíligo) presentando el producto como solución.
+- Mostrar imágenes clínicas de afecciones.
+- Sugerir que reemplaza una consulta o una medicación.
+- Usar iconografía médica que sugiera aval sanitario inexistente.
+
+## Antes y después: la trampa de la categoría
+
+Es el formato que más vende en skincare y el más problemático.
+
+Reglas para usarlo sin cruzarse:
+
+1. **Mismo encuadre, misma luz, misma distancia, sin maquillaje en ninguna de
+   las dos fotos.** Un "antes" con mala luz y un "después" con filtro es
+   publicidad engañosa, lisa y llana.
+2. **Sin retoque digital. Ninguno.** Ni suavizado, ni filtro, ni ajuste de piel.
+3. **Autorización escrita de la persona**, específica para uso publicitario.
+4. **No puede mostrar la evolución de una afección médica.** Si el "antes" es
+   un brote de acné, no va.
+5. **Indicar el plazo real y las condiciones de uso.**
+6. **Aclarar que los resultados varían según la persona.**
+
+Si alguna de las seis no se cumple, no se publica. Y si el "después" necesita
+filtro para verse mejor, el problema no es la foto.
+
+## Profesionales de la salud
+
+Si hay un dermatólogo, farmacéutico o cosmetólogo vinculado a la marca:
+
+- Se identifica con nombre y matrícula.
+- Se aclara el vínculo comercial si existe.
+- No puede prescribir ni diagnosticar en redes.
+- No puede responder consultas específicas de seguidores sobre su piel.
+- `[VERIFICAR]` — Los consejos profesionales regulan la publicidad de sus
+  matriculados. **Pendiente: confirmar las reglas del consejo que corresponda
+  antes de publicar contenido con un profesional identificado.**
+
+## Creadores de contenido y canjes
+
+- Todo contenido pago o por canje se identifica: `#publicidad` o `#canje`,
+  visible, no escondido entre veinte hashtags.
+- **El creador recibe un brief con esta página.** Si dice algo prohibido, el
+  problema es de la marca.
+- Aprobación previa a la publicación, siempre.
+- Nada de pedirle al creador que diga que "le curó" o "le eliminó" algo.
+
+## Consultas de seguidores sobre su piel
+
+Llegan todo el tiempo: "tengo esto, ¿qué me recomendás?" con foto.
+
+**No se diagnostica. No se recomienda para una condición. No se opina sobre
+una foto de la piel de alguien.**
+
+Respuesta correcta en `recursos/respuestas-dm.md`. La síntesis es: contar qué
+es el producto y para qué tipo de piel está formulado, y derivar al dermatólogo.
+
+## Publicidad pagada
+
+Meta y Google restringen fuertemente la publicidad de salud y belleza:
+
+- Sin "antes y después" de cuerpo o piel en anuncios (política de Meta).
+- Sin apelar a inseguridades personales ("¿Te da vergüenza tu piel?").
+- Sin implicar conocimiento de una condición del usuario.
+- Sin prometer resultados.
+
+Violarlo implica rechazo del anuncio y, repetido, restricción de la cuenta.
+
+## Antes de publicar — checklist
+
+- [ ] ¿Hay verbos prohibidos? (cura, trata, elimina, borra, combate)
+- [ ] ¿Se menciona una enfermedad de la piel como algo que el producto resuelve?
+- [ ] ¿Se promete un resultado o un plazo?
+- [ ] ¿Toda afirmación sobre activos está respaldada por el rótulo o el fabricante?
+- [ ] ¿Hay "antes y después"? ¿Cumple las seis reglas?
+- [ ] ¿Hay testimonio? ¿Autorización firmada? ¿Dice algo prohibido?
+- [ ] ¿Es contenido pago o canje? ¿Está identificado?
+- [ ] ¿Aparece un profesional? ¿Con matrícula y vínculo aclarado?
+- [ ] ¿Las imágenes están retocadas?
+- [ ] ¿El precio y la promoción están completos y vigentes?
+
+## Pendientes de esta página
+
+- [ ] Rótulos aprobados y listas INCI de cada producto
+- [ ] Número y titular del registro sanitario
+- [ ] Estudios que respalden cualquier claim que se quiera usar
+      ("dermatológicamente testeado", "no comedogénico", "hipoalergénico")
+- [ ] Confirmación legal sobre: claims permitidos para la categoría exacta,
+      uso de "antes y después", y comunicación con profesional identificado
+
+**Hasta tener eso, criterio restrictivo.**
+
+## Modelo de autorización de imagen y testimonio
+
+> Autorizo a <<titular de la marca>> a utilizar y difundir en sus redes
+> sociales y publicidad mi imagen, fotografías (incluidas las tomadas antes y
+> después del uso del producto) y/o testimonio, referidos a mi experiencia con
+> <<producto>>. Declaro que el testimonio es veraz, que las fotografías no
+> fueron retocadas y que <<recibí / no recibí>> contraprestación.
+> Nombre, DNI, fecha y firma.
+
+Guardar en `datos/dermo/autorizaciones/`.

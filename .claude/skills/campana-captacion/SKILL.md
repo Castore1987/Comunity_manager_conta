@@ -1,17 +1,32 @@
 ---
 name: campana-captacion
-description: Diseña una campaña completa de captación de clientes para el Estudio EME - objetivo, persona, oferta, ángulo, piezas, calendario, presupuesto y forma de medir. Usar cuando pidan una campaña, una promoción, captar clientes, lanzar un servicio, una acción de fin de año o de temporada, o cuando digan /campana.
+description: Diseña una campaña completa para cualquiera de las tres marcas del repo (eme, mg12, dermo) - objetivo, persona, oferta, ángulo, piezas, calendario, presupuesto y medición. Usar cuando pidan una campaña, una promoción, captar clientes, vender un producto, lanzar algo, una acción de temporada, o cuando digan /campana.
 ---
 
 # Diseñar una campaña de captación
+
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
 
 Una campaña no es "varios posts sobre un tema". Es una **oferta con fecha
 límite dirigida a una persona específica**, con piezas que la empujan a actuar.
 
 ## Antes de empezar, leé
 
-`marca/perfil-negocio.md` · `marca/buyer-personas.md` · `marca/voz-y-tono.md` ·
-`estrategia/pilares-de-contenido.md` · `recursos/compliance.md`
+`marcas/<marca>/perfil-negocio.md` · `marcas/<marca>/buyer-personas.md` · `marcas/<marca>/voz-y-tono.md` ·
+`marcas/<marca>/pilares-de-contenido.md` · `marcas/<marca>/compliance.md`
 
 ## Los 7 pasos
 
@@ -23,7 +38,7 @@ puede apuntar a más que eso. Prometer más de lo que se puede atender destruye
 reputación.
 
 ### 2. Elegir UNA persona
-De `marca/buyer-personas.md`. Una sola. Escribila arriba del brief.
+De `marcas/<marca>/buyer-personas.md`. Una sola. Escribila arriba del brief.
 
 ### 3. Encontrar el momento de dolor
 La campaña funciona cuando coincide con un momento en que la persona **ya está
@@ -81,7 +96,7 @@ Creá la carpeta `campanas/AAAA-MM-slug/` con:
 
 ```
 campanas/2026-10-primer-empleado/
-├── brief.md              (usar plantillas/brief-campana.md)
+├── brief.md              (usar comun/plantillas/brief-campana.md)
 ├── piezas/
 │   ├── reel-01.md        guion completo con tomas y texto en pantalla
 │   ├── reel-02.md
@@ -106,3 +121,77 @@ Terminá siempre con:
 - Tiene 3 CTAs distintos → nadie hace ninguno.
 - Promete un resultado que el Estudio no puede garantizar → riesgo profesional.
 - Arranca vendiendo en la primera pieza → cae el alcance y no hay contexto.
+
+---
+
+# Campañas de venta directa (mg12 y dermo)
+
+Todo lo de arriba está escrito para **captación de clientes de servicios**
+(`eme`). Para las marcas de producto, los 7 pasos siguen valiendo, pero cambian
+cuatro cosas. Leé esto antes de armar una campaña de `mg12` o `dermo`.
+
+## 1. El objetivo es facturación, no consultas
+
+> ❌ "25 consultas calificadas en 30 días"
+> ✅ "120 unidades vendidas en 30 días, con un ticket promedio de $X y ROAS ≥ 3"
+
+Si no están el margen por unidad y el ticket promedio en
+`marcas/<marca>/perfil-negocio.md`, **no pongas cifras absolutas de
+presupuesto**. Dá la fórmula y pedí los datos.
+
+## 2. La oferta es la oferta, no el diagnóstico
+
+En servicios la oferta es una conversación gratis. En producto es el producto:
+
+| Tipo de oferta | Cuándo usarla |
+|---|---|
+| Pack / kit con ahorro explícito | Lo que más sube el ticket |
+| Envío sin cargo desde un monto | La fricción que más ventas mata |
+| Producto de entrada a precio accesible | Para captar primera compra |
+| Promoción por tiempo limitado **real** | Solo con fecha de inicio y fin |
+| Combo "rutina completa" (dermo) | Para subir ticket sin bajar precio |
+
+**La escasez tiene que ser verdadera y hay que tener stock.** Promocionar algo
+sin stock es la forma más rápida de quemar presupuesto y reputación.
+
+## 3. El calendario se mide en impactos, no en semanas
+
+El ciclo de compra es corto. Una campaña de producto necesita más frecuencia y
+más repetición del mismo mensaje que una de servicios.
+
+| Semana | mg12 / dermo |
+|---|---|
+| 1 | 3 Reels de situación/educación + historias diarias |
+| 2 | 2 Reels de producto + 1 carrusel + testimonios |
+| 3 | Oferta explícita + prueba social + ads sobre lo que rindió |
+| 4 | Cierre con fecha + recordatorio de stock + recompra a clientes |
+
+## 4. El compliance manda sobre la creatividad
+
+Antes de aprobar cualquier ángulo de campaña en `mg12` o `dermo`, pasalo por
+`marcas/<marca>/compliance.md`. Los ángulos que mejor "venderían" en estas
+categorías —prometer un resultado, apelar a una inseguridad, mostrar un antes y
+después— son justamente los prohibidos.
+
+El ángulo que sí funciona y sí se puede usar es **la transparencia**: mostrar
+el rótulo, la lista de ingredientes, el costo por día, lo que el producto NO
+hace. En categorías saturadas de promesas, la honestidad es el diferencial
+comercial además del legal.
+
+## Estructura del entregable (producto)
+
+```
+campanas/mg12/2026-12-pack-verano/
+├── brief.md
+├── piezas/
+├── graficas/            (tema de la marca)
+├── calendario.csv
+├── ads.md
+├── compliance-check.md  ← obligatorio en mg12 y dermo
+└── resultados.md
+```
+
+**`compliance-check.md` es obligatorio en las marcas de producto.** Es la lista
+de cada afirmación hecha en la campaña, con la fuente que la respalda (rótulo,
+INCI, material del fabricante) y el estado de verificación. Sin ese archivo, la
+campaña no se considera lista para aprobar.

@@ -1,11 +1,13 @@
 ---
-description: Arma el reporte mensual
-argument-hint: [mes]
+description: Arma el reporte mensual de una marca
+argument-hint: <eme|mg12|dermo> [mes]
 ---
-Armá el reporte mensual de: **$ARGUMENTS**
+Armá el reporte mensual: **$ARGUMENTS**
 
-Leé todos los archivos de `datos/metricas/` del período y usá
-`plantillas/reporte-mensual.md`. Guardalo en `datos/reportes/AAAA-MM.md`.
+Primer argumento, la marca. Leé todos los archivos de `datos/<marca>/metricas/`
+del período y usá `comun/plantillas/reporte-mensual.md`.
+
+Guardalo en `datos/<marca>/reportes/AAAA-MM.md`.
 
 Orden obligatorio: resultado de negocio primero, números de plataforma al final
 como anexo. Sin datos reales no hay reporte: si faltan exports, decime cuáles.

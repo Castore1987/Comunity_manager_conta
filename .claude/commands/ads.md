@@ -1,12 +1,17 @@
 ---
 description: Arma el plan de inversión publicitaria
-argument-hint: [presupuesto u objetivo]
+argument-hint: <eme|mg12|dermo> [presupuesto u objetivo]
 ---
-Armá el plan de inversión publicitaria para: **$ARGUMENTS**
+Armá el plan de inversión publicitaria: **$ARGUMENTS**
 
-Seguí la skill `plan-inversion-ads`. Calculá desde el LTV: si en
-`marca/perfil-negocio.md` no están el ticket y la permanencia promedio, no des
-cifras absolutas — dá la fórmula, la distribución porcentual y pedí esos dos datos.
+Primer argumento, la marca. Seguí la skill `plan-inversion-ads`.
 
-Incluí campañas, públicos, exclusiones, creatividades, destino del clic, CPL
-objetivo y las reglas de corte y de escala.
+El cálculo cambia según el modelo:
+- `eme` → desde el LTV del cliente (ticket mensual × permanencia)
+- `mg12` y `dermo` → desde el margen por unidad y el % de recompra
+
+Si esos datos no están en `marcas/<marca>/perfil-negocio.md`, **no des cifras
+absolutas**: dá la fórmula, la distribución porcentual y pedí lo que falta.
+
+En las marcas de producto, revisá las restricciones de las plataformas para
+salud y belleza antes de proponer creatividades.

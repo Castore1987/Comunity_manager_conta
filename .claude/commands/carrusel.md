@@ -1,9 +1,14 @@
 ---
 description: Escribe un carrusel completo, placa por placa
-argument-hint: [tema]
+argument-hint: <eme|mg12|dermo> [tema]
 ---
-Escribí un carrusel de 7 placas sobre: **$ARGUMENTS**
+Escribí un carrusel: **$ARGUMENTS**
 
-Seguí las skills `copy-social` y `graficas-sociales`. Entregá el texto placa por
-placa (máximo 25 palabras cada una), el copy de publicación y, si te lo pido o
-si la campaña ya tiene carpeta, generá también los HTML y exportalos a PNG.
+Primer argumento, la marca. Seguí las skills `copy-social` y `graficas-sociales`.
+
+Entregá el texto placa por placa (máximo 25 palabras cada una) y el copy de
+publicación. Si la campaña ya tiene carpeta o te lo pido, generá también los
+HTML con el tema de esa marca y exportalos a PNG.
+
+Recordá: `dermo` es marca de fondo claro (`.placa clara`), `eme` y `mg12` de
+fondo oscuro.

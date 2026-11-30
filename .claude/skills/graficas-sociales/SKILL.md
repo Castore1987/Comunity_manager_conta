@@ -1,9 +1,24 @@
 ---
 name: graficas-sociales
-description: Genera las piezas gráficas del Estudio EME (placas de carrusel, posts, historias, portadas de Reel) escribiendo HTML con el sistema visual de la marca y exportándolas a PNG listo para publicar. Usar cuando pidan una gráfica, una placa, un carrusel visual, una imagen, un diseño, una portada, o cuando digan /grafica.
+description: Genera las piezas gráficas de cualquiera de las marcas del repo (placas de carrusel, posts, historias, portadas) escribiendo HTML con el tema visual de esa marca y exportándolas a PNG listo para publicar. Usar cuando pidan una gráfica, una placa, un carrusel visual, una imagen, un diseño, una portada, o cuando digan /grafica.
 ---
 
 # Generar piezas gráficas
+
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
 
 Las piezas se escriben como **HTML** y se exportan a PNG con Chromium. Así el
 texto siempre queda nítido, editable y consistente con la marca — nada de
@@ -11,17 +26,21 @@ describir un diseño en palabras y esperar que alguien lo interprete.
 
 ## Cómo se hace
 
-1. Leé `marca/identidad-visual.md` (paleta, tipografía, reglas).
+1. Leé `marcas/<marca>/identidad-visual.md` (paleta, tipografía, reglas).
 2. Copiá la plantilla más parecida de `graficas/plantillas/` a la carpeta de la
-   campaña: `campanas/<slug>/graficas/placa-01.html`.
+   campaña: `campanas/<marca>/<slug>/graficas/placa-01.html`.
 3. Editá **solo el texto**. No toques la paleta ni la estructura salvo que haya
    una razón concreta.
-4. Ajustá la ruta del CSS al copiar: `<link rel="stylesheet" href="../../../graficas/plantillas/_estilos.css">`
+4. Ajustá las rutas de los estilos al copiar. Son **dos** enlaces, tema primero:
+   ```html
+   <link rel="stylesheet" href="../../../../graficas/temas/<marca>.css">
+   <link rel="stylesheet" href="../../../../graficas/plantillas/_base.css">
+   ```
 5. Exportá:
 
 ```bash
-./graficas/render.sh campanas/<slug>/graficas/placa-01.html \
-                     campanas/<slug>/graficas/png/placa-01.png 1080 1350
+./graficas/render.sh campanas/<marca>/<slug>/graficas/placa-01.html \
+                     campanas/<marca>/<slug>/graficas/png/placa-01.png 1080 1350
 ```
 
 6. **Miralas.** Abrí el PNG y revisalo antes de darlo por bueno: texto cortado,
@@ -93,8 +112,8 @@ placa-07.html   CTA             (05-cta)
 Y se exportan todas de una:
 
 ```bash
-for f in campanas/<slug>/graficas/placa-*.html; do
-  ./graficas/render.sh "$f" "campanas/<slug>/graficas/png/$(basename ${f%.html}).png" 1080 1350
+for f in campanas/<marca>/<slug>/graficas/placa-*.html; do
+  ./graficas/render.sh "$f" "campanas/<marca>/<slug>/graficas/png/$(basename ${f%.html}).png" 1080 1350
 done
 ```
 
@@ -103,3 +122,69 @@ done
 Las plantillas usan un isotipo provisorio: un cuadrado ámbar con las letras
 "EME". Cuando el Estudio entregue el logo, guardalo en `graficas/marca/logo.svg`
 y reemplazá `<span class="iso">EME</span>` por `<img class="iso" src="...">`.
+
+---
+
+# Temas por marca
+
+El sistema está partido en dos: **estructura** (compartida) y **color**
+(propio de cada marca).
+
+- `graficas/plantillas/_base.css` — tamaños, tipografía, composición, clases.
+  **No se edita** salvo para cambiar el sistema entero.
+- `graficas/temas/eme.css` · `mg12.css` · `dermo.css` — solo las variables de
+  color de cada marca.
+
+Toda pieza enlaza **primero el tema y después la base**:
+
+```html
+<link rel="stylesheet" href="../../../../graficas/temas/mg12.css">
+<link rel="stylesheet" href="../../../../graficas/plantillas/_base.css">
+```
+
+(La cantidad de `../` depende de dónde esté el archivo. Desde
+`campanas/<marca>/<slug>/graficas/` son cuatro.)
+
+## Qué cambia en cada marca
+
+| | eme | mg12 | dermo |
+|---|---|---|---|
+| Fondo por defecto | `.placa oscura` (azul) | `.placa oscura` (verde) | **`.placa clara` (nude)** |
+| Acento | ámbar | menta | terracota rosada |
+| Margen | 86 px | 86 px | 108 px (más aire) |
+| Tracking titular | −0.03em | −0.03em | −0.01em (editorial) |
+| Leyenda legal | no aplica | **sí, cuando corresponda** | **sí, cuando corresponda** |
+
+> **dermo es una marca de fondo claro.** Usá `.placa clara` por defecto y
+> `.placa oscura` solo para la placa de cierre. Un feed oscuro en skincare se
+> ve pesado y desentona con la categoría.
+
+## La clase `.legal`
+
+En `mg12` y `dermo`, las piezas de producto llevan la leyenda legal dentro de
+la imagen cuando corresponde:
+
+```html
+<p class="legal">Este producto no es un medicamento. Consultá a un profesional de la salud.</p>
+```
+
+Va en el color de alerta del tema, legible, **nunca escondida en 8 px**.
+El texto exacto está pendiente de confirmación legal: ver el `compliance.md`
+de cada marca.
+
+## Ejemplos renderizados
+
+Hay una pieza de muestra por marca en `graficas/ejemplos/`, con su PNG en
+`graficas/ejemplos/png/`. Sirven para ver los tres temas lado a lado y para
+copiar la estructura de enlaces de estilos.
+
+## Reglas visuales propias de cada marca
+
+Antes de diseñar, leé `marcas/<marca>/identidad-visual.md`. Resumen de lo que
+cambia:
+
+- **eme** — sin fotos de stock corporativo. Foto real del equipo gana siempre.
+- **mg12** — el producto y el rótulo se muestran, legibles. **Nada de
+  iconografía médica** (cruces, estetoscopios, guardapolvos).
+- **dermo** — mucho aire, luz natural, textura del producto. **Sin retoque de
+  piel, ninguno.** Nada de imágenes clínicas ni de gestos de preocupación.

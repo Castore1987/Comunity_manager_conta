@@ -1,15 +1,30 @@
 ---
 name: calendario-editorial
-description: Arma el calendario editorial mensual o semanal del Estudio EME con fecha, hora, plataforma, formato, pilar, gancho y CTA de cada pieza, y lo guarda como CSV. Usar cuando pidan un calendario, una grilla, planificar el mes, programar publicaciones, o cuando digan /calendario.
+description: Arma el calendario editorial mensual o semanal de una marca del repo con fecha, hora, plataforma, formato, pilar, gancho y CTA de cada pieza, y lo guarda como CSV en datos/<marca>/calendario/. Usar cuando pidan un calendario, una grilla, planificar el mes, programar publicaciones, o cuando digan /calendario.
 ---
 
 # Armar el calendario editorial
 
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
+
 ## Antes de empezar
 
-Leé `estrategia/pilares-de-contenido.md`, `marca/buyer-personas.md` y
-`recursos/ideas-contenido.md`. Fijate también qué se publicó el mes anterior en
-`datos/calendario/` para no repetir y para redoblar lo que rindió.
+Leé `marcas/<marca>/pilares-de-contenido.md`, `marcas/<marca>/buyer-personas.md` y
+`marcas/<marca>/recursos/ideas-contenido.md`. Fijate también qué se publicó el mes anterior en
+`datos/<marca>/calendario/` para no repetir y para redoblar lo que rindió.
 
 ## Reglas de armado
 
@@ -22,7 +37,7 @@ Leé `estrategia/pilares-de-contenido.md`, `marca/buyer-personas.md` y
    La repetición crea hábito de consumo.
 5. **Cada pieza necesita gancho escrito.** Un calendario con "post sobre
    monotributo" no sirve: eso es un tema, no una pieza. Escribí el gancho literal.
-6. **Un CTA por pieza**, elegido de `recursos/cta-biblioteca.md`.
+6. **Un CTA por pieza**, elegido de `marcas/<marca>/recursos/ctas.md`.
 7. **Repropósito planificado:** cada Reel se replica en TikTok y Shorts el mismo
    día o al siguiente. Marcalo en el calendario, no lo dejes librado a la memoria.
 8. **Dejá 2 espacios libres por mes** para contenido reactivo (una noticia, un
@@ -44,7 +59,7 @@ Son un punto de partida. Después del primer mes, ajustá con los datos reales d
 
 ## Formato de salida
 
-Guardá en `datos/calendario/AAAA-MM.csv` con exactamente estas columnas:
+Guardá en `datos/<marca>/calendario/AAAA-MM.csv` con exactamente estas columnas:
 
 ```csv
 fecha,hora,plataforma,formato,pilar,persona,gancho,cta,estado,pieza

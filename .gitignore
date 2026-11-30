@@ -10,8 +10,9 @@
 Thumbs.db
 node_modules/
 
-# Datos sensibles: las autorizaciones firmadas llevan datos personales
-datos/autorizaciones/*.pdf
-datos/autorizaciones/*.jpg
-datos/autorizaciones/*.png
-datos/clientes/
+# Datos personales: las autorizaciones firmadas llevan nombre y DNI
+datos/*/autorizaciones/*.pdf
+datos/*/autorizaciones/*.jpg
+datos/*/autorizaciones/*.jpeg
+datos/*/autorizaciones/*.png
+datos/*/clientes/

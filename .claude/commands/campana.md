@@ -1,12 +1,19 @@
 ---
-description: Diseña una campaña completa de captación de clientes
-argument-hint: [objetivo o tema de la campaña]
+description: Diseña una campaña completa para una marca
+argument-hint: <eme|mg12|dermo> [objetivo o tema]
 ---
-Diseñá una campaña de captación completa para: **$ARGUMENTS**
+Diseñá una campaña completa: **$ARGUMENTS**
 
-Seguí la skill `campana-captacion`. Antes de arrancar leé `marca/perfil-negocio.md`,
-`marca/buyer-personas.md`, `marca/voz-y-tono.md` y `estrategia/pilares-de-contenido.md`.
+El primer argumento es la marca (`eme`, `mg12` o `dermo`). Si no está, preguntá
+antes de producir.
 
-Creá la carpeta `campanas/AAAA-MM-slug/` con brief, piezas, calendario y plan de
-medición. Al final decime en 5 líneas de qué se trata, qué necesita aprobación
-humana y qué supuestos usaste si faltaban datos.
+Seguí la skill `campana-captacion` — tiene una sección propia para las marcas
+de producto (`mg12`, `dermo`). Antes de arrancar leé la carpeta completa de la
+marca en `marcas/<marca>/`, **incluido `compliance.md`**.
+
+Creá `campanas/<marca>/AAAA-MM-slug/` con brief, piezas, calendario y plan de
+medición. En `mg12` y `dermo`, sumá `compliance-check.md`: cada afirmación de
+la campaña con su fuente y su estado de verificación.
+
+Cerrá con: resumen de 5 líneas, qué necesita aprobación humana, y qué supuestos
+usaste si faltaban datos.

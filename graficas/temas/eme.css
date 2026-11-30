@@ -1,0 +1,10 @@
+/* Tema — Estudio Maurenzi Espindola (EME). Serio, contraste alto, fondo oscuro. */
+:root{
+  --fondo-oscuro:#0F2740;   /* azul profundo */
+  --fondo-claro:#F4F5F7;    /* gris niebla */
+  --acento:#E0A03C;         /* ámbar */
+  --apoyo:#3F7D6B;          /* verde salvia */
+  --alerta:#C0503F;         /* rojo teja */
+  --texto-oscuro:#101418;
+  --texto-claro:#FAFAF8;
+}

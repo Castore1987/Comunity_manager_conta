@@ -5,6 +5,21 @@ description: Cómo funciona el algoritmo de Instagram, TikTok, LinkedIn, Faceboo
 
 # Cómo funcionan los algoritmos (y qué hacer con eso)
 
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
+
 Todos los algoritmos de 2026 hacen lo mismo: predicen **cuánto tiempo te va a
 retener un contenido y qué probabilidad hay de que interactúes**. Las diferencias
 están en qué señal pesa más. Todo lo demás es folklore.

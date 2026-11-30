@@ -1,11 +1,26 @@
 ---
 name: copy-social
-description: Escribe copys, carruseles, historias y posts de LinkedIn para el Estudio EME con la voz de marca, gancho y un único CTA. Usar cuando pidan un post, un carrusel, un copy, historias, un texto para LinkedIn, o cuando digan /carrusel o /post.
+description: Escribe copys, carruseles, historias y posts de LinkedIn para cualquiera de las marcas del repo, con su voz propia, gancho y un único CTA. Usar cuando pidan un post, un carrusel, un copy, historias, un texto para LinkedIn, o cuando digan /carrusel o /post.
 ---
 
 # Escribir copy para redes
 
-Leé siempre `marca/voz-y-tono.md` antes de escribir la primera palabra.
+> ## 🔴 Primero: ¿para qué marca?
+>
+> Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
+> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
+> deduce del contexto, preguntá antes de producir.**
+>
+> Una vez identificada, leé su carpeta completa antes de escribir:
+> `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
+> `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
+>
+> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
+
+
+Leé siempre `marcas/<marca>/voz-y-tono.md` antes de escribir la primera palabra.
 
 ## Estructura de un copy de feed
 
@@ -82,7 +97,7 @@ historias de esa persona. Usá al menos una por día.
 - [ ] ¿La primera línea funciona sola, sin el resto?
 - [ ] ¿Le habla a una persona concreta?
 - [ ] ¿Hay un solo CTA?
-- [ ] ¿Alguna palabra de la lista prohibida de `marca/voz-y-tono.md`?
+- [ ] ¿Alguna palabra de la lista prohibida de `marcas/<marca>/voz-y-tono.md`?
 - [ ] ¿Está en voseo?
 - [ ] ¿Los datos normativos están marcados `[VERIFICAR]`?
 - [ ] ¿Se entiende sin saber nada de contabilidad?
