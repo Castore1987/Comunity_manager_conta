@@ -1,159 +1,141 @@
-# Compliance — MG12 (suplemento dietario)
+# Compliance — MG12 (equipamiento deportivo)
 
-> **Este archivo tiene prioridad sobre cualquier idea creativa.** Si una pieza
-> choca con algo de acá, se cambia la pieza.
+> Tiene prioridad sobre cualquier idea creativa.
 
-## Por qué esto es más estricto que en las otras marcas
+## El marco: esto NO es un suplemento
 
-Un estudio contable que publica un dato equivocado queda mal. Una marca de
-suplementos que publica un claim de salud indebido puede recibir una sanción,
-que le bajen las cuentas publicitarias y que le cuestionen el producto.
+MG12 es **equipamiento deportivo de uso externo**. No se ingiere, no es un
+alimento, no es un suplemento dietario y no es un medicamento.
 
-El riesgo no es reputacional. Es regulatorio y comercial.
+**Consecuencia práctica:** no aplica la normativa de alimentos ni la de
+suplementos. El régimen que sí aplica es mucho más liviano: defensa del
+consumidor, veracidad publicitaria y las advertencias de seguridad del envase.
 
-## Regla madre
+> Si alguna vez una pieza empieza a hablar de beneficios para la salud, el
+> cuerpo, la recuperación muscular o los calambres, **frená**: eso es
+> comunicación de suplemento y este producto no lo es. No es solo un problema
+> normativo: es confundir al cliente sobre qué está comprando.
 
-**El rótulo oficial aprobado es la única fuente de verdad.**
+## Las cuatro reglas duras
 
-Si una afirmación no está respaldada por el rótulo aprobado del producto o por
-material oficial del fabricante, **no se publica**. No importa cuánto se diga
-en internet, ni cuántos estudios se citen, ni que "todo el mundo lo dice".
+### 1. Seguridad: las advertencias no se omiten
 
-Toda afirmación sobre efectos, beneficios, ingredientes o resultados sale
-marcada `[VERIFICAR]` y la revisa quien responde legalmente por la marca.
+El magnesio líquido lleva alcohol. Eso implica advertencias reales que tienen
+que estar presentes en el contenido de producto y en la ficha de venta:
 
-## Lo que NO se puede decir
+- Producto inflamable. Mantener lejos del fuego y del calor.
+- Uso externo exclusivamente, solo en manos. **No ingerir.**
+- Evitar el contacto con ojos y mucosas.
+- Mantener fuera del alcance de los niños.
+- Suspender el uso ante irritación de la piel.
 
-Un suplemento dietario **no es un medicamento**. No se le pueden atribuir
-propiedades terapéuticas, preventivas ni curativas.
+`[VERIFICAR]` — El texto exacto de las advertencias sale del envase. **Pendiente:
+foto legible del dorso del envase para fijar acá la redacción definitiva.**
 
-**Verbos prohibidos:** cura · trata · previene · elimina · combate · corrige ·
-revierte · sana · soluciona
+**Nunca** muestres el producto cerca de fuego, ni hagas bromas con tomarlo, ni
+lo pongas en contacto con la cara. Un video "gracioso" de alguien tomando
+magnesio líquido es un problema serio, no un chiste.
 
-**Frases prohibidas (ejemplos reales de lo que no va):**
+### 2. No se garantiza rendimiento
 
-| No se puede decir | Por qué |
-|---|---|
-| "Elimina los calambres" | Atribuye efecto terapéutico |
-| "Previene la osteoporosis" | Claim preventivo sobre una enfermedad |
-| "Trata la ansiedad" | Claim terapéutico sobre una condición |
-| "Reemplaza tu medicación" | Peligroso y prohibido |
-| "Cura el insomnio" | Claim curativo |
-| "Apto para todos" | No se puede garantizar |
-| "Sin contraindicaciones" | Falso y riesgoso |
-| "100% seguro" | No se puede afirmar |
-| "Resultados garantizados" | Publicidad engañosa |
-| "Mejor que [marca]" | Comparativa denigrante |
-| "Recomendado por médicos" (genérico) | Requiere respaldo y tiene reglas propias |
+| No se puede decir | Por qué | Alternativa |
+|---|---|---|
+| "No se te resbala nunca" | Garantía imposible de cumplir | "Pensado para mantener el agarre cuando transpirás" |
+| "Te hace levantar más" | Promete un resultado deportivo | "Un agarre menos resbaladizo" |
+| "El mejor del mercado" | Superlativo sin respaldo | "Esto es lo que tiene y así se usa" |
+| "Dura todo el entrenamiento" | Depende de mil variables | "Rinde aproximadamente X según el uso" |
+| "No deja residuo" | **Requiere respaldo real** | Solo si está comprobado y el fabricante lo sostiene |
+| "Aprobado por [federación]" | Solo si existe la aprobación | Omitir |
 
-**Tampoco:**
-- Mencionar enfermedades, diagnósticos o síntomas clínicos como si el producto
-  los resolviera.
-- Sugerir que suspenda o cambie un tratamiento médico.
-- Usar imágenes de guardapolvos, estetoscopios o entornos médicos que sugieran
-  aval sanitario que no existe.
-- Mostrar "antes y después" que impliquen un efecto terapéutico.
-- Dirigirse a embarazadas, personas con enfermedad renal o niños sin
-  advertencia y validación profesional. **Son grupos de riesgo con el magnesio.**
+Todo dato de rendimiento (tiempo de secado, duración, rendimiento por envase)
+sale marcado `[VERIFICAR]` y lo confirma quien fabrica o importa.
 
-## Lo que SÍ se puede hacer
+### 3. No incitar a romper las reglas del lugar
 
-Hay muchísimo margen creativo sin tocar un claim. De hecho, lo que mejor
-funciona en esta categoría no son los claims:
+Muchos gimnasios, boxes y gimnasios de escalada **prohíben la tiza suelta o la
+resina**. Es una regla del lugar y se respeta.
 
-| En vez de prometer un efecto | Contá esto |
-|---|---|
-| Qué le pasa a la gente | "Hay días en que terminás con el cuerpo duro." (describe la situación, no promete) |
-| Qué es el producto | Qué contiene, en qué presentación, cómo se toma según el rótulo |
-| Cómo se usa | Modo de uso textual del rótulo, en video |
-| Quién está detrás | Fabricación, controles, trazabilidad |
-| Comparación objetiva | Líquido vs. comprimido: diferencias de formato, no de efecto |
-| Prueba social | Testimonios, **con las reglas de abajo** |
-| Educación general | Qué es el magnesio y en qué alimentos está (información nutricional general, sin vincularla al producto como solución) |
-| Comunidad | Rutinas, hábitos, el día a día de quien lo usa |
+- ✅ "Si en tu gimnasio no dejan tiza suelta, el líquido suele ser la opción
+  que sí aceptan. Preguntá antes."
+- ❌ "Usalo igual que no se dan cuenta."
+- ❌ Cualquier contenido que muestre a alguien escondiendo producto o
+  saltando una norma del lugar.
 
-## Testimonios: las reglas
+Si el producto **no** lleva resina y eso lo hace apto donde la prohíben, eso es
+un argumento de venta legítimo y fuerte — pero hay que poder afirmarlo con la
+composición en la mano.
 
-Los testimonios son el contenido que más vende en esta categoría, y el más
-riesgoso. Reglas:
+### 4. Seguridad deportiva en el contenido
 
-1. **Autorización escrita siempre.** Modelo al final de este archivo.
-2. **El testimonio no puede decir lo que la marca no puede decir.** Si una
-   clienta dice "me curó los calambres", **no se publica tal cual**. Un
-   testimonio no es un permiso para saltear la normativa.
-3. **Nada de testimonios que mencionen enfermedades o diagnósticos.**
-4. **Testimonios de profesionales de la salud:** tienen reglas adicionales y
-   pueden requerir identificación de matrícula y aclaración de vínculo
-   comercial. `[VERIFICAR con asesoramiento legal antes de publicar uno.]`
-5. **Si hay pago, canje o producto gratis, es publicidad y se declara.**
-   `#publicidad` o `#canje` visible, no escondido entre hashtags.
+El contenido muestra deportes con riesgo real. Reglas:
 
-## Creadores de contenido y canjes
+- Nada de escalada sin el equipo de seguridad correspondiente en el encuadre.
+- Nada de levantamientos con técnica peligrosa presentados como logro.
+- Nada de "aguantá aunque te duela" ni de glorificar lesionarse.
+- Si aparece un menor, autorización de quienes ejercen su responsabilidad parental.
 
-- Todo contenido pago o por canje se identifica como publicidad. Es exigible
-  por normativa de defensa del consumidor y además por las políticas de las
-  propias plataformas.
-- **El creador tiene que recibir un brief con esta página.** Si el creador dice
-  algo prohibido, el problema es de la marca, no del creador.
-- Guardá el contenido aprobado antes de que se publique. Revisión previa, no
-  posterior.
+No es un requisito legal en todos los casos: es que la comunidad deportiva
+castiga duro a la marca que publica una barbaridad, y con razón.
 
-## Publicidad pagada
+## Atletas, gimnasios y canjes
 
-Meta y Google tienen políticas propias para salud y suplementos, además de la
-normativa local. Consecuencias de violarlas: rechazo del anuncio, restricción
-de la cuenta publicitaria o inhabilitación.
+- **Todo contenido pago o por canje se identifica.** `#publicidad` o `#canje`,
+  visible, no escondido entre hashtags.
+- Un atleta que recibe producto gratis es contenido pago. Se declara igual.
+- **El atleta recibe un brief con esta página.** Si dice "no se te resbala
+  nunca", el problema es de la marca.
+- Para usar el nombre o la imagen de un gimnasio o box, **permiso del dueño**,
+  por escrito.
+- Para usar imagen de una persona, autorización firmada. Modelo al final.
 
-- No prometer resultados de salud.
-- No usar "antes y después" de cuerpo o salud.
-- No apelar a inseguridades personales ("¿Te sentís agotada e inútil?").
-- No implicar conocimiento de una condición de salud del usuario
-  ("Sabemos que tenés insomnio").
-- No segmentar por condiciones de salud.
+## Comparaciones con la competencia
+
+Comparar está permitido si es **objetivo y verificable**: composición, precio,
+rendimiento medido. Lo que no se puede es denigrar.
+
+- ✅ "Esta fórmula no lleva resina; muchas de la categoría sí."
+- ❌ "La marca X es una porquería."
+- ❌ Mostrar producto de la competencia fallando.
+
+## Precios y promociones
+
+Alcanzados por defensa del consumidor:
+
+- Precio final, claro y vigente.
+- Condiciones completas de toda promoción, con fecha de inicio y fin.
+- Costo y plazo de envío expresados antes del checkout.
+- **No se promociona lo que no hay en stock.** "Hasta agotar stock" sin stock
+  real es publicidad engañosa.
 
 ## Antes de publicar — checklist
 
-- [ ] ¿Hay algún verbo prohibido? (cura, trata, previene, elimina, combate)
-- [ ] ¿Se menciona alguna enfermedad o síntoma clínico?
-- [ ] ¿Se promete algún resultado?
-- [ ] ¿Toda afirmación sobre el producto está en el rótulo oficial?
-- [ ] ¿Hay testimonio? ¿Está la autorización firmada? ¿Dice algo prohibido?
-- [ ] ¿Es contenido pago o por canje? ¿Está identificado como publicidad?
-- [ ] ¿Se dirige a embarazadas, niños o personas con enfermedad renal?
-- [ ] ¿Las imágenes sugieren un aval médico que no existe?
-- [ ] ¿El precio y la promoción están bien expresados? (Ley de Defensa del Consumidor)
-- [ ] ¿Hay stock de lo que se está promocionando?
-
-## Leyenda sugerida para piezas de producto
-
-> "Este producto no es un medicamento. Consultá a un profesional de la salud."
-
-`[VERIFICAR]` — El texto exacto de la leyenda obligatoria, dónde debe figurar y
-en qué tamaño depende de la categoría y el registro del producto. **Pendiente:
-confirmarlo con quien gestiona el registro sanitario o con asesoramiento legal,
-y fijar acá el texto definitivo.**
+- [ ] ¿Se garantiza algún rendimiento o resultado deportivo?
+- [ ] ¿Se habla de beneficios para la salud o el cuerpo? (no corresponde a este producto)
+- [ ] ¿Están las advertencias de seguridad donde corresponde?
+- [ ] ¿El contenido muestra el producto cerca de fuego, en la cara o ingiriéndose?
+- [ ] ¿Se incita a saltear una regla de un gimnasio?
+- [ ] ¿La técnica deportiva que se muestra es segura?
+- [ ] ¿Hay atleta, gimnasio o persona identificable? ¿Permiso por escrito?
+- [ ] ¿Es contenido pago o canje? ¿Está identificado?
+- [ ] ¿Todo dato técnico sale del envase o del fabricante?
+- [ ] ¿Precio, envío y stock están bien expresados?
 
 ## Pendientes de esta página
 
-Escribí esto con el criterio conservador estándar para suplementos dietarios en
-Argentina. Para cerrarlo hace falta:
+- [ ] **Foto legible del envase, frente y dorso** → fija advertencias y composición
+- [ ] Composición exacta y % de alcohol
+- [ ] Si lleva o no resina / colofonia
+- [ ] Datos del fabricante o importador
+- [ ] Si corresponde algún registro o habilitación para la categoría
+      `[VERIFICAR con quien fabrica o importa]`
+- [ ] Respaldo de cualquier dato de rendimiento que se quiera comunicar
 
-- [ ] El rótulo aprobado del producto (foto legible del envase completo)
-- [ ] El número y titular del registro sanitario
-- [ ] Los lineamientos de comunicación del fabricante, si existen
-- [ ] Confirmación de un asesor legal sobre: leyenda obligatoria, reglas de
-      testimonios profesionales y requisitos de identificación de publicidad
+## Modelo de autorización de imagen
 
-**Hasta tener eso, el agente trabaja con el criterio más restrictivo.** Es
-preferible una pieza menos vendedora que una sanción.
-
-## Modelo de autorización de testimonio
-
-> Autorizo a <<titular de la marca>> a difundir en sus redes sociales y
-> publicidad el testimonio, imagen y/o video que entrego voluntariamente,
-> referido a mi experiencia con el producto <<nombre>>. Declaro que el
-> testimonio es veraz y refleja mi experiencia personal, y que <<recibí / no
-> recibí>> contraprestación por él.
+> Autorizo a <<titular de MG12>> a utilizar y difundir en sus redes sociales y
+> publicidad mi imagen y/o las fotografías y videos tomados el <<fecha>> en
+> <<lugar>>, en el marco de la comunicación de la marca. Declaro que
+> <<recibí / no recibí>> contraprestación.
 > Nombre, DNI, fecha y firma.
 
 Guardar en `datos/mg12/autorizaciones/`.

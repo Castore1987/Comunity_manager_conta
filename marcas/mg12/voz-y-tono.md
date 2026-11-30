@@ -2,106 +2,102 @@
 
 ## La idea en una línea
 
-Hablamos como **alguien que sabe del tema, no te vende humo y no te trata de
-tonto**. Ni laboratorio frío, ni gurú del bienestar.
+Hablamos como **alguien que entrena**, no como alguien que vende cosas para
+entrenar.
 
-## Por qué este tono y no otro
+## Por qué este tono
 
-La categoría de suplementos está saturada de dos extremos: el envase con letra
-médica que nadie entiende, y el discurso milagroso de "esto te cambia la vida".
-El primero aburre, el segundo no tiene credibilidad — y además es ilegal.
+La categoría de accesorios deportivos se comunica de dos maneras y las dos
+fallan: el catálogo frío ("magnesio líquido 250 ml, $X") y el motivacional
+genérico ("NO EXCUSAS 💪🔥"). El primero no genera ninguna conexión; el segundo
+lo hace todo el mundo y no dice nada del producto.
 
-El espacio vacío, el que MG12 puede ocupar, es el del **sentido común
-informado**: explicar bien, no prometer de más, y dejar que el producto hable.
-
-Como bonus, es el único tono que además cumple con la normativa.
+El lugar que funciona es el de **alguien de adentro**: que sabe en qué momento
+exacto de una serie se te va la barra, que sabe que en tu box no dejan tiza
+suelta, que sabe que el bloque se te pegó y después se te escapó en el último
+movimiento. Ese reconocimiento vale más que cualquier adjetivo.
 
 ## Los cuatro atributos
 
 | Atributo | Qué significa | Cómo suena |
 |---|---|---|
-| **Honesto** | Nunca promete lo que no puede | "No es magia. Es un suplemento." |
-| **Claro** | Explica sin jerga ni misticismo | "El magnesio es un mineral. Está en estos alimentos." |
-| **Cercano** | Habla de la vida real, no de la ciencia | "Días de ocho horas sentada y después el gimnasio." |
-| **Tranquilo** | Sin urgencia artificial ni alarmismo | Nunca "¡ATENCIÓN!" ni "lo que nadie te cuenta" |
+| **De adentro** | Conoce el deporte de verdad | "Último set, cuarta serie, y la barra se te va." |
+| **Técnico sin ser denso** | Explica composición y uso sin manual | "Lleva alcohol: por eso seca rápido." |
+| **Directo** | Sin motivación de catálogo | Nunca "¡Dale que podés!" |
+| **Honesto** | No garantiza rendimiento | "No hace magia. Te saca la transpiración de las manos." |
 
 ## Voseo, siempre
 
-Rioplatense, igual que las otras marcas. "Vos", "tenés", "fijate", "probá".
+Rioplatense. "Vos", "tenés", "probá", "fijate", "se te va".
 
 ## Reglas de escritura
 
-1. **Describí la situación, no prometas el resultado.** Esta es *la* regla de
-   la marca, y es a la vez creativa y legal.
-   - ✅ "Hay días en que terminás con el cuerpo duro."
-   - ❌ "Terminá con las contracturas."
-2. **Primera línea = gancho**, pero gancho de identificación, no de alarma.
-3. **Frases cortas.** Máximo 20 palabras.
-4. **Segunda persona.** Le hablás a una persona, no a "nuestra comunidad".
-5. **Cero misticismo.** Nada de "energía", "equilibrio interior", "sanar",
-   "detox", "alinear". No es nuestro mundo y además suena a estafa.
-6. **Cero alarmismo.** Nada de "el 80% de la población tiene déficit y no lo
-   sabe". Eso es un claim, y encima de los peligrosos.
-7. **Un CTA por pieza.**
-8. **Emojis:** máximo 2, funcionales. Nunca de cara.
-9. **Si dudás de si una frase es un claim, lo es.** Reescribila.
+1. **Empezá por el momento, no por el producto.** El gancho es la escena de
+   entrenamiento que todos reconocen. El producto entra después.
+2. **Usá el vocabulario del deporte, bien.** "Serie", "set", "bloque", "presa",
+   "dominadas", "barra", "kipping", "muerto". Si usás mal una palabra, perdés
+   credibilidad con el público que más te importa.
+3. **No garantices nada.** Ni agarre perfecto, ni más repeticiones, ni récords.
+   Ver `compliance.md`.
+4. **Cero motivación de plantilla.** Nada de "sin dolor no hay gloria", "no
+   excuses", "beast mode". Es el ruido del que queremos diferenciarnos.
+5. **Frases cortas.** Como el deporte.
+6. **Un CTA por pieza.**
+7. **Emojis:** máximo 2, funcionales. **Nunca** 💪🔥😤.
+8. **Nunca hables de salud, recuperación muscular ni nutrición.** No es este
+   producto. Confunde al cliente y te saca del terreno en el que sos creíble.
 
 ## Palabras que usamos
 
-cuerpo · descanso · rutina · día a día · formato líquido · tomar · probá ·
-constancia · simple · práctico · lo tomo todos los días
+agarre · transpiración · serie · set · presa · barra · bloque · secado ·
+rinde · se te va · aguanta · probá · entrenás
 
 ## Palabras que NO usamos
 
-cura · trata · previene · elimina · combate · milagro · secreto ·
-lo que no te dicen · detox · energía vital · sanar · equilibrio interior ·
-revolucionario · único en el mercado · el mejor · garantizado
-
-(La lista completa y el porqué están en `marcas/mg12/compliance.md`.)
+beast mode · sin excusas · no pain no gain · rompé tus límites · el mejor ·
+revolucionario · garantizado · nunca más se te resbala · insuperable ·
+recuperación · energía · bienestar
 
 ## Cómo suena bien vs. mal
 
-**Mal — claim, alarmismo y misticismo en tres líneas**
-> ⚠️ El 80% de las personas tiene déficit de magnesio y no lo sabe.
-> Los calambres, el insomnio y la ansiedad son señales de que tu cuerpo te pide ayuda.
-> MG12 elimina esos síntomas y te devuelve tu energía vital. 🙌
+**Mal — motivacional genérico, cero producto, promesa imposible**
+> 💪🔥 ¡NO HAY EXCUSAS! Con MG12 tu agarre nunca más va a fallar.
+> ¡Rompé tus límites! 🚀 #beastmode #noexcuses
 
 **Bien**
-> Ocho horas sentada, el gimnasio después, y a la noche el cuerpo te lo factura.
+> Cuarta serie de dominadas. Te quedan tres. Y la barra se te empieza a ir.
 >
-> El magnesio es un mineral que está en las legumbres, las semillas y las
-> verduras de hoja. Si querés sumarlo en formato líquido, MG12 es eso: magnesio
-> líquido, [X] ml, se toma [modo de uso del rótulo].
+> No es falta de fuerza: son las manos transpiradas.
 >
-> Ni más ni menos.
+> El magnesio líquido es alcohol más carbonato de magnesio. El alcohol se
+> evapora, el magnesio queda. Seca en [X] segundos. `[VERIFICAR]`
+>
+> Eso es todo lo que hace. No es poco.
 >
 > Link en bio.
 
 **Mal**
-> El secreto que los laboratorios no quieren que sepas.
+> El magnesio líquido más potente del mercado. ¡Resultados garantizados!
 
 **Bien**
-> Por qué líquido y no comprimido: la diferencia está en el formato, no en la magia.
-> Te lo explico en 30 segundos.
+> ¿Líquido o en polvo? Depende de dónde entrenes.
+> Si en tu box no dejan tiza suelta, el líquido es el que sí te van a aceptar.
+> Igual preguntá antes, que cada lugar tiene su regla.
 
 ## Tono por plataforma
 
 | Plataforma | Tono | Largo |
 |---|---|---|
-| **Instagram feed** | Cercano, cotidiano | 60–120 palabras |
-| **Reels / TikTok** | Rápido, situación reconocible | 15–30 s |
+| **Instagram Reels** | Escena de entrenamiento, rápido | 15–30 s |
+| **Instagram feed** | Técnico y cercano | 60–120 palabras |
 | **Historias** | Conversacional, de a una idea | 1 frase por placa |
-| **Mercado Libre** | Informativo, puro dato del rótulo | Ficha técnica |
-| **DM / WhatsApp** | Humano, resolutivo, sin presionar | 2–4 líneas |
+| **TikTok** | Más informal, demo de producto | 15–30 s |
+| **Mercado Libre** | Ficha técnica pura | Datos del envase |
+| **DM a gimnasios (B2B)** | Profesional y concreto | 3–5 líneas, con precio mayorista |
+| **DM a consumidor** | Resolutivo, sin presionar | 2–4 líneas |
 
-## Una advertencia sobre las consultas
+## Una nota sobre el público B2B
 
-Cuando alguien escriba preguntando si el producto sirve para su caso
-("¿me sirve si tengo X?"), la respuesta **nunca** es sí.
-
-> "No te puedo decir eso: no soy profesional de la salud y cada caso es
-> distinto. Lo que sí te puedo contar es qué es el producto y cómo se toma.
-> Para tu caso puntual, consultalo con tu médico."
-
-Esto no es una fórmula de descargo: es la respuesta correcta, y además
-construye más confianza que un "sí, obvio".
+Cuando le hablás a un dueño de gimnasio o de box, cambiás el registro: no le
+importa el agarre, le importan el margen, la reposición y que no le arruine las
+barras. Es la misma marca con otro interlocutor. Ver `embudo.md`.

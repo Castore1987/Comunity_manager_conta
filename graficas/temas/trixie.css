@@ -1,0 +1,24 @@
+/* Tema — TRIXIE Ciencia y Belleza (dermocosmética, Córdoba).
+   Colores y tipografía tomados del sitio real (trixiecyb.com.ar):
+   el coral #EF6777 es el color de marca y Onest es la tipografía del sitio.
+   Marca de fondo CLARO: usá .placa.clara por defecto y .placa.oscura
+   solo para la placa de cierre. */
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap');
+/* Nota: si al exportar el PNG la tipografía sale como Inter, es porque el
+   entorno no tiene acceso a fonts.googleapis.com. En una máquina con internet
+   carga Onest sin problema. Para asegurarla siempre, descargá los .woff2 a
+   graficas/fuentes/ y reemplazá este @import por una regla @font-face local. */
+:root{
+  --fondo-claro:#FFFFFF;    /* blanco, como el sitio */
+  --fondo-oscuro:#2A2326;   /* casi negro cálido, para la placa de cierre */
+  --acento:#EF6777;         /* coral TRIXIE — color de marca del sitio */
+  --apoyo:#F2C1B7;          /* nude, secundario del sitio */
+  --alerta:#C0392B;         /* advertencias y leyendas */
+  --texto-oscuro:#231E20;
+  --texto-claro:#FFFBFA;
+  --fuente:'Onest','Inter',system-ui,sans-serif;
+  --tracking-titular:-.015em;  /* más abierto: se lee editorial */
+  --margen:104px;              /* más aire que las otras marcas */
+}
+/* Sobre blanco, el pie con opacidad baja se pierde: lo levantamos. */
+.placa.clara .pie{opacity:.9}

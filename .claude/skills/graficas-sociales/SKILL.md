@@ -8,7 +8,7 @@ description: Genera las piezas gráficas de cualquiera de las marcas del repo (p
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
-> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> clientes), `mg12` (magnesio líquido — venta de producto) y `trixie`
 > (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
 > deduce del contexto, preguntá antes de producir.**
 >
@@ -16,7 +16,7 @@ description: Genera las piezas gráficas de cualquiera de las marcas del repo (p
 > `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
 > `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
 >
-> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> En `mg12` y `trixie`, `compliance.md` no es una formalidad: define qué se
 > puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
 
 
@@ -31,10 +31,10 @@ describir un diseño en palabras y esperar que alguien lo interprete.
    campaña: `campanas/<marca>/<slug>/graficas/placa-01.html`.
 3. Editá **solo el texto**. No toques la paleta ni la estructura salvo que haya
    una razón concreta.
-4. Ajustá las rutas de los estilos al copiar. Son **dos** enlaces, tema primero:
+4. Ajustá las rutas de los estilos al copiar. Son **dos** enlaces, base primero:
    ```html
-   <link rel="stylesheet" href="../../../../graficas/temas/<marca>.css">
    <link rel="stylesheet" href="../../../../graficas/plantillas/_base.css">
+   <link rel="stylesheet" href="../../../../graficas/temas/<marca>.css">
    ```
 5. Exportá:
 
@@ -132,14 +132,15 @@ El sistema está partido en dos: **estructura** (compartida) y **color**
 
 - `graficas/plantillas/_base.css` — tamaños, tipografía, composición, clases.
   **No se edita** salvo para cambiar el sistema entero.
-- `graficas/temas/eme.css` · `mg12.css` · `dermo.css` — solo las variables de
+- `graficas/temas/eme.css` · `mg12.css` · `trixie.css` — solo las variables de
   color de cada marca.
 
-Toda pieza enlaza **primero el tema y después la base**:
+Toda pieza enlaza **primero la base y después el tema** (así el tema puede
+sobrescribir colores, márgenes y tipografía):
 
 ```html
-<link rel="stylesheet" href="../../../../graficas/temas/mg12.css">
 <link rel="stylesheet" href="../../../../graficas/plantillas/_base.css">
+<link rel="stylesheet" href="../../../../graficas/temas/mg12.css">
 ```
 
 (La cantidad de `../` depende de dónde esté el archivo. Desde
@@ -147,7 +148,7 @@ Toda pieza enlaza **primero el tema y después la base**:
 
 ## Qué cambia en cada marca
 
-| | eme | mg12 | dermo |
+| | eme | mg12 | trixie |
 |---|---|---|---|
 | Fondo por defecto | `.placa oscura` (azul) | `.placa oscura` (verde) | **`.placa clara` (nude)** |
 | Acento | ámbar | menta | terracota rosada |
@@ -155,13 +156,13 @@ Toda pieza enlaza **primero el tema y después la base**:
 | Tracking titular | −0.03em | −0.03em | −0.01em (editorial) |
 | Leyenda legal | no aplica | **sí, cuando corresponda** | **sí, cuando corresponda** |
 
-> **dermo es una marca de fondo claro.** Usá `.placa clara` por defecto y
+> **trixie es una marca de fondo claro.** Usá `.placa clara` por defecto y
 > `.placa oscura` solo para la placa de cierre. Un feed oscuro en skincare se
 > ve pesado y desentona con la categoría.
 
 ## La clase `.legal`
 
-En `mg12` y `dermo`, las piezas de producto llevan la leyenda legal dentro de
+En `mg12` y `trixie`, las piezas de producto llevan la leyenda legal dentro de
 la imagen cuando corresponde:
 
 ```html
@@ -186,5 +187,5 @@ cambia:
 - **eme** — sin fotos de stock corporativo. Foto real del equipo gana siempre.
 - **mg12** — el producto y el rótulo se muestran, legibles. **Nada de
   iconografía médica** (cruces, estetoscopios, guardapolvos).
-- **dermo** — mucho aire, luz natural, textura del producto. **Sin retoque de
+- **trixie** — mucho aire, luz natural, textura del producto. **Sin retoque de
   piel, ninguno.** Nada de imágenes clínicas ni de gestos de preocupación.

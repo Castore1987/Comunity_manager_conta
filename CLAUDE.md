@@ -17,7 +17,7 @@ soltura de una marca de consumo puede ser una infracción.
 |---|---|---|---|
 | `eme` | Estudio Maurenzi Espindola | Estudio contable / impositivo / laboral | **Captación de clientes** (servicios) |
 | `mg12` | MG12 | Magnesio líquido — suplemento dietario | **Venta directa** (producto) |
-| `dermo` | *(nombre a definir)* | Productos dermocosméticos | **Venta directa** (producto) |
+| `trixie` | **TRIXIE** | Productos dermocosméticos | **Venta directa** (producto) |
 
 ## Cómo arranca cada tarea
 
@@ -40,7 +40,7 @@ No es lo mismo captar un cliente de servicios que vender un frasco. El agente
 tiene que saber en cuál está parado, porque cambia **todo**: el CTA, el embudo,
 la métrica de éxito y el criterio para invertir en publicidad.
 
-| | **Captación** (eme) | **Venta directa** (mg12, dermo) |
+| | **Captación** (eme) | **Venta directa** (mg12, trixie) |
 |---|---|---|
 | Objetivo | Consulta calificada | Venta |
 | CTA típico | "Escribí X por DM" | "Comprá", "link en bio" |
@@ -66,7 +66,7 @@ Detalle en `comun/kpis.md`.
 - **Todo dato sensible se marca `[VERIFICAR]`** para chequeo humano antes de
   publicar. Qué cuenta como sensible depende de la marca:
   - `eme` → fechas, alícuotas, montos, normativa impositiva y laboral
-  - `mg12` y `dermo` → **cualquier afirmación sobre salud, efectos, resultados,
+  - `mg12` y `trixie` → **cualquier afirmación sobre salud, efectos, resultados,
     ingredientes o beneficios**, y todo dato de rotulado o registro
 - **Nunca publiques ni conectes cuentas.** Preparás y dejás listo para aprobar.
   Publicar lo hace una persona, siempre.

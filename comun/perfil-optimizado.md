@@ -5,7 +5,7 @@ todo el trabajo anterior se desperdicia.
 
 > **Las secciones de abajo están escritas con ejemplos de `eme`.** La estructura
 > vale para las tres marcas; lo que cambia es qué va en cada campo. Al final
-> hay una sección propia para las marcas de producto (`mg12` y `dermo`).
+> hay una sección propia para las marcas de producto (`mg12` y `trixie`).
 
 ---
 
@@ -80,7 +80,7 @@ Para un estudio local, esto es la mina de oro que casi nadie trabaja.
 
 ---
 
-# Parte 2 — Marcas de producto (mg12 y dermo)
+# Parte 2 — Marcas de producto (mg12 y trixie)
 
 El objetivo del perfil no es que te escriban: es que **compren**. Cada paso
 entre el contenido y el checkout pierde gente.
@@ -88,7 +88,7 @@ entre el contenido y el checkout pierde gente.
 ## Instagram
 
 **Nombre (el campo buscable):** poné la categoría, no solo la marca.
-`MG12 | Magnesio líquido` · `<<marca>> | Skincare`
+`MG12 | Magnesio líquido` · `TRIXIE | Skincare`
 Ese campo lo indexa el buscador. Alguien que busca "magnesio" tiene que encontrarte.
 
 **Bio — fórmula de 4 líneas:**
@@ -104,7 +104,7 @@ tienda; nunca a un árbol de links con ocho opciones. Cada clic extra pierde gen
 
 **Destacadas, en este orden:**
 
-| mg12 | dermo |
+| mg12 | trixie |
 |---|---|
 | Qué es | Cómo empezar |
 | Cómo se toma | Productos |

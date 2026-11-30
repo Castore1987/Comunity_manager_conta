@@ -42,7 +42,7 @@ plataforma los conoce.
 
 → Una ficha por cliente nuevo: `comun/plantillas/ficha-cliente-captado.md`
 
-**En `mg12` y `dermo`:**
+**En `mg12` y `trixie`:**
 - Ventas: fecha, producto, cantidad, monto, canal
 - **Si el comprador es nuevo o repite** ← el dato más valioso de todos
 - Stock disponible

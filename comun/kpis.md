@@ -6,7 +6,7 @@ equivocadas.
 
 | | **Captación** | **Venta directa** |
 |---|---|---|
-| Marcas | `eme` | `mg12`, `dermo` |
+| Marcas | `eme` | `mg12`, `trixie` |
 | Qué se vende | Un servicio recurrente | Un producto |
 | Ciclo | Semanas, con conversación | Minutos u horas, sin hablar |
 
@@ -41,7 +41,7 @@ RUIDO          Seguidores · likes · impresiones totales
 
 ---
 
-# Modelo 2 — Venta directa (mg12, dermo)
+# Modelo 2 — Venta directa (mg12, trixie)
 
 ## Jerarquía
 
@@ -111,7 +111,7 @@ total del mes y contra lo que facturabas antes de pautar.
 
 ## Un apunte sobre los guardados
 
-En `dermo` el guardado no es una métrica de diagnóstico: es **la métrica de
+En `trixie` el guardado no es una métrica de diagnóstico: es **la métrica de
 intención**. El ciclo de decisión en skincare es largo y la gente guarda para
 comprar después. Un mes de guardados altos y ventas bajas puede ser el mes
 anterior a uno bueno.

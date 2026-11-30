@@ -1,6 +1,6 @@
 ---
 description: Arma el calendario editorial del mes de una marca
-argument-hint: <eme|mg12|dermo> [mes]
+argument-hint: <eme|mg12|trixie> [mes]
 ---
 Armá el calendario editorial: **$ARGUMENTS**
 

@@ -1,12 +1,14 @@
-/* Tema — MG12. Natural y serio, se despega del azul farmacia de la categoría. */
+/* Tema — MG12. Negro y tiza (los colores del producto) + volt para despegarse
+   de una categoría donde todos usan negro, blanco y rojo. Alto contraste:
+   se mira en movimiento, en un celular, en un gimnasio. */
 :root{
-  --fondo-oscuro:#10332E;   /* verde profundo */
-  --fondo-claro:#F4F1E9;    /* crema */
-  --acento:#86D9BE;         /* menta */
-  --apoyo:#C9B99A;          /* arena */
-  --alerta:#C96A4C;         /* terracota — leyendas legales */
-  --texto-oscuro:#12201C;
-  --texto-claro:#FBFAF6;
+  --fondo-oscuro:#15181C;   /* grafito */
+  --fondo-claro:#ECEBE4;    /* tiza */
+  --acento:#C6F03C;         /* volt */
+  --apoyo:#3D8BF0;          /* azul señal */
+  --alerta:#FF5436;         /* advertencias de seguridad */
+  --texto-oscuro:#101214;
+  --texto-claro:#F7F7F2;
 }
-/* El isotipo menta sobre verde necesita texto oscuro para contrastar. */
-.marca .iso{color:#10332E}
+/* El isotipo volt necesita texto oscuro encima. */
+.marca .iso{color:#15181C}

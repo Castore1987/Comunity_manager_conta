@@ -1,76 +1,111 @@
-# Embudo de venta — MG12
+# Embudo — MG12
 
-A diferencia del Estudio EME, acá no hay una conversación de semanas: hay una
-decisión de compra que se toma en minutos. El embudo es más corto y más duro.
+Esta marca tiene **dos embudos en paralelo**. Confundirlos es el error más
+caro: le hablan a personas distintas, con otro mensaje y otra métrica.
 
 ```
-DESCUBRIMIENTO     Reels de situación · TikTok · ads de video
-       ↓           métrica: alcance de no seguidores, retención
-CONSIDERACIÓN      Producto, rótulo, comparativas, testimonios
-       ↓           métrica: clics al link, visitas al producto
-COMPRA             Checkout · Mercado Libre · WhatsApp
-       ↓           métrica: ventas, tasa de conversión, ticket
-RECOMPRA           Recordatorio al mes · packs · comunidad
-                   métrica: % de recompra, LTV
+┌─ B2C (consumidor) ────────────────────────────────────────┐
+│ DESCUBRIMIENTO   Reels del momento · demos · TikTok       │
+│        ↓                                                   │
+│ CONSIDERACIÓN    Composición · comparativas · residuo     │
+│        ↓                                                   │
+│ COMPRA           Tienda · ML · WhatsApp                   │
+│        ↓                                                   │
+│ RECOMPRA         A los <<X>> días · combos                │
+└────────────────────────────────────────────────────────────┘
+
+┌─ B2B (gimnasios, boxes, gimnasios de escalada) ───────────┐
+│ CONTACTO         DM directo · visita · feria              │
+│        ↓                                                   │
+│ PROPUESTA        Lista mayorista · muestra gratis         │
+│        ↓                                                   │
+│ PRIMERA COMPRA   Pedido inicial chico                     │
+│        ↓                                                   │
+│ REPOSICIÓN       Automática. Sin costo de adquisición     │
+└────────────────────────────────────────────────────────────┘
 ```
 
-## La diferencia que cambia todo
+---
 
-**En producto, la recompra es el negocio.** Captar un cliente nuevo cuesta;
-el margen aparece en la segunda, tercera y cuarta compra. Un frasco dura
-aproximadamente <<COMPLETAR>> días: ese número define cuándo se le vuelve a
-hablar a quien ya compró.
+# Embudo B2C
 
-Si no hay sistema de recompra, estás pagando publicidad para vender una sola vez.
+## Descubrimiento
+Reel del momento de entrenamiento, 15–30 s. Grabado en un gimnasio real.
+Señal de salud: >60% del alcance en no seguidores.
 
-## Etapa 1 — Descubrimiento
+## Consideración
+Lo que decide la compra, en orden:
+1. **La demo.** Verlo funcionar vale más que cualquier texto.
+2. La composición y si lleva resina.
+3. Si deja residuo (crítico en escalada).
+4. Cuánto rinde y cuánto sale por aplicación.
+5. Reseñas de gente que practica su mismo deporte.
 
-- Formato rey: Reel de situación, 15–30 s.
-- Lo que funciona: la escena reconocible, no el claim.
-- Señal de salud: >60% del alcance en no seguidores.
+## Compra
+Link directo al producto, nunca a la home. Precio y envío visibles desde el
+contenido. Si la venta es asistida, WhatsApp con mensaje precargado.
 
-## Etapa 2 — Consideración
+## Recompra
+El magnesio líquido **se termina**. Esa es la mejor noticia del negocio.
 
-- Lo que decide: el rótulo, el precio por día, el formato líquido, la prueba social.
-- **El perfil tiene que estar impecable:** bio con qué es y dónde se compra,
-  destacadas con "Qué es", "Cómo se toma", "Precios y envíos", "Opiniones".
-- Las preguntas repetidas en DM son el mejor insumo de contenido que existe.
+- Recordatorio a los `<<X>>` días de la compra.
+- Combo x3 para quien entrena a diario.
+- Venta cruzada: quien compró magnesio es el mejor candidato para grips,
+  bolsita o straps.
 
-## Etapa 3 — Compra
+---
 
-Por orden de conversión:
+# Embudo B2B — el que más rinde y el que nadie trabaja
 
-1. **Link directo al producto** (no a la home). Cada clic extra pierde gente.
-2. **WhatsApp con mensaje precargado**, si la venta es asistida.
-3. **Mercado Libre**, si ahí está la reputación construida.
+**Un box de 120 socios que compra 50 unidades equivale a treinta ventas
+minoristas, sin costo de adquisición, y repone solo.**
 
-Fricciones que matan ventas, en orden de importancia:
-- No decir el precio en ningún lado
-- No decir el costo y el plazo de envío
-- Link que lleva a la home y obliga a buscar
-- No tener stock de lo que se promociona
-- Responder un DM de compra al día siguiente
+## Por qué un gimnasio te compra
 
-## Etapa 4 — Recompra
+No porque le guste el producto: porque le resuelve un problema operativo.
 
-Lo que casi nadie hace y es donde está la plata:
+| Su problema | Lo que le ofrecés |
+|---|---|
+| La tiza suelta le ensucia el box y el piso | Un formato que no ensucia |
+| Prohibirla le genera quejas de los socios | Una alternativa que sí puede permitir |
+| Quiere vender algo en el mostrador | Margen y rotación |
+| No quiere stock inmovilizado | Pedido inicial chico y reposición rápida |
 
-- **Recordatorio a los <<X>> días** de la compra, por WhatsApp o mail.
-- **Pack x3** comunicado como ahorro, con el número explícito.
-- **Comunidad:** contenido útil para quien ya compró, no solo para quien no.
-- **Pedir la opinión** una semana después de la compra. Sirve como prueba social
-  y como señal de atención.
+## Cómo se trabaja
+
+1. **Lista de gimnasios objetivo.** Boxes, gimnasios de escalada, centros de
+   calistenia y gimnasia de la zona. Es una lista finita y conocible: hacela.
+2. **DM o visita con una propuesta concreta.** Nada de "hola, te presento la
+   marca". Precio mayorista, cantidad mínima, margen y plazo de reposición.
+3. **Muestra gratis.** Dejale producto para que lo pruebe él y sus coaches.
+   Es el costo de adquisición más barato del negocio.
+4. **Pedido inicial chico.** Bajale el riesgo. El volumen viene en la segunda.
+5. **Reposición programada.** Preguntá cada `<<X>>` semanas. No esperes que
+   te escriban.
+6. **Contenido conjunto.** Publicar desde la cuenta del gimnasio te da acceso
+   a toda su comunidad. Ofrecelo como parte del acuerdo.
+
+> Para usar el nombre o la imagen del gimnasio hace falta permiso por escrito
+> del dueño. Ver `compliance.md`.
+
+## Qué medir en B2B
+
+| Métrica | Meta |
+|---|---|
+| Gimnasios contactados por mes | |
+| Tasa de conversión a primera compra | |
+| **Tasa de reposición** | la que importa |
+| Ticket promedio B2B | |
+| Vida del cliente B2B (meses) | |
+
+---
 
 ## Dónde se pierde la gente
 
 | Fuga | Síntoma | Solución |
 |---|---|---|
-| Buen alcance, pocos clics | El contenido no conecta con el producto | Mostrar el producto antes, link más claro |
-| Muchos clics, pocas ventas | Página de producto floja o precio sorpresa | Precio y envío visibles desde el contenido |
-| Venden una vez y no vuelven | No hay sistema de recompra | Recordatorio programado + packs |
-| Muchas preguntas, pocas compras | Dudas sin responder en el contenido | Convertir las preguntas repetidas en piezas |
-
-## La métrica que manda
-
-**Facturación mensual** y, por debajo, **ROAS** y **% de recompra**.
-Ver `comun/kpis.md`.
+| Buen alcance, cero ventas | Falta la demo | Mostrar el producto funcionando |
+| Miran y no compran | Dudas de composición o residuo | Ficha técnica completa y visible |
+| Compran una vez | No hay recordatorio de recompra | Sistema de reposición a los X días |
+| Ticket bajo | Solo se vende el líquido | Combos con grips y accesorios |
+| **B2B inexistente** | Nunca se le habló a un gimnasio | Una pieza por mes + lista de contacto |

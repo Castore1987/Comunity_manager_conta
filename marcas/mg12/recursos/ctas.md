@@ -2,34 +2,39 @@
 
 Un solo CTA por pieza.
 
-## Compra (el que importa)
+## Compra (B2C)
 - "Link en bio."
-- "Está en el link, con el precio y el envío."
-- "Pack x3 en el link."
-- "Mandá **MG12** por mensaje y te paso precio y envío."
+- "Está en el link, con precio y envío."
+- "Combo x3 en el link."
+- "Mandá **GRIP** por mensaje y te paso precio y envío."
 
 ## Consideración
-- "Guardalo para cuando vayas a comparar."
-- "Mirá la ficha completa en el link."
-- "Preguntame lo que quieras por mensaje."
+- "Guardalo para cuando se te termine."
+- "Ficha técnica completa en el link."
+- "Composición entera en el link."
 
-## Comunidad / alcance
-- "Mandáselo a quien termina el día hecho un nudo."
-- "Contame en los comentarios cómo es tu día."
-- "¿Qué querés que explique en el próximo video?"
+## Comunidad
+- "¿Qué deporte entrenás? Contame en los comentarios."
+- "Mandáselo al que se le va la barra en el último set."
+- "Etiquetá a tu compañero de entrenamiento."
+- "¿Qué querés que probemos en el próximo video?"
 
-## Recompra
-- "¿Se te está por terminar? Acá está el link."
-- "Pack x3: te dura [X] meses y sale [Y] menos."
+## Recompra y venta cruzada
+- "¿Se te está terminando? Link acá."
+- "Si ya usás el líquido, los grips son el paso siguiente."
+
+## B2B (el más rentable — usalo al menos una vez por mes)
+- "**¿Tenés un gimnasio o un box? Mandá MAYORISTA y te paso la lista.**"
+- "Te dejamos una muestra para que la pruebes con tus coaches. Escribinos."
+- "Dejá de pelearte con la tiza en el piso. Escribinos."
 
 ## Prohibidos
-- "Probalo y contame si te funcionó" → implica un efecto esperado
+- "Probalo y vas a ver la diferencia" → promete un resultado
 - "No esperes más" → urgencia artificial
-- "Tu cuerpo te lo va a agradecer" → promesa de resultado
-- Cualquier CTA que insinúe que resuelve algo
+- "Con esto no fallás" → garantía
+- Cualquier CTA motivacional genérico
 
 ## Regla de precios
 
-Si el CTA menciona precio, promoción o envío, tiene que estar **completo y
-vigente**: monto, condiciones y hasta cuándo. Es exigible por normativa de
-defensa del consumidor, y además es lo que más confianza genera.
+Si el CTA menciona precio, promoción o envío: completo, vigente y con stock
+real. Es exigible por defensa del consumidor.

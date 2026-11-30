@@ -8,7 +8,7 @@ description: Arma el calendario editorial mensual o semanal de una marca del rep
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
-> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> clientes), `mg12` (magnesio líquido — venta de producto) y `trixie`
 > (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
 > deduce del contexto, preguntá antes de producir.**
 >
@@ -16,7 +16,7 @@ description: Arma el calendario editorial mensual o semanal de una marca del rep
 > `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
 > `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
 >
-> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> En `mg12` y `trixie`, `compliance.md` no es una formalidad: define qué se
 > puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
 
 

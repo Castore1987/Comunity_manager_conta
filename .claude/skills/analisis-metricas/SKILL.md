@@ -8,7 +8,7 @@ description: Analiza las métricas exportadas de Instagram, TikTok, LinkedIn, Me
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
-> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> clientes), `mg12` (magnesio líquido — venta de producto) y `trixie`
 > (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
 > deduce del contexto, preguntá antes de producir.**
 >
@@ -16,7 +16,7 @@ description: Analiza las métricas exportadas de Instagram, TikTok, LinkedIn, Me
 > `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
 > `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
 >
-> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> En `mg12` y `trixie`, `compliance.md` no es una formalidad: define qué se
 > puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
 
 
@@ -110,13 +110,13 @@ Nunca al revés. El anexo va último porque es lo menos importante.
 
 ---
 
-# Métricas en marcas de producto (mg12 y dermo)
+# Métricas en marcas de producto (mg12 y trixie)
 
 El proceso es el mismo. Lo que cambia es **qué métricas van arriba del reporte**.
 
 ## Las métricas de negocio, por modelo
 
-| | eme (captación) | mg12 / dermo (producto) |
+| | eme (captación) | mg12 / trixie (producto) |
 |---|---|---|
 | Norte | Clientes nuevos | Facturación del mes |
 | Principal | Consultas calificadas, CAC, CPL | Unidades, ticket promedio, ROAS, CPA |
@@ -133,7 +133,7 @@ Sin ese número no se puede calcular cuánto se puede pagar por un cliente, y
 todas las decisiones de inversión quedan a ojo. Si no existe, la primera
 recomendación del reporte es **empezar a llevarlo**.
 
-## Qué mirar en dermo específicamente
+## Qué mirar en trixie específicamente
 
 **La tasa de guardado es el mejor predictor de ventas del mes siguiente.**
 El ciclo de decisión en skincare es largo: la gente guarda, lo piensa, y compra

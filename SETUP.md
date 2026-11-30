@@ -9,7 +9,7 @@ supuestos. Ordenado por impacto.
 
 Sin esto hay cosas que directamente no se pueden hacer.
 
-- [ ] **El nombre de la marca de dermocosmética.** Hoy es `<<nombre a definir>>`
+- [ ] **El nombre de la marca de dermocosmética.** Hoy es **TRIXIE**
       en todos lados. No se puede producir una sola pieza sin eso.
 - [ ] **Para cada marca: ¿qué relación tenés con ella?**
       ¿Marca propia, distribución, reventa, o cliente del que hacés las redes?
@@ -36,23 +36,21 @@ Sin esto hay cosas que directamente no se pueden hacer.
 
 ---
 
-# 🔴 Bloque 2 — MG12 (lo más urgente del repo)
+# 🔴 Bloque 2 — MG12
 
-**Hasta tener esto, el agente trabaja con el criterio más restrictivo posible**,
-porque una afirmación equivocada en esta categoría no es un error de estilo.
-
-- [ ] **Foto legible del rótulo completo del envase.** Es la fuente de verdad
-      de todo lo que se puede decir. Sin esto no se produce contenido de producto.
-- [ ] **Número y titular del registro sanitario** (RNPA / RNE o el que sea)
-- [ ] **Categoría regulatoria exacta** del producto
-- [ ] Fabricante / elaborador
-- [ ] Modo de uso y advertencias, textuales del rótulo
-- [ ] **Texto exacto de la leyenda legal** que debe figurar en las piezas
-      → esto se confirma con quien gestiona el registro o con un abogado
-- [ ] Precio, costo y **margen por unidad** → define cuánto se puede invertir
-- [ ] **% de recompra** y cuántos días dura un frasco
-- [ ] Canal de venta principal y link directo al producto
-- [ ] Fotos del producto en alta (frasco solo, en uso, rótulo legible)
+- [ ] **Foto legible del envase, frente y dorso.** El dorso define las
+      advertencias de seguridad que van en el contenido.
+- [ ] **Composición y % de alcohol**
+- [ ] **¿Lleva resina / colofonia?** Define si sirve donde la prohíben: es el
+      argumento de venta más fuerte de la categoría.
+- [ ] Tiempo de secado y rendimiento por envase
+- [ ] Línea completa de accesorios de GRIP, con precios
+- [ ] Precio, costo y **margen por unidad**
+- [ ] **% de recompra** y duración de un envase
+- [ ] **¿Venden a gimnasios y boxes?** Si no, es la mayor oportunidad
+      sin explotar: un box compra 50 unidades y repone solo.
+- [ ] A qué deportes apuntan (escalada, crossfit, calistenia, gimnasia...)
+- [ ] Fotos: envase, producto en uso, demo en un gimnasio real
 - [ ] Completar `marcas/mg12/perfil-negocio.md`
 
 ---
@@ -66,12 +64,14 @@ porque una afirmación equivocada en esta categoría no es un error de estilo.
 - [ ] **Respaldo de cualquier claim que quieran usar**: "dermatológicamente
       testeado", "no comedogénico", "hipoalergénico" requieren un estudio que
       lo avale. Si no existe el estudio, no se puede decir.
-- [ ] Línea de productos con precio, costo y margen
-- [ ] ¿Hay kits o rutinas armadas? → es la palanca de ticket promedio
+- [ ] **Costo y margen de cada producto** (el precio ya lo tengo)
+- [ ] Cuál es el producto que más se vende hoy
+- [ ] ¿Se venden los kits? Un kit vale 1,8×–2,9× un producto suelto
 - [ ] % de recompra y duración de cada envase
 - [ ] Fotos: envase, textura en la mano, kits armados
+- [ ] Logo en SVG y los .woff2 de Onest
 - [ ] ¿Hay un profesional (dermatólogo/a, farmacéutico/a) vinculado a la marca?
-- [ ] Completar `marcas/dermo/perfil-negocio.md`
+- [ ] Completar lo que falta en `marcas/trixie/perfil-negocio.md`
 
 ---
 
@@ -79,7 +79,7 @@ porque una afirmación equivocada en esta categoría no es un error de estilo.
 
 - [ ] Exports de métricas de los últimos 3 meses → `datos/<marca>/metricas/`
 - [ ] **En `eme`:** consultas y clientes nuevos de cada mes
-- [ ] **En `mg12` y `dermo`:** archivo de ventas con fecha, producto, cantidad,
+- [ ] **En `mg12` y `trixie`:** archivo de ventas con fecha, producto, cantidad,
       monto, canal y **si el comprador es nuevo o repite**
 - [ ] Empezar a preguntar "¿cómo nos encontraste?" / "¿qué estabas buscando?"
       en cada venta o primera reunión, y anotar la respuesta textual
@@ -97,7 +97,7 @@ porque una afirmación equivocada en esta categoría no es un error de estilo.
 - [ ] Quién graba los videos de cada marca
 - [ ] **Quién verifica antes de publicar:**
       - `eme` → un matriculado, los datos normativos
-      - `mg12` y `dermo` → quien responde legalmente, toda afirmación de salud
+      - `mg12` y `trixie` → quien responde legalmente, toda afirmación de salud
 - [ ] Presupuesto mensual de publicidad y de producción, por marca
 - [ ] Stock actualizado en las marcas de producto (no se promociona sin stock)
 
@@ -111,7 +111,7 @@ estándar. Para cerrarlos hace falta confirmación profesional:
 - [ ] `eme` → reglamento de publicidad del consejo profesional de la jurisdicción
 - [ ] `mg12` → leyenda obligatoria, reglas de testimonios profesionales,
       requisitos de identificación de publicidad
-- [ ] `dermo` → claims permitidos para la categoría exacta, reglas para usar
+- [ ] `trixie` → claims permitidos para la categoría exacta, reglas para usar
       "antes y después", comunicación con profesional identificado
 - [ ] Modelos de autorización de testimonio revisados por un abogado
 
@@ -141,9 +141,8 @@ limitación: es el control que evita el problema.
 
 # Por dónde empezar hoy
 
-1. Decime el nombre de la marca de dermocosmética y qué relación tenés con
-   cada una de las tres.
-2. Sacale una foto al rótulo de MG12 y a uno de los rótulos dermocosméticos.
+1. Decime qué relación tenés con cada una de las tres marcas.
+2. Sacale una foto al envase de MG12, frente y dorso.
 3. Completá `marcas/eme/perfil-negocio.md`, que es el más rápido.
 4. Probá: `/campana eme Captar clientes que quieren ordenar todo antes de fin de año`
 5. Corregí lo que no suene a ustedes y pedime que lo guarde en el

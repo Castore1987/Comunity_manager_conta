@@ -1,6 +1,6 @@
 ---
 name: campana-captacion
-description: Diseña una campaña completa para cualquiera de las tres marcas del repo (eme, mg12, dermo) - objetivo, persona, oferta, ángulo, piezas, calendario, presupuesto y medición. Usar cuando pidan una campaña, una promoción, captar clientes, vender un producto, lanzar algo, una acción de temporada, o cuando digan /campana.
+description: Diseña una campaña completa para cualquiera de las tres marcas del repo (eme, mg12, trixie) - objetivo, persona, oferta, ángulo, piezas, calendario, presupuesto y medición. Usar cuando pidan una campaña, una promoción, captar clientes, vender un producto, lanzar algo, una acción de temporada, o cuando digan /campana.
 ---
 
 # Diseñar una campaña de captación
@@ -8,7 +8,7 @@ description: Diseña una campaña completa para cualquiera de las tres marcas de
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
-> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> clientes), `mg12` (magnesio líquido — venta de producto) y `trixie`
 > (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
 > deduce del contexto, preguntá antes de producir.**
 >
@@ -16,7 +16,7 @@ description: Diseña una campaña completa para cualquiera de las tres marcas de
 > `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
 > `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
 >
-> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> En `mg12` y `trixie`, `compliance.md` no es una formalidad: define qué se
 > puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
 
 
@@ -124,11 +124,11 @@ Terminá siempre con:
 
 ---
 
-# Campañas de venta directa (mg12 y dermo)
+# Campañas de venta directa (mg12 y trixie)
 
 Todo lo de arriba está escrito para **captación de clientes de servicios**
 (`eme`). Para las marcas de producto, los 7 pasos siguen valiendo, pero cambian
-cuatro cosas. Leé esto antes de armar una campaña de `mg12` o `dermo`.
+cuatro cosas. Leé esto antes de armar una campaña de `mg12` o `trixie`.
 
 ## 1. El objetivo es facturación, no consultas
 
@@ -149,7 +149,7 @@ En servicios la oferta es una conversación gratis. En producto es el producto:
 | Envío sin cargo desde un monto | La fricción que más ventas mata |
 | Producto de entrada a precio accesible | Para captar primera compra |
 | Promoción por tiempo limitado **real** | Solo con fecha de inicio y fin |
-| Combo "rutina completa" (dermo) | Para subir ticket sin bajar precio |
+| Combo "rutina completa" (trixie) | Para subir ticket sin bajar precio |
 
 **La escasez tiene que ser verdadera y hay que tener stock.** Promocionar algo
 sin stock es la forma más rápida de quemar presupuesto y reputación.
@@ -159,7 +159,7 @@ sin stock es la forma más rápida de quemar presupuesto y reputación.
 El ciclo de compra es corto. Una campaña de producto necesita más frecuencia y
 más repetición del mismo mensaje que una de servicios.
 
-| Semana | mg12 / dermo |
+| Semana | mg12 / trixie |
 |---|---|
 | 1 | 3 Reels de situación/educación + historias diarias |
 | 2 | 2 Reels de producto + 1 carrusel + testimonios |
@@ -168,7 +168,7 @@ más repetición del mismo mensaje que una de servicios.
 
 ## 4. El compliance manda sobre la creatividad
 
-Antes de aprobar cualquier ángulo de campaña en `mg12` o `dermo`, pasalo por
+Antes de aprobar cualquier ángulo de campaña en `mg12` o `trixie`, pasalo por
 `marcas/<marca>/compliance.md`. Los ángulos que mejor "venderían" en estas
 categorías —prometer un resultado, apelar a una inseguridad, mostrar un antes y
 después— son justamente los prohibidos.
@@ -187,7 +187,7 @@ campanas/mg12/2026-12-pack-verano/
 ├── graficas/            (tema de la marca)
 ├── calendario.csv
 ├── ads.md
-├── compliance-check.md  ← obligatorio en mg12 y dermo
+├── compliance-check.md  ← obligatorio en mg12 y trixie
 └── resultados.md
 ```
 

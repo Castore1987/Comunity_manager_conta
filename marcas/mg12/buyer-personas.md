@@ -1,100 +1,100 @@
 # Buyer personas — MG12
 
-Cuatro perfiles. Cada pieza le habla a **uno**.
-
-> Importante: describimos **situaciones de la vida cotidiana**, no condiciones
-> de salud. Es lo que manda `compliance.md` y además es lo que mejor funciona:
-> la gente se identifica con una escena, no con un diagnóstico.
+Cuatro perfiles. Tres compran para usar, uno compra para revender.
 
 ---
 
-## 1. Carla — la que llega rota a la noche
+## 1. Fede — el de CrossFit
 
-**44 años. Trabaja sentada todo el día. Tres veces por semana va al gimnasio.**
+**29 años. Entrena en un box 5 veces por semana.**
 
-- **Su día:** ocho horas frente a una pantalla, nuca y hombros duros, y a la
-  noche le cuesta aflojar.
-- **Lo que dice:** *"llego a la noche y tengo el cuerpo hecho un nudo"*.
-- **Qué ya probó:** estiramiento, almohada nueva, una app de meditación.
-- **Objeción:** "¿y esto realmente hace algo, o es más de lo mismo?"
-- **Dónde está:** Instagram (Reels y Stories), algo de TikTok.
-- **Qué la mueve:** contenido que describe su día exacto sin exagerar.
-  Explicaciones honestas. Que no le prometan la luna.
-- **CTA que funciona:** "Si te pasa, está en el link."
+- **Su momento:** el WOD tiene dominadas o muertos. A la tercera ronda las manos
+  le transpiran y la barra se le empieza a ir. No es falta de fuerza.
+- **Lo que dice:** *"se me fue la barra en el último round"*.
+- **Su restricción clave:** **en muchos boxes no dejan tiza suelta** porque
+  ensucia todo. El líquido es la opción que sí le aceptan. Ese es el argumento
+  que le cierra la compra.
+- **Objeción:** si le va a arruinar las manos o si le va a dejar las barras
+  pegajosas.
+- **Dónde está:** Instagram, TikTok, el grupo de WhatsApp del box.
+- **Qué lo mueve:** demo en video real durante un WOD, no en una mesa.
+- **CTA:** "Link en bio."
 
----
-
-## 2. Nico — el que entrena en serio
-
-**31 años. Entrena 5 días. Mira lo que come y lo que toma.**
-
-- **Su día:** gimnasio, trabajo, gimnasio. Lee etiquetas. Ya consume proteína y
-  creatina y sabe de qué se trata.
-- **Lo que dice:** *"¿cuántos miligramos tiene por porción?"*
-- **Qué lo mueve:** **la ficha técnica**. Es el perfil más informado y el que
-  más rápido detecta humo. Con él, el contenido educativo honesto gana.
-- **Objeción:** el precio por porción comparado con comprimidos.
-- **Dónde está:** Instagram, TikTok, YouTube, foros.
-- **Qué contenido funciona:** comparativas de formato, cómo leer una etiqueta,
-  cuánto rinde un frasco, costo por día.
-- **CTA que funciona:** "Mirá la ficha completa en el link."
-
-> Nico es el perfil más valioso aunque no sea el más numeroso: compra recurrente,
-> recomienda, y si le mentís una vez no vuelve nunca.
+> Es el perfil de mayor volumen. También el de mejor recompra: usa mucho
+> producto y lo termina rápido.
 
 ---
 
-## 3. Mabel — la que se está cuidando más que antes
+## 2. Lu — la que escala
 
-**58 años. Se empezó a ocupar de su salud en serio.**
+**26 años. Boulder tres veces por semana, salidas a roca cuando puede.**
 
-- **Su día:** camina, va a controles médicos, pregunta antes de tomar algo.
-- **Lo que dice:** *"se lo voy a preguntar a mi médica primero"*. Y está bien.
-- **Qué la mueve:** seriedad, claridad del rótulo, saber quién fabrica el
-  producto, y el formato líquido (le cuesta tragar comprimidos).
-- **Objeción principal:** si se puede tomar junto con su medicación.
-  **Esta pregunta se deriva siempre a un profesional. Nunca se responde.**
-- **Dónde está:** Facebook, Instagram, WhatsApp.
-- **Qué contenido funciona:** video a cámara explicando el producto con calma,
-  modo de uso, el envase mostrado de cerca.
-- **CTA que funciona:** "Consultalo con tu médica. Si te lo indica, acá está."
+- **Su momento:** llega al movimiento clave del bloque y se le va la presa.
+  Transpiración y piel, nada más.
+- **Lo que dice:** *"me fui en el último movimiento, ya la tenía"*.
+- **Qué le importa, en este orden:** que no deje residuo en las presas (la
+  comunidad de escalada es muy sensible a esto), la composición, si lleva
+  resina (muchos gimnasios la prohíben), y el rendimiento del envase.
+- **Objeción:** la marca que ya usa. Es un público fiel y técnico.
+- **Dónde está:** Instagram, grupos de escalada, el gimnasio mismo.
+- **Qué la mueve:** detalle técnico honesto y gente real escalando. Detecta el
+  marketing vacío al instante.
+- **CTA:** "Composición completa en el link."
+
+> El público más exigente y el que más recomienda. Si te gana la comunidad de
+> escalada, te gana sola el boca en boca.
 
 ---
 
-## 4. Sol — la que compra para la casa
+## 3. Tomi — calistenia y gimnasia
 
-**37 años. Compra para ella, para su pareja y para su mamá.**
+**22 años. Barras en la plaza y gimnasia artística.**
 
-- **Su rol:** es la que investiga y la que decide las compras de salud y
-  cuidado de toda la familia.
-- **Lo que la mueve:** practicidad, que rinda, que no haya que estar
-  pendiente, poder comprar en dos clics.
-- **Objeción:** el envío y el precio del pack.
-- **Dónde está:** Instagram, grupos de WhatsApp, Mercado Libre.
-- **Qué contenido funciona:** packs, cuánto dura un frasco, cómo se guarda,
-  promociones claras y bien expresadas.
-- **CTA que funciona:** "Pack x3 con envío incluido. Link en bio."
+- **Su momento:** plancha, muscle-up, barra fija. Las manos son literalmente
+  todo el punto de contacto.
+- **Lo que le importa:** agarre, pero también **el cuidado de la piel**: las
+  rasgaduras son su problema cotidiano. Compra grips, no solo magnesio.
+- **Lo que dice:** *"se me abrió la mano otra vez"*.
+- **Dónde está:** TikTok, Instagram, YouTube.
+- **Qué lo mueve:** tutoriales, comparativas de grips, contenido de progresión.
+- **CTA:** "Combo de grips + magnesio en el link."
 
-> Sol es el perfil que más sube el ticket promedio. Si la comunicación de packs
-> está bien hecha, es la que mejor rinde por venta.
+> Es el perfil que mejor **sube el ticket**, porque compra accesorios y no solo
+> el líquido.
+
+---
+
+## 4. Darío — el dueño del box *(B2B — el más rentable)*
+
+**41 años. Tiene un box de CrossFit con 120 socios.**
+
+- **Su problema:** la tiza suelta le ensucia todo el box y le arruina el piso.
+  Prohibirla le genera quejas. Vender líquido en el mostrador le resuelve las
+  dos cosas y le deja margen.
+- **Lo que dice:** *"¿cuánto me sale por unidad si llevo 50?"*
+- **Qué le importa:** margen, reposición rápida, que no le arruine el
+  equipamiento, y poder venderlo sin esfuerzo en el mostrador.
+- **Lo que NO le importa:** el agarre. No es el usuario, es el canal.
+- **Dónde está:** WhatsApp, Instagram (sigue a las marcas), ferias del rubro.
+- **Qué lo mueve:** una lista de precios mayorista clara y un mensaje directo.
+- **CTA:** "Te paso la lista mayorista por privado."
+
+> **Este perfil casi nadie lo trabaja en redes y es donde está el volumen.**
+> Un box compra 50 unidades, repone solo y no vuelve a comparar precios.
+> Una venta B2B equivale a treinta ventas minoristas sin costo de adquisición.
 
 ---
 
 ## Cómo usar esto
 
-Arriba de cada pieza escribí:
-
 ```
 Marca: mg12
-Persona: Carla
-Situación que describe: llegar a la noche con el cuerpo duro
-Qué NO estamos afirmando: que el producto resuelva eso
+Persona: Fede
+Momento que describe: tercera ronda, la barra se le va
+Qué NO estamos garantizando: que no se le resbale nunca
 ```
 
-La última línea no es burocracia: es el chequeo que evita el 90% de los
-problemas de esta categoría.
-
 > **Ajustar con datos reales.** Estas personas salen del perfil típico del
-> consumidor de magnesio en Argentina. Cuando haya datos de quién compra de
-> verdad (edad, motivo declarado, canal), reescribí este archivo con eso.
-> La mejor fuente es la pregunta "¿para qué lo buscabas?" en el chat de venta.
+> consumidor de tiza líquida en Argentina. En cuanto haya datos de quién compra
+> (deporte, edad, canal), reescribí este archivo. La mejor fuente: preguntar
+> "¿para qué deporte lo usás?" en cada venta.

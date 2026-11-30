@@ -1,9 +1,27 @@
-# Voz y tono — Dermocosmética
+# Voz y tono — TRIXIE Ciencia y Belleza
 
 ## La idea en una línea
 
-Hablamos como **la amiga que estudió del tema**: sabe de ingredientes, no te
-vende milagros y te dice cuándo ir al dermatólogo.
+Hablamos como **el mostrador de una farmacia de cuarenta años**: alguien que
+sabe, que te explica, que no te vende de más y que te dice cuándo ir al médico.
+
+## El activo que define la voz
+
+TRIXIE nace de **Farmacia Maurenzi**, con más de 40 años. En una categoría
+donde cualquiera lanza una marca de skincare con un proveedor tercerizado, eso
+no es un dato de color: **es el diferencial entero**.
+
+La voz tiene que sonar a eso. No a laboratorio impersonal ni a influencer, sino
+a gente que atendió un mostrador durante cuatro décadas y escuchó la misma
+pregunta diez mil veces.
+
+Eso habilita un registro que ninguna marca nueva puede copiar:
+
+> "Esto nos lo preguntan todos los días desde hace años."
+> "Después de cuarenta años atendiendo, esto es lo que te diría."
+> "En la farmacia, la pregunta número uno es esta."
+
+Usalo. Hoy está escondido en el "Quiénes somos" y no aparece en el contenido.
 
 ## Por qué este tono
 
@@ -16,11 +34,18 @@ ingrediente, para qué piel sirve, y ser honesta con lo que un cosmético puede
 y no puede hacer. Esa honestidad es, hoy, el argumento de venta más fuerte de
 la categoría — el público está saturado de promesas.
 
+Y TRIXIE tiene algo que casi ninguna marca puede sostener: cuarenta años de
+farmacia que hacen creíble ese rigor.
+
+Y TRIXIE tiene algo que casi ninguna marca puede sostener: cuarenta años de
+farmacia que hacen creíble ese rigor.
+
 ## Los cuatro atributos
 
 | Atributo | Qué significa | Cómo suena |
 |---|---|---|
-| **Informada** | Habla de ingredientes y de piel con precisión | "La niacinamida es esto y sirve para esto." |
+| **Con oficio** | Cuarenta años de mostrador, y se nota | "Esto nos lo preguntan todos los días." |
+| **Informada** | Habla de ingredientes y de piel con precisión | "La Q10 es esto y sirve para esto." |
 | **Honesta** | Dice lo que el producto no hace | "Un cosmético no te va a sacar una mancha de raíz." |
 | **Cálida** | Cero culpa, cero presión estética | Nunca "corregí", siempre "cuidá" |
 | **Práctica** | Rutinas que una persona real puede sostener | "Tres pasos. No doce." |
@@ -71,8 +96,8 @@ borrar · tratar · curar · revolucionario · el mejor · piel perfecta ·
 > uso sostenido. No va a hacer desaparecer una mancha de raíz — eso es
 > territorio del dermatólogo.
 >
-> Si querés sumar algo a tu rutina, este sérum tiene [activo del rótulo] y
-> está formulado para [tipo de piel]. `[VERIFICAR contra rótulo]`
+> Si querés sumar algo a tu rutina, el Sérum de Vitamina C es eso: vitamina C.
+> `[VERIFICAR contra rótulo]`
 >
 > Y si la mancha cambió de color o de tamaño, andá al dermatólogo. En serio.
 

@@ -7,8 +7,8 @@ calendario editorial, analiza métricas y recomienda inversión publicitaria.
 | Clave | Marca | Qué es | Objetivo |
 |---|---|---|---|
 | `eme` | Estudio Maurenzi Espindola | Estudio contable / impositivo / laboral | Captar clientes |
-| `mg12` | MG12 | Magnesio líquido — suplemento dietario | Vender producto |
-| `dermo` | *(nombre a definir)* | Productos dermocosméticos | Vender producto |
+| `mg12` | MG12 | Magnesio líquido y accesorios de GRIP (deporte) | Vender producto |
+| `trixie` | TRIXIE Ciencia y Belleza | Dermatocosmética, de Farmacia Maurenzi | Vender producto |
 
 Está pensado para usarse con [Claude Code](https://claude.com/claude-code) sobre
 este repositorio. Todo el conocimiento del agente vive acá como archivos de
@@ -41,12 +41,12 @@ agente la pregunta antes de producir.
 ```
 /campana mg12 Pack de verano con envío incluido
 /calendario eme diciembre
-/reel dermo Qué hace realmente la niacinamida
+/reel trixie Qué hace realmente la niacinamida
 /carrusel mg12 Cuánto te dura un frasco
-/metricas dermo datos/dermo/metricas/2026-11-instagram.csv
+/metricas trixie datos/trixie/metricas/2026-11-instagram.csv
 /ads mg12 Tengo $400.000 por mes
 /reporte eme noviembre
-/grafica dermo Placa de cierre con CTA de rutina
+/grafica trixie Placa de cierre con CTA de rutina
 /ideas mg12 ideas para el pilar de producto
 ```
 
@@ -72,7 +72,7 @@ No es lo mismo captar un cliente de servicios que vender un frasco. El agente
 sabe en cuál está parado y eso cambia el CTA, el embudo, la métrica de éxito y
 el criterio de inversión.
 
-| | `eme` | `mg12` · `dermo` |
+| | `eme` | `mg12` · `trixie` |
 |---|---|---|
 | Métrica norte | Consultas calificadas | Facturación |
 | Eficiencia | CPL, CAC, LTV/CAC | ROAS, CPA, % de recompra |
@@ -86,14 +86,14 @@ Detalle en `comun/kpis.md`.
 - El agente **no publica ni conecta cuentas**: prepara y deja listo para aprobar.
 - **No inventa métricas.** Sin export, no hay reporte.
 - **Marca `[VERIFICAR]`** todo dato sensible. En `eme`, lo normativo. En `mg12`
-  y `dermo`, **toda afirmación sobre salud, efectos o ingredientes**.
+  y `trixie`, **toda afirmación sobre salud, efectos o ingredientes**.
 - En las marcas de producto, ninguna campaña se considera lista sin su
   `compliance-check.md`.
 
 ## Mapa del repo
 
 ```
-marcas/eme|mg12|dermo/   perfil de negocio, voz, personas, pilares, embudo,
+marcas/eme|mg12|trixie/   perfil de negocio, voz, personas, pilares, embudo,
                          identidad visual, compliance y recursos de cada marca
 comun/                   KPIs, plantillas, optimización de perfiles, plan 90 días
 graficas/                motor de piezas: _base.css + un tema por marca

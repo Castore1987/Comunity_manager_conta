@@ -1,31 +1,39 @@
 # Hashtags — MG12
 
-Los hashtags pesan poco para distribución. 3 a 5, específicos. El esfuerzo va
-en escribir el copy con las palabras que la gente busca.
+3 a 5, específicos. El esfuerzo va en el copy y en el texto en pantalla.
 
-## Sets
+## Sets por deporte
 
-**Producto / categoría**
-`#magnesio #suplementos #magnesioliquido #suplementodietario`
+**CrossFit / funcional**
+`#crossfit #crossfitargentina #wod #boxcrossfit #entrenamientofuncional`
 
-**Situación / estilo de vida**
-`#bienestar #rutinadiaria #cuidarse #descanso`
+**Escalada / boulder**
+`#escalada #boulder #escaladaargentina #climbing #bouldering`
 
-**Deportivo**
-`#entrenamiento #recuperacion #gimnasio #deportistas`
+**Calistenia / gimnasia**
+`#calistenia #calisteniaargentina #barras #gimnasiaartistica #streetworkout`
+
+**Fuerza**
+`#powerlifting #halterofilia #peromuerto #gimnasio`
+
+**Producto**
+`#magnesioliquido #tizaliquida #liquidchalk #grip #chalk`
 
 **Local**
 `#<<ciudad>> #argentina`
 
-## Advertencia propia de esta categoría
+## Advertencia
 
-**No uses hashtags que nombren síntomas o condiciones.** Nada de
-`#calambres`, `#insomnio`, `#ansiedad`, `#contracturas`. Aunque sean populares:
-asocian el producto con una condición de salud, que es exactamente lo que
-`compliance.md` prohíbe. Un hashtag es una afirmación pública como cualquier otra.
+**No uses hashtags de suplementos ni de nutrición.** Nada de `#suplementos`,
+`#magnesio` a secas, `#nutriciondeportiva`. Te traen la audiencia equivocada
+—gente buscando un producto para tomar— y asocian la marca con una categoría
+que no es la suya. `#magnesioliquido` sí, porque en el contexto deportivo se
+entiende; `#magnesio` solo, no.
 
 ## El SEO que sí importa
 
-Escribí en el copy y en el texto en pantalla lo que la gente busca:
-"magnesio líquido", "cómo tomar magnesio", "magnesio precio", "suplemento de
-magnesio", "magnesio en gotas". Eso te encuentra seis meses después.
+Decí en voz alta y escribí en pantalla lo que la gente busca: "magnesio
+líquido", "tiza líquida", "liquid chalk", "grip para dominadas", "magnesio
+para escalada", "magnesio para crossfit".
+
+En TikTok y en el buscador de Instagram eso te encuentra meses después.

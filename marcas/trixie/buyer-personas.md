@@ -3,7 +3,11 @@
 Cuatro perfiles. Una pieza, una persona.
 
 > Describimos **momentos y tipos de piel**, nunca afecciones médicas.
-> Ver `marcas/dermo/compliance.md`.
+> Ver `marcas/trixie/compliance.md`.
+>
+> **Los activos reales de la línea son Coenzima Q10, Ácido Hialurónico,
+> Vitamina C y protección solar FPS 60/20.** El contenido educativo tiene que
+> girar alrededor de esos cuatro, no de activos que la marca no vende.
 
 ---
 
@@ -18,7 +22,8 @@ Cuatro perfiles. Una pieza, una persona.
 - **Dónde está:** TikTok, Instagram Reels.
 - **Qué la mueve:** simplicidad. "Tres pasos y listo". Glosarios. Qué NO
   necesita comprar.
-- **Producto que le vendemos:** el de entrada (limpiador o hidratante).
+- **Producto que le vendemos:** EMULSIÓN DE LIMPIEZA o AGUA MICELAR ($62.900–$67.300),
+  los de entrada.
 - **CTA:** "Guardalo para cuando armes tu rutina."
 
 > Es el perfil de mayor volumen y el de menor ticket. Vale la pena igual: el
@@ -55,7 +60,7 @@ Cuatro perfiles. Una pieza, una persona.
 - **Dónde está:** Instagram, Facebook.
 - **Qué la mueve:** respeto. Hablar de cuidado y no de corrección. Texturas,
   tolerancia, rutinas realistas.
-- **Producto:** rutina completa, ticket alto.
+- **Producto:** TRI-ACTION RITUAL o D-DEFENSE ($182.900), el ticket más alto.
 - **CTA:** "La rutina completa está en el link."
 
 > El tono importa más acá que en ningún otro perfil. Una pieza que insinúe que
@@ -73,7 +78,7 @@ Cuatro perfiles. Una pieza, una persona.
 - **Dónde está:** Instagram, TikTok, grupos.
 - **Qué la mueve:** la lista de ingredientes completa, qué NO tiene, cómo
   introducir un producto nuevo de a poco, testeo previo.
-- **Producto:** el de la línea para piel sensible.
+- **Producto:** CREMA NUTRI-REPAIR (declarada para piel seca, normal y mixta).
 - **CTA:** "Mirá la lista completa de ingredientes en el link."
 
 > ⚠️ Este perfil es el de mayor riesgo normativo: es muy fácil deslizarse hacia
@@ -85,7 +90,7 @@ Cuatro perfiles. Una pieza, una persona.
 ## Cómo usar esto
 
 ```
-Marca: dermo
+Marca: trixie
 Persona: Romina
 Tipo de piel / momento: piel mixta, rutina ya armada
 Qué NO estamos afirmando: que trate ninguna condición

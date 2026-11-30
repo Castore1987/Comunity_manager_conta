@@ -46,8 +46,9 @@ editorial, menos corporativo.
 
 ## Activos que faltan
 
-- [ ] Nombre de la marca (!)
-- [ ] Logo en SVG y PNG → `graficas/marca/dermo/`
+- [ ] **Logo en SVG y PNG** → `graficas/marca/trixie/` (el isotipo actual de
+      las plantillas es una "T" provisoria)
+- [ ] Los `.woff2` de Onest → `graficas/fuentes/`
 - [ ] Fotos de producto en alta: envase solo, abierto, textura en la mano
 - [ ] Fotos de rótulos legibles de cada producto
 - [ ] Kits armados fotografiados

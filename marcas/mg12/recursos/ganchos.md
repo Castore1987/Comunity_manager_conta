@@ -1,53 +1,54 @@
 # Banco de ganchos — MG12
 
-⚠️ **Todos los ganchos de esta marca describen una situación. Ninguno promete un
-resultado.** Si un gancho necesita prometer algo para funcionar, no sirve acá.
+Los ganchos de esta marca arrancan en **el momento de entrenamiento**, no en el
+producto. Ninguno garantiza rendimiento.
 
 ## Patrones que funcionan
 
-### 1. La escena reconocible (el más potente)
-> "Ocho horas sentada, el gimnasio después, y a la noche el cuerpo te lo factura."
-> "Te despertás más cansada de lo que te acostaste."
-> "Ese momento en que querés aflojar y el cuerpo no te acompaña."
-> "Llegás a tu casa y lo único que querés es no moverte."
+### 1. El momento exacto (el más potente)
+> "Te quedan tres y la barra se te va."
+> "Lo tenías. Se te fue en el último movimiento."
+> "Cuarta serie. No es la espalda: son las manos."
+> "Ese momento en que te secás las manos en el short por décima vez."
+> "Tercera ronda del WOD y las dominadas se vuelven otra cosa."
 
-### 2. La transparencia
-> "Te muestro el rótulo entero. Sin cortes."
-> "Cuánto sale por día. El número real."
-> "Qué tiene adentro este frasco, línea por línea."
+### 2. El dato técnico
+> "Alcohol más carbonato de magnesio. Eso es todo. Te explico qué hace cada uno."
+> "Cuánto tarda en secar. Con cronómetro."
+> "Cuánto rinde un envase. La cuenta real."
 
-### 3. La pregunta honesta
-> "¿Líquido o comprimido? La diferencia es el formato, no la magia."
-> "¿Cuánto te dura un frasco? Hagamos la cuenta."
-> "¿Sirve para todo el mundo? No. Te explico."
+### 3. La regla del gimnasio
+> "En tu box no dejan tiza suelta. Por algo es."
+> "Por qué los gimnasios de escalada odian la resina."
+> "¿Tu gimnasio prohíbe la tiza? Esto es lo que sí te van a aceptar."
 
-### 4. El anti-humo
-> "No es magia. Es un suplemento. Te cuento qué es."
-> "Si alguien te promete que esto te cambia la vida, desconfiá."
-> "Tres cosas que un suplemento no puede hacer."
+### 4. La comparación
+> "Líquido, polvo o bloque: cuál va en cada deporte."
+> "Lo probamos durante un WOD entero. Esto pasó."
+> "El test del residuo en las presas."
 
-### 5. La educación general
-> "El magnesio es un mineral. Está en estas cinco comidas."
-> "Cómo leer una etiqueta de suplemento sin marearte."
-> "Qué significan los números de la tabla nutricional."
+### 5. El error común
+> "Estás usando el triple del que necesitás."
+> "Si te queda pegajoso, lo estás aplicando mal."
+> "Lo que nadie te explica de cómo se aplica."
 
-### 6. La comparación objetiva
-> "Mismo mineral, tres formatos. Qué cambia en cada uno."
-> "Lo que mirás cuando comparás precios de suplementos. Y lo que deberías mirar."
+### 6. La honestidad
+> "No hace magia. Te saca la transpiración de las manos. Nada más."
+> "Para qué NO sirve el magnesio líquido."
 
-### 7. Detrás de escena
-> "Así preparamos los pedidos cada mañana."
-> "Lo que más nos preguntan por mensaje."
+### 7. Para gimnasios (B2B)
+> "¿Tenés un box? Esto es lo que te deja por unidad."
+> "Dejar de pelearte con la tiza en el piso."
+> "Lo que más se vende en el mostrador de un gimnasio."
 
-## Ganchos prohibidos en esta marca
+## Ganchos prohibidos
 
-- Cualquiera que empiece con un porcentaje de "déficit en la población"
-- "Lo que nadie te cuenta sobre..."
-- "El secreto de..."
-- "Si tenés [síntoma], esto es para vos"
-- "Decile adiós a..."
-- "Termina con..."
-- Cualquier cosa con ⚠️ o "ATENCIÓN" como apertura
-- Cualquier pregunta que implique un diagnóstico ("¿Tenés insomnio?")
+- "NO HAY EXCUSAS" y toda la familia motivacional
+- "Nunca más se te va a resbalar" → garantía imposible
+- "Levantá más peso con..." → promete resultado deportivo
+- "El mejor del mercado" → superlativo sin respaldo
+- Cualquier cosa sobre recuperación, energía, salud o nutrición:
+  **este producto no se ingiere y no es un suplemento**
+- Cualquier contenido que muestre saltear una regla del gimnasio
 
-Todos estos son claims disfrazados de gancho. Ver `marcas/mg12/compliance.md`.
+Ver `marcas/mg12/compliance.md`.

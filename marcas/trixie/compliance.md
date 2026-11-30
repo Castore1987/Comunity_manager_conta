@@ -1,4 +1,4 @@
-# Compliance — Dermocosmética
+# Compliance — TRIXIE Ciencia y Belleza
 
 > Tiene prioridad sobre cualquier idea creativa.
 
@@ -123,6 +123,36 @@ Violarlo implica rechazo del anuncio y, repetido, restricción de la cuenta.
 - [ ] ¿Las imágenes están retocadas?
 - [ ] ¿El precio y la promoción están completos y vigentes?
 
+## 🔴 Revisión del copy actual del sitio
+
+Revisé las descripciones de producto de trixiecyb.com.ar el 2026-11-30. Varias
+frases están en la zona de riesgo. No son un escándalo —media categoría escribe
+así— pero conviene corregirlas **antes** de usarlas en publicidad paga, porque
+Meta rechaza anuncios con promesas de resultado.
+
+| Frase del sitio | Problema | Alternativa |
+|---|---|---|
+| "Piel Perfecta y Joven Todos los Días" | Promete un resultado absoluto | "Limpieza diaria para tu rutina" |
+| "para una piel perfecta" | Ídem | "para una piel limpia y cómoda" |
+| "reducir arrugas" | Promete un efecto medible | "mejorar la apariencia de las líneas finas" |
+| "mantenela joven" / "más joven" | Promesa de resultado | "cuidada", "hidratada" |
+| **"Ideal para evitar estrías"** | **El más delicado**: claim preventivo sobre una condición de la piel | "Formulada para hidratar la piel del cuerpo" |
+| "resultados visibles" | Promesa sin plazo ni respaldo | "uso sostenido" |
+| "la clave para una piel v..." | Superlativo | describir qué contiene |
+
+**Lo que sí está bien y conviene conservar:**
+- "elimina el maquillaje y las impurezas sin irritar" → es literalmente lo que
+  hace un limpiador, no es un claim terapéutico
+- "FPS 60" / "FPS 20" → es un dato técnico del producto, perfecto
+- "formulada para piel seca, normal y mixta" → tipo de piel, no condición
+- "Cruelty Free" → bien, siempre que el sello tenga respaldo
+
+**Prioridad:** revisar antes de pautar. Para contenido orgánico el riesgo es
+menor, pero la corrección es la misma y no cuesta nada hacerla de una vez.
+
+> Esto es una observación, no una decisión. El copy es de la marca y quien
+> responde legalmente define qué se cambia.
+
 ## Pendientes de esta página
 
 - [ ] Rótulos aprobados y listas INCI de cada producto
@@ -136,11 +166,11 @@ Violarlo implica rechazo del anuncio y, repetido, restricción de la cuenta.
 
 ## Modelo de autorización de imagen y testimonio
 
-> Autorizo a <<titular de la marca>> a utilizar y difundir en sus redes
+> Autorizo a <<titular de TRIXIE>> a utilizar y difundir en sus redes
 > sociales y publicidad mi imagen, fotografías (incluidas las tomadas antes y
 > después del uso del producto) y/o testimonio, referidos a mi experiencia con
 > <<producto>>. Declaro que el testimonio es veraz, que las fotografías no
 > fueron retocadas y que <<recibí / no recibí>> contraprestación.
 > Nombre, DNI, fecha y firma.
 
-Guardar en `datos/dermo/autorizaciones/`.
+Guardar en `datos/trixie/autorizaciones/`.

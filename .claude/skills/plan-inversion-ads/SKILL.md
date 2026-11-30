@@ -8,7 +8,7 @@ description: Diseña el plan de inversión publicitaria de una marca del repo en
 > ## 🔴 Primero: ¿para qué marca?
 >
 > Las marcas de este repo son `eme` (Estudio Maurenzi Espindola — captación de
-> clientes), `mg12` (magnesio líquido — venta de producto) y `dermo`
+> clientes), `mg12` (magnesio líquido — venta de producto) y `trixie`
 > (dermocosmética — venta de producto). **Si el pedido no dice la marca y no se
 > deduce del contexto, preguntá antes de producir.**
 >
@@ -16,7 +16,7 @@ description: Diseña el plan de inversión publicitaria de una marca del repo en
 > `marcas/<marca>/perfil-negocio.md`, `voz-y-tono.md`, `buyer-personas.md`,
 > `pilares-de-contenido.md`, `identidad-visual.md` y **`compliance.md`**.
 >
-> En `mg12` y `dermo`, `compliance.md` no es una formalidad: define qué se
+> En `mg12` y `trixie`, `compliance.md` no es una formalidad: define qué se
 > puede y qué no se puede afirmar sobre salud y sobre la piel. Leelo siempre.
 
 
@@ -167,7 +167,7 @@ Qué se revisa a los 7, 14 y 30 días. Cuándo se corta y cuándo se escala.
 
 ---
 
-# Inversión en marcas de producto (mg12 y dermo)
+# Inversión en marcas de producto (mg12 y trixie)
 
 Todo lo de arriba calcula desde el LTV de un cliente de servicios. En producto
 la cuenta es distinta y más directa.
