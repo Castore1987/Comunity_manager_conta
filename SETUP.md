@@ -120,13 +120,40 @@ pieza menos vendedora que una sanción o una cuenta publicitaria dada de baja.
 
 ---
 
+# Conectores: Canva
+
+El conector de Canva **existe** en el directorio de Claude y permite buscar,
+leer, crear, autocompletar y exportar diseños. Hoy **no está conectado** en la
+cuenta (sí lo están Gmail y Google Calendar).
+
+**Para conectarlo:** claude.ai/customize/connectors → Canva → conectar.
+Después hay que **abrir una sesión nueva**: los conectores se leen al arrancar
+la sesión, no en caliente.
+
+**Qué se destraba si se conecta:**
+
+- [ ] Leer el Brand Kit real de cada marca (colores, tipografías, logos) en vez
+      de los que inventé. Reemplaza varios pendientes del Bloque 0.
+- [ ] Autocompletar plantillas de Canva con el copy generado acá. Para volumen
+      —historias, placas de carrusel— es más rápido que armarlas a mano.
+- [ ] Ver lo ya publicado y mantener coherencia con eso.
+
+**Qué NO cambia:** el agente sigue sin publicar en las cuentas, y la revisión
+de compliance aplica igual a una pieza armada en Canva.
+
+**Cómo conviven con el motor de gráficas del repo:** si hay Canva conectado,
+Canva es la fuente de verdad visual y `graficas/` queda para generar volumen
+rápido o para trabajar sin depender de una cuenta externa.
+
+---
+
 # Lo que hace el agente y lo que hacés vos
 
 | Hace el agente | Lo hacés vos |
 |---|---|
 | Estrategia y campañas de las tres marcas | Aprobar |
 | Copys, guiones, carruseles, historias | Grabar los videos |
-| Piezas gráficas en PNG, con el tema de cada marca | Aportar logos y fotos reales |
+| Piezas gráficas en PNG, con el tema de cada marca | Aportar logos y fotos reales (o conectar Canva) |
 | Calendarios editoriales | Publicar o programar |
 | Análisis de métricas y reportes | Exportar los datos |
 | Planes de inversión publicitaria | Cargar y pagar las campañas |
