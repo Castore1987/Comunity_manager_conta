@@ -15,7 +15,7 @@
 :root{
   --fondo-claro:#FFFFFF;
   --fondo-oscuro:#1A1A1A;   /* negro del logotipo */
-  --acento:#FF4851;         /* rojo real del Brand Kit de Canva */
+  --acento:#FF6108;         /* naranja solar, verificado en el envase */
   --apoyo:#F2A0C0;          /* rosa de temporada */
   --alerta:#B3261E;
   --texto-oscuro:#1A1A1A;
@@ -24,7 +24,9 @@
   --margen:104px;
 }
 /* Un color por línea de producto, como en el packaging */
-body.linea-solar      { --acento:#FF4851; }  /* Pantalla Solar, Bronceador, Nutri-Repair */
+body.linea-solar      { --acento:#FF6108; }  /* naranja verificado en el envase */
+body.linea-vitaminac  { --acento:#FF4851; }  /* coral del Brand Kit */
+body.linea-navidad    { --acento:#C8102E; }  /* excepción diciembre 2026 */
 body.linea-antiage    { --acento:#8B7BC4; }  /* Q10 Anti-Age, Sérum Anti-Age */
 body.linea-vitc       { --acento:#F28C28; }  /* Sérum de Vitamina C */
 body.linea-postsolar  { --acento:#3FB8AF; }  /* Gel Post Solar */

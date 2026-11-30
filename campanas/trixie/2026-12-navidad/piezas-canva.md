@@ -1,109 +1,56 @@
-# Piezas en Canva — Navidad TRIXIE 2026
+# Campaña Navidad TRIXIE 2026 — piezas y plantillas
 
-## 🔴 Dirección de arte definitiva
+## Mecánica
 
-**Referencia del rebranding: la campaña de la iMac G3 de finales de los 90.**
-Las computadoras translúcidas de colores caramelo, un color por unidad.
+**50% de descuento en la segunda unidad**, del 1 al 31 de diciembre.
+El descuento se aplica sobre la **unidad de menor valor**.
 
-Eso explica el sistema que ya existe en el packaging —un color por línea— y
-define cómo se ven las piezas:
+El disclaimer va completo y legible en todas las piezas.
 
-- Fondo **blanco** puro
-- Un campo de **color saturado y translúcido**, con brillo de gel o acrílico
-- El color es el protagonista; hace todo el trabajo
-- Tipografía **sans limpia y liviana**, poco texto, mucho aire
-- Composición simplísima
+## Dirección de arte
 
-**Lo que NO es:** ni serif de lujo, ni nudes y beiges, ni dorados, ni brillos,
-ni moños, ni íconos navideños. Tampoco el registro de descuento masivo con el
-número gigante.
+**Excepción navideña aprobada:** rojo, verde, blanco y negro.
 
-> La placa de Q10 fue la que acertó el registro: campo de color sobre blanco,
-> textura, y nada más.
+Se mantiene el **recurso tipográfico de la marca**: tipografía condensada
+pesada en negro con una barra de color saturado atravesándola. Es el mismo
+sistema del packaging, con la paleta de Navidad.
 
-## 🔴 Regla dura: no se inventan envases
+Sin confeti, brillos, dorados, moños ni guirnaldas. La Navidad la transmite el
+color, no la decoración.
 
-**Ninguna imagen de producto puede ser generada por IA.** Ver
-`marcas/trixie/compliance.md`. Cuando no hay foto real, la pieza se resuelve
-con color y textura.
+## ✅ Piezas, publicadas además como plantillas de marca
 
----
+La marca no tenía plantillas posteriores al rebranding. Estas tres son las
+primeras.
 
-## Aprobadas
-
-| Pieza | Formato | Fase | Link |
+| Pieza | Formato | Diseño | Plantilla de marca |
 |---|---|---|---|
-| "Veinte por ciento" | Post 1080×1440 | 1 Instalar | https://canva.link/c179k8qewm998d3 |
+| **50% en la segunda unidad** | Post 1080×1440 | [abrir](https://canva.link/wri38i7bch2fic4) | [EAHcbMYeA3E](https://www.canva.com/brand/brand-templates/EAHcbMYeA3E) |
+| **Uno para vos, uno para regalar** | Post 1080×1440 | [abrir](https://canva.link/9lazvzgraslhfud) | [EAHcbPtjNfY](https://www.canva.com/brand/brand-templates/EAHcbPtjNfY) |
+| **Para que llegue a tiempo** | Historia 1080×1920 | [abrir](https://canva.link/nxtq0u22jddhtkq) | [EAHcbH27fdM](https://www.canva.com/brand/brand-templates/EAHcbH27fdM) |
 
-Forma translúcida roja sobre blanco. Sin producto, sin envases inventados.
+Al estar publicadas como plantillas, se puede generar una pieza nueva desde
+cada una sin rehacer el diseño: sirven para las historias de cuenta regresiva
+del 16 al 22 cambiando solo la fecha.
 
-## Sin verificar
+## 🔴 Antes de publicar
 
-| Pieza | Link | Estado |
-|---|---|---|
-| "Un color para cada rutina" | https://canva.link/zildzjkx032mpua | ⚠️ No se pudo ver el render. Revisar antes de usar |
-| "Veinte por ciento" con producto | https://canva.link/n7a7tskgdarfwo2 | ❌ **No usar.** Texto duplicado y escribió `trixie.com.ar`, dominio inventado |
+- [ ] **La fecha límite de envío.** La historia tiene `[DÍA]` como marcador.
+      Hay que confirmarla con el correo y reemplazarla.
+- [ ] **¿La promo aplica a kits, a productos sueltos, o a ambos?**
+      Cambia qué se comunica.
+- [ ] Confirmar stock.
+- [ ] Revisar que el disclaimer coincida exactamente con las condiciones reales.
 
-## 🔴 Para borrar de la cuenta
+## Ajuste pendiente de diseño
 
-Estas quedaron en Canva y **no se deben usar**. Las dos primeras tienen
-packaging inventado por IA; el resto tiene el registro equivocado.
+En "Uno para vos, uno para regalar" las dos líneas del titular usan tipografías
+distintas. Emparejé el peso para que la segunda no se perdiera contra el verde,
+pero la familia sigue siendo otra. Se arregla en dos clics en Canva
+seleccionando la misma tipografía que la primera línea.
 
-| Pieza | Link | Por qué |
-|---|---|---|
-| "Un frasco suelto no se regala" | https://canva.link/1n6nbzxrl3tzvd0 | **Caja de regalo inventada con el logo** |
-| Kits en nude/serif | https://canva.link/sx4bsh8ldnlrwi1 | **Pedí fotos de producto: tiene envases inventados** |
-| Fecha límite nude/serif | https://canva.link/t2e1yegnpboc4l2 | Registro equivocado, posible producto inventado |
-| "20% OFF" rojo con brillos | https://canva.link/1no8vvisbi6aso6 | Registro de liquidación |
-| "Veinte por ciento" nude/serif | https://canva.link/3krnjfipu2i36pf | Registro equivocado |
-| Fecha límite rojo | https://canva.link/uoozi5oek6q3oau | Registro equivocado |
+## Lo que falta producir
 
-## Pendiente de producir
-
-- Historia de fecha límite, con la dirección iMac
-- Carrusel guía de regalos, fase 2
-- Piezas de fase 4
-
----
-
-## Pruebas de contenido habitual
-
-| Pieza | Link | Veredicto |
-|---|---|---|
-| "La Coenzima Q10, sin vueltas" | https://canva.link/n9nm3ti0tytfe66 | ✅ **El registro correcto** |
-| "Dos dedos. Esa es la cantidad." | https://canva.link/ajzsgzb1o44qz6z | Descartada |
-| "40 años detrás del mostrador" | https://canva.link/twmdataob1peekk | Descartada |
-| "¿En cuánto tiempo se nota?" | https://canva.link/x985tpmkp89o1ge | Descartada |
-
-## 🔴 El método que funciona: copiar, no generar
-
-Generar desde cero con `create-design` tiene dos fallas comprobadas:
-
-1. **Inventa imágenes de producto** si el brief las pide, aunque se le pase una
-   referencia con las fotos reales.
-2. **Inventa datos.** En la última pieza escribió `trixie.com.ar`, que no es el
-   dominio de la marca (es `trixiecyb.com.ar`). Un dato de contacto inventado
-   en una pieza publicada es un problema real.
-
-**El método correcto es copiar una pieza existente de la carpeta NUEVA IMAGEN
-TRIXIE y reemplazarle el texto.** Así la foto de producto es literalmente la
-real, el layout es el aprobado, y solo cambia el copy.
-
-`copy-design` con el id del diseño, después `edit-design` con
-`find_and_replace_text`.
-
-## ⚠️ Limitación del entorno
-
-Las miniaturas de Canva vuelven en blanco para diseños recién generados. En
-varias piezas **no pude verificar el resultado visualmente**, solo leer el
-texto. Una pieza que no se pudo ver no se da por buena.
-
-## Aprendizajes del proceso
-
-1. **Canva inventa packaging sin avisar.** Si el brief pide "fotografía de
-   producto", genera un envase plausible que no existe. Hay que prohibirlo
-   explícitamente en cada brief y mirar cada pieza con esa sospecha.
-2. **Canva mete errores de tipeo.** Escribió "menes" por "menos". Leer siempre.
-3. **El brief manda sobre el resultado.** Pedir "que se lea desde lejos" produce
-   un cartel de liquidación. Pedir contención produce una marca.
-4. El rojo real del Brand Kit es **`#FF4851`**.
+- Carrusel guía de regalos (fase 2)
+- Reel de la mecánica
+- Piezas de fase 4, autorregalo y cierre

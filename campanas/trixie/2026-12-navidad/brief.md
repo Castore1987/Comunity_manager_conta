@@ -5,13 +5,36 @@
 
 ## 1. Objetivo
 
-Aprovechar diciembre, que es el mes de mayor intención de compra del año, con
-**20% de descuento en toda la línea**.
+Aprovechar diciembre con la mecánica de **50% de descuento en la segunda
+unidad**, aplicado sobre la unidad de menor valor.
+
+### Por qué esta mecánica es mejor que un descuento plano
+
+| | 20% en todo | **50% en la segunda unidad** |
+|---|---|---|
+| Qué empuja | Comprar | **Comprar DOS** |
+| Efecto en el ticket | Lo baja | **Lo sube** |
+| Descuento efectivo | 20% | 25% sobre dos unidades iguales, menos si la segunda es más barata |
+| Encaje con diciembre | Genérico | **Uno para vos, uno para regalar** |
+
+El 2x es una mecánica de volumen, no de descuento: la persona que iba a llevar
+uno lleva dos. En diciembre encaja sola con el regalo, y por eso el eje
+creativo de la campaña es **"uno para vos, uno para regalar"**.
+
+### 🔴 El disclaimer es obligatorio y va en todas las piezas
+
+> "Promoción válida del 1 al 31 de diciembre.
+> El descuento se aplica sobre la unidad de menor valor."
+
+No es una formalidad: omitir que el 50% se calcula sobre el producto más
+barato es publicidad engañosa. Tiene que estar **legible**, no en letra
+ilegible al pie.
 
 | Métrica | Meta |
 |---|---|
 | Facturación de diciembre | `<<COMPLETAR: definir sobre el diciembre anterior>>` |
-| % de ventas que son kits | **> 50%** ← la métrica que de verdad importa |
+| **Unidades por pedido** | **> 1,7** ← la métrica que mide si la mecánica funcionó |
+| % de pedidos con 2+ unidades | > 60% |
 | Ticket promedio | Subir respecto del mes anterior |
 | Pedidos entregados antes del 24 | 100% de los que compren hasta la fecha límite |
 
@@ -34,15 +57,20 @@ suelto no se regala; un kit sí. Y ya están armados, con nombre y tagline.
 **Todo el peso creativo de la campaña va a los kits.** Los productos sueltos
 siguen con 20% pero no se comunican.
 
-| Kit | Precio lista | Con 20% | Para quién |
-|---|---|---|---|
-| SUN DEFENCE | $115.600 | $92.480 | El que se va de vacaciones |
-| CLEAR FACE | $116.900 | $93.520 | La que arranca con rutina |
-| SUN GLOW | $120.000 | $96.000 | Playa y bronceado |
-| SUN PROTECT | $120.000 | $96.000 | Familia, verano |
-| BRIGHT SKIN | $121.400 | $97.120 | Cuerpo y rostro |
-| TRI-ACTION RITUAL | $182.900 | $146.320 | **El regalo grande** |
-| D-DEFENSE | $182.900 | $146.320 | **El regalo grande** |
+| Kit | Precio lista | Para quién |
+|---|---|---|
+| SUN DEFENCE | $115.600 | El que se va de vacaciones |
+| CLEAR FACE | $116.900 | La que arranca con rutina |
+| SUN GLOW | $120.000 | Playa y bronceado |
+| SUN PROTECT | $120.000 | Familia, verano |
+| BRIGHT SKIN | $121.400 | Cuerpo y rostro |
+| TRI-ACTION RITUAL | $182.900 | **El regalo grande** |
+| D-DEFENSE | $182.900 | **El regalo grande** |
+
+> ⚠️ Con la mecánica de segunda unidad, **conviene comunicar también los
+> productos sueltos**, no solo los kits: dos sueltos de $62.900 disparan la
+> promo igual que dos kits, y son más fáciles de combinar.
+> **Aclarar si la promo aplica a kits, a sueltos, o a ambos.**
 
 > `[VERIFICAR]` Precios tomados del sitio el 2026-11-30. **Confirmar que están
 > vigentes antes de publicar cualquier cifra.**
@@ -84,7 +112,7 @@ cierra la promo.
 
 ## 5. Mensaje central
 
-> Los kits de TRIXIE son el regalo que no falla. 20% todo diciembre.
+> Uno para vos, uno para regalar. La segunda unidad, a mitad de precio.
 
 ## 6. Piezas
 
