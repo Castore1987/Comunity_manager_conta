@@ -41,7 +41,8 @@ Forma translúcida roja sobre blanco. Sin producto, sin envases inventados.
 
 | Pieza | Link | Estado |
 |---|---|---|
-| "Un color para cada rutina" | https://canva.link/zildzjkx032mpua | ⚠️ No se pudo ver el render. **Revisar que no haya envases inventados antes de usarla.** |
+| "Un color para cada rutina" | https://canva.link/zildzjkx032mpua | ⚠️ No se pudo ver el render. Revisar antes de usar |
+| "Veinte por ciento" con producto | https://canva.link/n7a7tskgdarfwo2 | ❌ **No usar.** Texto duplicado y escribió `trixie.com.ar`, dominio inventado |
 
 ## 🔴 Para borrar de la cuenta
 
@@ -73,6 +74,29 @@ packaging inventado por IA; el resto tiene el registro equivocado.
 | "Dos dedos. Esa es la cantidad." | https://canva.link/ajzsgzb1o44qz6z | Descartada |
 | "40 años detrás del mostrador" | https://canva.link/twmdataob1peekk | Descartada |
 | "¿En cuánto tiempo se nota?" | https://canva.link/x985tpmkp89o1ge | Descartada |
+
+## 🔴 El método que funciona: copiar, no generar
+
+Generar desde cero con `create-design` tiene dos fallas comprobadas:
+
+1. **Inventa imágenes de producto** si el brief las pide, aunque se le pase una
+   referencia con las fotos reales.
+2. **Inventa datos.** En la última pieza escribió `trixie.com.ar`, que no es el
+   dominio de la marca (es `trixiecyb.com.ar`). Un dato de contacto inventado
+   en una pieza publicada es un problema real.
+
+**El método correcto es copiar una pieza existente de la carpeta NUEVA IMAGEN
+TRIXIE y reemplazarle el texto.** Así la foto de producto es literalmente la
+real, el layout es el aprobado, y solo cambia el copy.
+
+`copy-design` con el id del diseño, después `edit-design` con
+`find_and_replace_text`.
+
+## ⚠️ Limitación del entorno
+
+Las miniaturas de Canva vuelven en blanco para diseños recién generados. En
+varias piezas **no pude verificar el resultado visualmente**, solo leer el
+texto. Una pieza que no se pudo ver no se da por buena.
 
 ## Aprendizajes del proceso
 

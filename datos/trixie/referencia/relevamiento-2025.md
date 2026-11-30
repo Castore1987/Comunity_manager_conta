@@ -29,7 +29,15 @@ La pieza de noviembre de 2025 lo dice textual:
 | Emulsión Bronceadora | Rojo | botella con dispensador |
 | Gel Post Solar | Turquesa | pote |
 
-## 🔴 Discrepancia: FPS del sitio vs. packaging
+## ✅ RESUELTO — la discrepancia de FPS
+
+El envase de la carpeta NUEVA IMAGEN dice **F.P.S 60**, igual que el sitio.
+El 50 fue una lectura equivocada mía de una pieza de catálogo. **Es 60.**
+Se levanta el bloqueo sobre la línea solar.
+
+Lo de abajo queda como registro de lo que se había anotado mal.
+
+## ~~Discrepancia: FPS del sitio vs. packaging~~
 
 | | FPS que declara |
 |---|---|

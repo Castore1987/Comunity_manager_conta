@@ -8,6 +8,17 @@
 > plantillas de marca de Canva, que son todas de 2022–2023 y quedaron
 > desactualizadas por el rebranding.
 
+## 🔴 La fuente de verdad: carpeta NUEVA IMAGEN TRIXIE
+
+En Canva hay una carpeta llamada **NUEVA IMAGEN TRIXIE** (`FAFdiIEpYLU`) con
+31 piezas y las **fotos oficiales de toda la línea** con el packaging actual.
+
+**Esa carpeta manda sobre todo lo demás**, incluido el sitio web.
+Ficha completa de producto en `datos/trixie/referencia/productos-nueva-imagen.md`.
+
+De ahí salen las imágenes de producto de cualquier pieza. No se sacan del
+sitio y no se generan con IA.
+
 ## El sistema: un color por línea de producto
 
 Este es el hallazgo que ordena todo. TRIXIE **no tiene un color de marca único**.
@@ -23,7 +34,9 @@ el contenido.
 
 | Línea | Color | HEX | Productos |
 |---|---|---|---|
-| **Solar** | Rojo | **`#FF4851`** ✅ | Pantalla Solar, Bronceador, Nutri-Repair |
+| **Solar** | **Naranja** ✅ | — | Pantalla Solar, Pantalla Solar Plus |
+| **Vitamina C** | **Coral / rojo** ✅ `#FF4851` | | Sérum de Vitamina C |
+| **Contorno de ojos** | **Rosa / magenta** ✅ | — | Sérum Contorno de Ojos |
 | **Anti-Age** | Violeta | `#8B7BC4` | Q10 Anti-Age, Sérum Anti-Age |
 | **Vitamina C** | Naranja | `#F28C28` | Sérum de Vitamina C |
 | **Post solar** | Turquesa | `#3FB8AF` | Gel Post Solar |
