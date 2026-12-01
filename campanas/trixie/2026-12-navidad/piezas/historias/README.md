@@ -27,6 +27,6 @@ titular de dos líneas.
 
 - El CTA no está en la pieza: en historias va con el sticker de link, que lo
   pone una persona al subirla. Apunta a la página de la promo.
-- `[VERIFICAR]` si el 50% aplica a kits, a unidades sueltas o a ambos.
+- Alcance confirmado por el cliente: la promo aplica a toda la tienda.
 - No hay foto de producto. Se probó integrarla sobre el fondo oscuro y no
   daba la calidad necesaria; está documentado en el historial del repo.
