@@ -2,7 +2,25 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "permissions": {
     "allow": [
-      "mcp__Canva__*"
+      "mcp__Canva",
+      "mcp__Canva__*",
+      "mcp__Canva__read-design",
+      "mcp__Canva__edit-design",
+      "mcp__Canva__create-design",
+      "mcp__Canva__copy-design",
+      "mcp__Canva__search-designs",
+      "mcp__Canva__search-folders",
+      "mcp__Canva__list-folder-items",
+      "mcp__Canva__list-brand-kits",
+      "mcp__Canva__search-brand-templates",
+      "mcp__Canva__publish-brand-template",
+      "mcp__Canva__create-design-from-brand-template",
+      "mcp__Canva__upload-asset-from-url",
+      "mcp__Canva__create-upload-url",
+      "mcp__Canva__remove-background",
+      "mcp__Canva__export-design",
+      "mcp__Canva__resolve-shortlink",
+      "mcp__Canva__get-create-design-async-job"
     ]
   }
 }
